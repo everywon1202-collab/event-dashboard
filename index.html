@@ -464,7 +464,7 @@
 <body>
   <header>
     <h1>응모 현황판</h1>
-    <span class="date" id="headerDate">기준일 2026-11-29 22:54 (KST)</span>
+    <span class="date" id="headerDate">기준일 2026-11-29 23:11 (KST)</span>
   </header>
 
   <div class="home-search" onclick="openGlobalSearch()" role="button" aria-label="통합 검색">
@@ -15670,6 +15670,71 @@
     "prize": "메가커피 아이스 아메리카노(10명)",
     "detail": "메가커피 아이스 아메리카노(10명) (@pomelo_yujin2026)",
     "url": "https://www.instagram.com/p/DgPDY4Lk6VP"
+  },
+  {
+    "id": 1100,
+    "date": "2026-11-29",
+    "cat": "이벤트",
+    "title": "농어촌 기본소득숏폼 공모전 대국민 투표 인증 이벤트",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-06",
+    "announce": "",
+    "prize": "편의점 모바일 상품권 5천원",
+    "detail": "편의점 모바일 상품권 5천원 (@pomelo_yujin1202)",
+    "url": "https://www.instagram.com/p/DgO0riUvDR2"
+  },
+  {
+    "id": 1101,
+    "date": "2026-11-29",
+    "cat": "이벤트",
+    "title": "배민 상품권 · 숨은 치비언 마릿수 맞히기",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-06",
+    "announce": "",
+    "prize": "배민 상품권 1만원 50명",
+    "detail": "배민 상품권 1만원 50명 (@pomelo_yujin1202)",
+    "url": "https://www.instagram.com/p/DgOxhOAEqkL"
+  },
+  {
+    "id": 1102,
+    "date": "2026-11-29",
+    "cat": "이벤트",
+    "title": "『과천돋보기』 독자 설문조사",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-06",
+    "announce": "",
+    "prize": "커피 쿠폰 1만원 60명",
+    "detail": "커피 쿠폰 1만원 60명 (@pomelo_yujin1202)",
+    "url": "https://www.instagram.com/p/DgEiXopBbdt"
+  },
+  {
+    "id": 1103,
+    "date": "2026-11-29",
+    "cat": "이벤트",
+    "title": "새해 다짐과 나만의 개인정보 보호수칙 댓글 이벤트",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-06",
+    "announce": "",
+    "prize": "간편결제 포인트 1만원 20명",
+    "detail": "간편결제 포인트 1만원 20명 (@pomelo_yujin1202)",
+    "url": "https://www.instagram.com/p/DgJSmP0GSIS"
+  },
+  {
+    "id": 1104,
+    "date": "2026-11-29",
+    "cat": "이벤트",
+    "title": "카슬라 무소음 팔로우 이벤트",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-06",
+    "announce": "",
+    "prize": "스타벅스 아메리카노 100명",
+    "detail": "스타벅스 아메리카노 100명 (@pomelo_yujin1202)",
+    "url": "https://www.instagram.com/reel/DgMlVz2ihDB"
   }
 ];
     const TODOS = [{"id": "T7", "deadline": "2026-12-04", "tag": "~12/04", "title": "NIA 손글씨 다짐 이벤트", "desc": "손글씨 다짐 사진 전달 시 모두의 광장 폼 제출 대행", "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=b3a9f83696fd45d2b4701e3c4c1e087b"}, {"id": "T8", "deadline": "상시", "tag": "인증 필요", "title": "0원 무료 샘플 3곳 (사바비안·THEASF·ET)", "desc": "본인인증·카톡 채널·카톡 로그인 필요", "url": "https://www.cvbien.com/board/list.php?bdId=sample"}, {"id": "T9", "deadline": "확인", "tag": "확인 대기", "title": "대전 서구청 페이스북 댓글 충족 여부", "desc": "고향사랑기부제 게시물 댓글 확인", "url": ""}];
@@ -16204,7 +16269,7 @@
       const t = todayISO();
       const subAll = ENTRIES.filter(function (e) { return e.status !== '예정' && e.status !== '제외'; });
       const catCnt = function (arr, cat) { return arr.filter(function (e) { return e.cat === cat; }).length; };
-      setText('headerDate', '기준일 2026-11-29 22:54 (KST)');
+      setText('headerDate', '기준일 2026-11-29 23:11 (KST)');
       setText('allTotal', subAll.length);
       setText('allSub1', '설문·투표 ' + catCnt(subAll, '설문·투표') + ' · 이벤트 ' + catCnt(subAll, '이벤트') + ' · 공모전 ' + catCnt(subAll, '공모전'));
       setText('allSub2', '무료샘플 ' + catCnt(subAll, '무료샘플') + ' · 삼성닷컴 ' + catCnt(subAll, '삼성닷컴'));
