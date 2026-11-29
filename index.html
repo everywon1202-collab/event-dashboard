@@ -464,7 +464,7 @@
 <body>
   <header>
     <h1>응모 현황판</h1>
-    <span class="date" id="headerDate">기준일 2026-11-29 21:17 (KST)</span>
+    <span class="date" id="headerDate">기준일 2026-11-29 21:38 (KST)</span>
   </header>
 
   <div class="home-search" onclick="openGlobalSearch()" role="button" aria-label="통합 검색">
@@ -15384,6 +15384,84 @@
     "cat": "이벤트",
     "annStatus": "발표대기",
     "detail": "문화상품권 5,000원 (50명)"
+  },
+  {
+    "date": "2026-11-29",
+    "cat": "이벤트",
+    "title": "[VISIT JEJU] SNS 만족도 조사 (팔로우·댓글+구글폼)",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-01",
+    "announce": "2026-12-08",
+    "prize": "네이버페이 2만원(15명)",
+    "detail": "네이버페이 2만원(15명) (마감 2026-12-01, 발표 2026-12-08)",
+    "url": "https://www.instagram.com/p/Df1PMvin9QF",
+    "id": 1078
+  },
+  {
+    "date": "2026-11-29",
+    "cat": "설문·투표",
+    "title": "[한국여성인권진흥원] 여성폭력방지 정책 홍보 인지도 조사",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-01",
+    "announce": "",
+    "prize": "음료 기프티콘",
+    "detail": "음료 기프티콘 (마감 2026-12-01)",
+    "url": "https://www.instagram.com/p/DgKOmz7hgeQ",
+    "id": 1079
+  },
+  {
+    "date": "2026-11-29",
+    "cat": "이벤트",
+    "title": "[맥심 T.O.P] 휴식 문장 정답 댓글 이벤트",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-02",
+    "announce": "2026-12-07",
+    "prize": "맥심 T.O.P 1box",
+    "detail": "맥심 T.O.P 1box (마감 2026-12-02, 발표 2026-12-07)",
+    "url": "https://www.instagram.com/p/DgJnzeRmlZL",
+    "id": 1080
+  },
+  {
+    "date": "2026-11-29",
+    "cat": "설문·투표",
+    "title": "[한국한복진흥원] 2026 SNS 만족도 조사",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-03",
+    "announce": "2026-12-07",
+    "prize": "올리브영 2만원(25명)",
+    "detail": "올리브영 2만원(25명) (마감 2026-12-03, 발표 2026-12-07)",
+    "url": "https://www.instagram.com/p/DgJ-V6nSY7Q",
+    "id": 1081
+  },
+  {
+    "date": "2026-11-29",
+    "cat": "공모전",
+    "title": "[한국식품산업클러스터진흥원] 영문 명칭 대국민 공모전",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-05",
+    "announce": "2026-12-31",
+    "prize": "경품 추첨",
+    "detail": "경품 추첨 (마감 2026-12-05, 발표 2026-12-31)",
+    "url": "https://www.instagram.com/p/DgO2vISqcF3",
+    "id": 1082
+  },
+  {
+    "date": "2026-11-29",
+    "cat": "이벤트",
+    "title": "[세이카] 퍼즐 정답 댓글 이벤트",
+    "status": "발표 대기",
+    "annStatus": "발표대기",
+    "deadline": "2026-12-08",
+    "announce": "",
+    "prize": "경품 추첨",
+    "detail": "경품 추첨 (마감 2026-12-08)",
+    "url": "https://www.instagram.com/p/DgMl1ItB237",
+    "id": 1083
   }
 ];
     const TODOS = [{"id": "T7", "deadline": "2026-12-04", "tag": "~12/04", "title": "NIA 손글씨 다짐 이벤트", "desc": "손글씨 다짐 사진 전달 시 모두의 광장 폼 제출 대행", "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=b3a9f83696fd45d2b4701e3c4c1e087b"}, {"id": "T8", "deadline": "상시", "tag": "인증 필요", "title": "0원 무료 샘플 3곳 (사바비안·THEASF·ET)", "desc": "본인인증·카톡 채널·카톡 로그인 필요", "url": "https://www.cvbien.com/board/list.php?bdId=sample"}, {"id": "T9", "deadline": "확인", "tag": "확인 대기", "title": "대전 서구청 페이스북 댓글 충족 여부", "desc": "고향사랑기부제 게시물 댓글 확인", "url": ""}];
@@ -15918,7 +15996,7 @@
       const t = todayISO();
       const subAll = ENTRIES.filter(function (e) { return e.status !== '예정' && e.status !== '제외'; });
       const catCnt = function (arr, cat) { return arr.filter(function (e) { return e.cat === cat; }).length; };
-      setText('headerDate', '기준일 2026-11-29 21:17 (KST)');
+      setText('headerDate', '기준일 2026-11-29 21:38 (KST)');
       setText('allTotal', subAll.length);
       setText('allSub1', '설문·투표 ' + catCnt(subAll, '설문·투표') + ' · 이벤트 ' + catCnt(subAll, '이벤트') + ' · 공모전 ' + catCnt(subAll, '공모전'));
       setText('allSub2', '무료샘플 ' + catCnt(subAll, '무료샘플') + ' · 삼성닷컴 ' + catCnt(subAll, '삼성닷컴'));
