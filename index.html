@@ -464,7 +464,7 @@
 <body>
   <header>
     <h1>응모 현황판</h1>
-    <span class="date" id="headerDate">기준일 2026-11-29 (KST)</span>
+    <span class="date" id="headerDate">기준일 2026-11-29 21:17 (KST)</span>
   </header>
 
   <div class="home-search" onclick="openGlobalSearch()" role="button" aria-label="통합 검색">
@@ -15918,7 +15918,7 @@
       const t = todayISO();
       const subAll = ENTRIES.filter(function (e) { return e.status !== '예정' && e.status !== '제외'; });
       const catCnt = function (arr, cat) { return arr.filter(function (e) { return e.cat === cat; }).length; };
-      setText('headerDate', '기준일 ' + t + ' (KST)');
+      setText('headerDate', '기준일 2026-11-29 21:17 (KST)');
       setText('allTotal', subAll.length);
       setText('allSub1', '설문·투표 ' + catCnt(subAll, '설문·투표') + ' · 이벤트 ' + catCnt(subAll, '이벤트') + ' · 공모전 ' + catCnt(subAll, '공모전'));
       setText('allSub2', '무료샘플 ' + catCnt(subAll, '무료샘플') + ' · 삼성닷컴 ' + catCnt(subAll, '삼성닷컴'));
