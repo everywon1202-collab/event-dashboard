@@ -464,7 +464,7 @@
 <body>
   <header>
     <h1>응모 현황판</h1>
-    <span class="date" id="headerDate">기준일 2026-11-30 07:12 (KST)</span>
+    <span class="date" id="headerDate">기준일 2026-11-30 07:18 (KST)</span>
   </header>
 
   <div class="home-search" onclick="openGlobalSearch()" role="button" aria-label="통합 검색">
@@ -9825,16 +9825,17 @@
   },
   {
     "id": 694,
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "cat": "설문·투표",
     "title": "[EBS] 2026 EBS 고객만족도 설문조사",
-    "detail": "EBS 로그인 후 고객만족도 설문 제출 예정 (발표 2027-01-13)",
+    "detail": "everywon12@gmail.com 구글 로그인+설문 45문항 제출 완료 (배송지 입력 01-13~01-19)",
     "reward": "네이버페이 5천원(400명)",
     "deadline": "2026-12-28",
     "ann": "2027-01-13",
-    "status": "예정",
+    "status": "발표 대기",
     "url": "https://tg.me/chukapikachu/12410",
-    "annStatus": "예정"
+    "annStatus": "발표대기",
+    "announce": "2027-01-13"
   },
   {
     "id": 695,
@@ -16660,7 +16661,7 @@
       const t = todayISO();
       const subAll = ENTRIES.filter(function (e) { return e.status !== '예정' && e.status !== '제외'; });
       const catCnt = function (arr, cat) { return arr.filter(function (e) { return e.cat === cat; }).length; };
-      setText('headerDate', '기준일 2026-11-30 07:12 (KST)');
+      setText('headerDate', '기준일 2026-11-30 07:18 (KST)');
       setText('allTotal', subAll.length);
       setText('allSub1', '설문·투표 ' + catCnt(subAll, '설문·투표') + ' · 이벤트 ' + catCnt(subAll, '이벤트') + ' · 공모전 ' + catCnt(subAll, '공모전'));
       setText('allSub2', '무료샘플 ' + catCnt(subAll, '무료샘플') + ' · 삼성닷컴 ' + catCnt(subAll, '삼성닷컴'));
