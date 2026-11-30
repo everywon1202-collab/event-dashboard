@@ -699,12 +699,14 @@
 
     el("list").innerHTML = rows.map(function (r, i) {
       var cls = r.status === "적립" ? badgeClass(r.amount) : "ax";
-      var amtTxt = r.amount ? (r.excluded ? nfmt(r.amount) + "원" : "+" + nfmt(r.amount) + "원") : "—";
-      var meta = [r.status === "적립" ? (r.time ? r.time : "시각 미기록") : r.status, r.category].filter(Boolean).join(" · ");
+      var amtTxt = r.amount ? (r.excluded ? nfmt(r.amount) + "원" : "+" + nfmt(r.amount) + "원") : "";
+      var meta = r.excluded
+        ? dshort(r.date) + (r.reason ? " · " + r.reason : "")
+        : dshort(r.date) + " · " + [r.time ? r.time : "시각 미기록", r.category].filter(Boolean).join(" · ");
       return '<button type="button" class="item" data-row="' + i + '">' +
-        '<span class="badge ' + cls + '"><b>' + (r.amount ? r.amount : "–") + "</b><small>원</small></span>" +
+        '<span class="badge ' + cls + '"><b>' + (r.amount ? r.amount : "–") + "</b>" + (r.amount ? "<small>원</small>" : "") + "</span>" +
         '<span class="body"><span class="t">' + esc(r.title) + "</span>" +
-        '<span class="m">' + esc(dshort(r.date)) + " · " + esc(meta) + "</span></span>" +
+        '<span class="m">' + esc(meta) + "</span></span>" +
         '<span class="right"><span class="amt">' + amtTxt + "</span>" +
         '<span class="st ' + (r.excluded ? "ex" : "") + '">' + esc(r.status === "적립" ? "적립 완료" : r.status) + "</span></span>" +
         "</button>";
