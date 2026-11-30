@@ -464,7 +464,7 @@
 <body>
   <header>
     <h1>응모 현황판</h1>
-    <span class="date" id="headerDate">기준일 2026-11-30 10:19 (KST)</span>
+    <span class="date" id="headerDate">기준일 2026-11-30 10:25 (KST)</span>
   </header>
 
   <div class="home-search" onclick="openGlobalSearch()" role="button" aria-label="통합 검색">
@@ -16258,6 +16258,19 @@
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSe8o2G0uO4k",
     "detail": "6페이지 설문 제출 완료 (발표 12-18)",
     "id": 1144
+  },
+  {
+    "id": 1145,
+    "date": "2026-11-30",
+    "cat": "당첨",
+    "title": "[바이오힐보] 카플친 추가 선착순 인증 이벤트",
+    "prize": "바이오힐보 3D 리프팅 키트 (총 41ml)",
+    "deadline": "2026-11-27",
+    "announce": "2026-11-30",
+    "status": "당첨",
+    "annStatus": "당첨",
+    "url": "",
+    "detail": "발신 02-6947-6660 당첨 문자 수신 (11/27 순차 발송, 연필·유진 님 참여 기록 없음)"
   }
 ];
     const TODOS = [{"id": "T7", "deadline": "2026-12-04", "tag": "~12/04", "title": "NIA 손글씨 다짐 이벤트", "desc": "손글씨 다짐 사진 전달 시 모두의 광장 폼 제출 대행", "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=b3a9f83696fd45d2b4701e3c4c1e087b"}, {"id": "T8", "deadline": "상시", "tag": "인증 필요", "title": "0원 무료 샘플 3곳 (사바비안·THEASF·ET)", "desc": "본인인증·카톡 채널·카톡 로그인 필요", "url": "https://www.cvbien.com/board/list.php?bdId=sample"}, {"id": "T9", "deadline": "확인", "tag": "확인 대기", "title": "대전 서구청 페이스북 댓글 충족 여부", "desc": "고향사랑기부제 게시물 댓글 확인", "url": ""}];
@@ -16792,7 +16805,7 @@
       const t = todayISO();
       const subAll = ENTRIES.filter(function (e) { return e.status !== '예정' && e.status !== '제외'; });
       const catCnt = function (arr, cat) { return arr.filter(function (e) { return e.cat === cat; }).length; };
-      setText('headerDate', '기준일 2026-11-30 10:19 (KST)');
+      setText('headerDate', '기준일 2026-11-30 10:25 (KST)');
       setText('allTotal', subAll.length);
       setText('allSub1', '설문·투표 ' + catCnt(subAll, '설문·투표') + ' · 이벤트 ' + catCnt(subAll, '이벤트') + ' · 공모전 ' + catCnt(subAll, '공모전'));
       setText('allSub2', '무료샘플 ' + catCnt(subAll, '무료샘플') + ' · 삼성닷컴 ' + catCnt(subAll, '삼성닷컴'));
