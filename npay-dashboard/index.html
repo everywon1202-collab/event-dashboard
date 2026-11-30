@@ -43,7 +43,7 @@
   button{font-family:inherit;font-size:inherit;color:inherit;cursor:pointer}
 
   /* header */
-  header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:4px 2px 16px}
+  header{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin:4px 2px 16px}
   .brand{display:flex;align-items:center;gap:10px}
   .brand .mark{
     width:38px;height:38px;border-radius:12px;flex:none;
@@ -88,7 +88,7 @@
   }
   .strip .k{color:var(--muted)}
   .strip b{color:var(--ink);font-weight:700}
-  .strip .grow{margin-left:auto}
+  .strip .grow{margin-left:0;flex-basis:100%}
   .live{display:inline-flex;align-items:center;gap:5px;color:var(--green-dark);font-weight:700}
 
   /* section */
@@ -294,7 +294,9 @@
   }
   @media (min-width:640px){
     body{padding:26px 22px 56px}
+    header{flex-direction:row;align-items:flex-start;justify-content:space-between;gap:12px}
     header h1{font-size:22px}
+    .strip .grow{margin-left:auto;flex-basis:auto}
     .summary{grid-template-columns:repeat(4,1fr)}
     .sum-card .val{font-size:23px}
     section{padding:18px}
@@ -720,7 +722,7 @@
   function openSheet(r) {
     var meta = DATA.meta || {};
     var day = DAY_MAP[r.date] || {};
-    var when = r.date + " " + dlabel(r.date);
+    var when = pdate(r.date).getFullYear() + "년 " + dlabel(r.date);
     var timeTxt = r.time ? r.time : (r.excluded ? "해당 없음" : "시각 미기록 (" + ((day.opening || {}).time || "—") + "~" + ((day.closing || {}).time || "—") + " 구간)");
     var badge = r.status === "적립" ? badgeClass(r.amount) : "ax";
 
