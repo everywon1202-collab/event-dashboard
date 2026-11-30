@@ -99,12 +99,13 @@
 
   /* chart */
   .chart-wrap{--plot:120px;position:relative;padding:10px 2px 0}
-  .chart{display:flex;align-items:flex-end;gap:8px;height:calc(var(--plot) + 24px);position:relative;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+  .chart{position:relative;height:calc(var(--plot) + 42px);overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
   .chart::-webkit-scrollbar{display:none}
-  .grid-lines{position:absolute;left:2px;right:2px;top:10px;height:var(--plot);pointer-events:none}
+  .chart-inner{display:flex;align-items:flex-end;gap:8px;min-width:100%;height:100%}
+  .grid-lines{position:absolute;left:2px;right:2px;top:18px;height:var(--plot);pointer-events:none}
   .grid-lines span{position:absolute;left:0;right:0;border-top:1px dashed #EDF1F6}
   .bar-col{
-    flex:1 1 0;min-width:48px;height:100%;position:relative;z-index:1;
+    flex:1 1 84px;max-width:84px;min-width:46px;height:100%;position:relative;z-index:1;
     border:0;background:none;padding:0;display:flex;justify-content:center;
   }
   .bar{
@@ -116,7 +117,7 @@
   }
   .bar-col:hover .bar{filter:brightness(1.04)}
   .bar-col.sel .bar{background:linear-gradient(180deg,#0F172A,#334155)}
-  .bar-col .bv{position:absolute;bottom:calc(24px + var(--plot) * var(--r,0) + 5px);font-size:11.5px;font-weight:800;color:var(--ink);white-space:nowrap}
+  .bar-col .bv{position:absolute;bottom:calc(24px + var(--plot) * var(--r,0) + 4px);font-size:11.5px;font-weight:800;color:var(--ink);white-space:nowrap}
   .bar-col .bl{position:absolute;bottom:0;font-size:11px;color:var(--muted);white-space:nowrap}
   .bar-col.zero .bar{background:#EDF1F6}
   .bar-col.zero .bv{color:#B6C0CE}
@@ -137,7 +138,7 @@
   .cal .dow.sun{color:#DC2626}
   .cal .dow.sat{color:#2563EB}
   .cal .cell{
-    aspect-ratio:1 / 1.02;border-radius:10px;border:1px solid transparent;background:#F8FAFC;
+    height:58px;border-radius:10px;border:1px solid transparent;background:#F8FAFC;
     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
     font-size:12px;color:var(--sub);padding:2px;position:relative;
   }
@@ -289,6 +290,7 @@
     .sum-card .val{font-size:21px}
     .filters{margin:0 -10px 12px;padding:8px 10px}
     .summary{gap:8px}
+    .cal .cell{height:48px}
   }
   @media (min-width:640px){
     body{padding:26px 22px 56px}
@@ -549,7 +551,7 @@
     }
     el("gridLines").innerHTML = lines;
 
-    el("chart").innerHTML = days.map(function (d) {
+    el("chart").innerHTML = '<div class="chart-inner">' + days.map(function (d) {
       var v = daySum(d);
       var r = Math.max(0.025, Math.min(1, v / niceMax));
       var sel = state.date === d.date ? " sel" : "";
@@ -561,7 +563,7 @@
         '<span class="bar"></span>' +
         '<span class="bl">' + esc(dshort(d.date)) + "</span>" +
         "</button>";
-    }).join("");
+    }).join("") + "</div>";
 
     var total = 0;
     days.forEach(function (d) { total += daySum(d); });
