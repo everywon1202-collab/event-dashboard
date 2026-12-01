@@ -1339,7 +1339,7 @@
       const checked = checkedTotal(c);
 
       if (mode === 'all') {
-        const doneCnt = ENTRIES.filter(function (e) { return e.status !== '예정'; }).length;
+        const doneCnt = ENTRIES.filter(function (e) { return e.status !== '예정' && e.status !== '제외' && e.status !== '마감'; }).length;
         titleEl.textContent = '총 제출 내역 (' + doneCnt + '건)';
         controls.classList.add('show');
         renderEntries();
@@ -1424,6 +1424,7 @@
       const q = document.getElementById('searchInput').value.trim().toLowerCase();
       const base = currentAnn === '문자체크' ? todaySmsTargets() : ENTRIES;
       const filtered = base.filter(e => {
+        if (currentMode === 'all' && (e.status === '예정' || e.status === '제외' || e.status === '마감')) return false;
         const matchCat = currentCat === '전체' || e.cat === currentCat;
         const a = effAnn(e);
         let matchAnn = true;
