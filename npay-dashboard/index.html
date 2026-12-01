@@ -483,8 +483,11 @@
       days.slice().reverse().map(function (d) {
         return chip("date", d.date, dlabel(d.date).replace(" (" + ["일","월","화","수","목","금","토"][pdate(d.date).getDay()] + ")", ""));
       }).join("");
+    var amtVals = [];
+    ALL_ITEMS.forEach(function (i) { if (amtVals.indexOf(i.amount) < 0) amtVals.push(i.amount); });
+    amtVals.sort(function (a, b) { return b - a; });
     el("amtRow").innerHTML = '<span class="flab">금액</span>' + chip("amount", "all", "전체") +
-      AMT_ORDER.map(function (a) { return chip("amount", String(a), a + "원", "amt" + a); }).join("");
+      amtVals.map(function (a) { return chip("amount", String(a), a + "원", "amt" + a); }).join("");
     el("statusRow").innerHTML = '<span class="flab">상태</span>' +
       chip("status", "all", "전체") + chip("status", "적립", "적립 완료") + chip("status", "제외", "제외·미적립");
 
@@ -505,7 +508,7 @@
   function renderSummary() {
     var total = 0, count = 0;
     ALL_ITEMS.forEach(function (i) { total += i.amount; count++; });
-    var byAmt = { 15: 0, 10: 0, 2: 0 };
+    var byAmt = {};
     ALL_ITEMS.forEach(function (i) { byAmt[i.amount] = (byAmt[i.amount] || 0) + 1; });
 
     var last = DATA.days[DATA.days.length - 1];
@@ -516,7 +519,8 @@
     var html = "";
     html += card("hero", "총 누적 적립액", nfmt(total), "원", "적립 완료 " + count + "건 합계", "누적");
     html += card("", "총 적립 건수", nfmt(count), "건",
-      "15원 " + (byAmt[15] || 0) + " · 10원 " + (byAmt[10] || 0) + " · 2원 " + (byAmt[2] || 0), "");
+      Object.keys(byAmt).map(Number).sort(function (a, b) { return b - a; })
+        .map(function (a) { return a + "원 " + byAmt[a]; }).join(" · "), "");
     html += card("", "보유 포인트", nfmt(closing ? closing.point : 0), "원",
       opening ? ("시작 " + nfmt(opening.point) + "원 → +" + nfmt(delta) + "원") : "", "현재");
     html += card("", "보유 머니", nfmt(closing ? closing.money : 0), "원",
