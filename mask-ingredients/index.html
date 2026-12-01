@@ -341,7 +341,6 @@ function allowedKeys() {
 /* ---------- render: hero ---------- */
 function renderHero() {
   const cs = comboStats();
-  const comboPrice = mode().combo.length ? mode().combo.reduce((s, id) => s + P[id].price, 0) : 0;
   const hobPrice = P.hob.price;
   const comboPrice = ["mfi", "mfr", "vtp"].reduce((s, id) => s + P[id].price, 0);
   document.getElementById("heroStats").innerHTML = `
