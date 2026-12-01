@@ -2,8 +2,8 @@
   "meta": {
     "title": "네이버페이 포인트 적립 현황",
     "account": "buttercup10",
-    "updatedAt": "2026-12-01 10:24 KST",
-    "updatedAtIso": "2026-12-01T10:24:00+09:00",
+    "updatedAt": "2026-12-01 10:22 KST",
+    "updatedAtIso": "2026-12-01T10:22:00+09:00",
     "routine": "매일 오전 10:30 클릭·체류 포인트 적립 루틴",
     "source": "point.pay.naver.com",
     "note": "총 적립 건수와 금액은 실제 적립 완료된 건만 집계합니다. 제외·미적립 항목은 합계에서 빠집니다."
@@ -17,7 +17,7 @@
         "time": "07:29"
       },
       "closing": {
-        "point": 3764,
+        "point": 3864,
         "money": 6552,
         "time": "10:22"
       },
@@ -181,6 +181,13 @@
           "title": "평창수 스토어",
           "category": "네이버+ 스토어 (클릭 1원)",
           "amount": 1,
+          "status": "적립"
+        },
+        {
+          "time": "10:21",
+          "title": "MY CAR 자동차 정보 알림 구독 동의",
+          "category": "MY CAR 알림 동의 (100원)",
+          "amount": 100,
           "status": "적립"
         }
       ],
