@@ -2,8 +2,8 @@
   "meta": {
     "title": "네이버페이 포인트 적립 현황",
     "account": "buttercup10",
-    "updatedAt": "2026-12-01 07:44 KST",
-    "updatedAtIso": "2026-12-01T07:44:00+09:00",
+    "updatedAt": "2026-12-01 10:24 KST",
+    "updatedAtIso": "2026-12-01T10:24:00+09:00",
     "routine": "매일 오전 10:30 클릭·체류 포인트 적립 루틴",
     "source": "point.pay.naver.com",
     "note": "총 적립 건수와 금액은 실제 적립 완료된 건만 집계합니다. 제외·미적립 항목은 합계에서 빠집니다."
@@ -11,43 +11,245 @@
   "days": [
     {
       "date": "2026-12-01",
-      "opening": { "point": 3304, "money": 6552, "time": "07:29" },
-      "closing": { "point": 3553, "money": 6552, "time": "07:44" },
+      "opening": {
+        "point": 3304,
+        "money": 6552,
+        "time": "07:29"
+      },
+      "closing": {
+        "point": 3764,
+        "money": 6552,
+        "time": "10:22"
+      },
       "items": [
-        { "time": null, "title": "컬리N마트 천원딜", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": null, "title": "제주은행 DJ Bank", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": null, "title": "Npay biz 신한 사업자통장", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": "07:31", "title": "클립 댓글 캠페인", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": "07:32", "title": "고향사랑기부제 위기브", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": "07:33", "title": "네이버예약 50% 쿠폰", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": "07:34", "title": "키움증권 발행어음", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": "07:35", "title": "한화손보 캐롯 자동차보험", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": "07:36", "title": "샤크닌자 로봇청소기", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": null, "title": "키움증권 신규계좌 3종", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": null, "title": "KB손해보험 다이렉트", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": null, "title": "아이허브 블프", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": null, "title": "Npay 우리 체크카드", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": null, "title": "삼성화재 다이렉트", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": null, "title": "BMW 커넥티드 드라이브", "category": "포인트 쉽게 받기 (N클릭)", "amount": 15, "status": "적립" },
-        { "time": null, "title": "DB손해보험 내차 보험료 산출", "category": "하단 미션 (10원)", "amount": 10, "status": "적립" },
-        { "time": null, "title": "BMW X7 시승 안내", "category": "하단 미션 (10원)", "amount": 10, "status": "적립" },
-        { "time": null, "title": "키움증권 연금저축 이벤트", "category": "미션 확인 (2원)", "amount": 2, "status": "적립" },
-        { "time": null, "title": "증권소식 광고 1건", "category": "미션 확인 (2원)", "amount": 2, "status": "적립" }
+        {
+          "time": null,
+          "title": "컬리N마트 천원딜",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "제주은행 DJ Bank",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "Npay biz 신한 사업자통장",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": "07:31",
+          "title": "클립 댓글 캠페인",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": "07:32",
+          "title": "고향사랑기부제 위기브",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": "07:33",
+          "title": "네이버예약 50% 쿠폰",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": "07:34",
+          "title": "키움증권 발행어음",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": "07:35",
+          "title": "한화손보 캐롯 자동차보험",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": "07:36",
+          "title": "샤크닌자 로봇청소기",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "키움증권 신규계좌 3종",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "KB손해보험 다이렉트",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "아이허브 블프",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "Npay 우리 체크카드",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "삼성화재 다이렉트",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "BMW 커넥티드 드라이브",
+          "category": "포인트 쉽게 받기 (N클릭)",
+          "amount": 15,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "DB손해보험 내차 보험료 산출",
+          "category": "하단 미션 (10원)",
+          "amount": 10,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "BMW X7 시승 안내",
+          "category": "하단 미션 (10원)",
+          "amount": 10,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "키움증권 연금저축 이벤트",
+          "category": "미션 확인 (2원)",
+          "amount": 2,
+          "status": "적립"
+        },
+        {
+          "time": null,
+          "title": "증권소식 광고 1건",
+          "category": "미션 확인 (2원)",
+          "amount": 2,
+          "status": "적립"
+        },
+        {
+          "time": "10:12",
+          "title": "종근당 브랜드스토어 알림받기",
+          "category": "스토어 알림 받기 (100원)",
+          "amount": 100,
+          "status": "적립"
+        },
+        {
+          "time": "10:14",
+          "title": "로엠걸즈 라이브 방송 알림받기",
+          "category": "스토어 알림 받기 (100원)",
+          "amount": 100,
+          "status": "적립"
+        },
+        {
+          "time": "10:15",
+          "title": "미래에셋자산운용 연금 추천 조회",
+          "category": "연금 혜택 (클릭 10원)",
+          "amount": 10,
+          "status": "적립"
+        },
+        {
+          "time": "10:17",
+          "title": "평창수 스토어",
+          "category": "네이버+ 스토어 (클릭 1원)",
+          "amount": 1,
+          "status": "적립"
+        }
       ],
       "excluded": [
-        { "title": "스토어 알림받고 100원", "status": "제외", "amount": 100, "reason": "알림 수신 동의가 필요해 제외" },
-        { "title": "쇼핑라이브 보고 포인트", "status": "제외", "amount": null, "reason": "영상 시청형이라 순수 클릭·체류 범위 밖" },
-        { "title": "슈퍼적립 쇼핑 N클릭", "status": "제외", "amount": null, "reason": "쇼핑 프로모션 — 포인트 적립 아님" },
-        { "title": "슈퍼특가 쇼핑 N클릭", "status": "제외", "amount": null, "reason": "쇼핑 프로모션 — 포인트 적립 아님" },
-        { "title": "카드 이벤트 보고 포인트 받기", "status": "미적립", "amount": null, "reason": "방문했으나 적립 발생 없음" },
-        { "title": "KB손해보험 (adison 참여형)", "status": "미적립", "amount": null, "reason": "방문만 하고 참여하지 않아 적립 없음" },
-        { "title": "삼성화재 (adison 참여형)", "status": "미적립", "amount": null, "reason": "방문만 하고 참여하지 않아 적립 없음" },
-        { "title": "신차/시승 소식 10원", "status": "미적립", "amount": null, "reason": "미션 항목이 자리표시자(ㅁㅁ)로만 표시돼 적립 미발생" },
-        { "title": "증권소식 2원 (나머지 4건)", "status": "미적립", "amount": null, "reason": "자리표시자로만 표시돼 미적립 (2원 1건은 적립 완료)" }
+        {
+          "title": "네이버+ 스토어 클릭 1원 (20건 중 19건)",
+          "status": "미적립",
+          "amount": null,
+          "reason": "클릭당 1원, 스토어 페이지 로딩 필요 — 1건(평창수)만 진행하고 나머지는 10:30 루틴에서 처리"
+        },
+        {
+          "title": "쇼핑라이브 보고 포인트",
+          "status": "제외",
+          "amount": null,
+          "reason": "영상 시청형이라 순수 클릭·체류 범위 밖"
+        },
+        {
+          "title": "슈퍼적립 쇼핑 N클릭",
+          "status": "제외",
+          "amount": null,
+          "reason": "쇼핑 프로모션 — 포인트 적립 아님"
+        },
+        {
+          "title": "슈퍼특가 쇼핑 N클릭",
+          "status": "제외",
+          "amount": null,
+          "reason": "쇼핑 프로모션 — 포인트 적립 아님"
+        },
+        {
+          "title": "카드 이벤트 보고 포인트 받기",
+          "status": "미적립",
+          "amount": null,
+          "reason": "방문했으나 적립 발생 없음"
+        },
+        {
+          "title": "KB손해보험 (adison 참여형)",
+          "status": "미적립",
+          "amount": null,
+          "reason": "방문만 하고 참여하지 않아 적립 없음"
+        },
+        {
+          "title": "삼성화재 (adison 참여형)",
+          "status": "미적립",
+          "amount": null,
+          "reason": "방문만 하고 참여하지 않아 적립 없음"
+        },
+        {
+          "title": "신차/시승 소식 10원",
+          "status": "미적립",
+          "amount": null,
+          "reason": "미션 항목이 자리표시자(ㅁㅁ)로만 표시돼 적립 미발생"
+        },
+        {
+          "title": "증권소식 2원 (나머지 4건)",
+          "status": "미적립",
+          "amount": null,
+          "reason": "자리표시자로만 표시돼 미적립 (2원 1건은 적립 완료)"
+        }
       ],
       "unvisited": [
-        "연금 혜택", "네이버+ 스토어", "내 자동차", "생활", "금융·보험",
-        "부동산", "즉시 적립", "결제혜택", "추천 이벤트"
+        "연금 혜택",
+        "네이버+ 스토어",
+        "내 자동차",
+        "생활",
+        "금융·보험",
+        "부동산",
+        "즉시 적립",
+        "결제혜택",
+        "추천 이벤트"
       ]
     }
   ]
