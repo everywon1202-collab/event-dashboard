@@ -459,6 +459,23 @@
       white-space: nowrap;
     }
     .sms-toggle:active { transform: scale(0.97); }
+    /* ── 현황판 모음 허브 연결 ── */
+    .hub-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin: 0 2px 14px;
+      padding: 7px 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--sub);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      text-decoration: none;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+    .hub-back:active { transform: scale(0.97); }
   </style>
 </head>
 <body>
@@ -466,6 +483,8 @@
     <h1>응모 현황판</h1>
     <span class="date" id="headerDate">기준일 2026-12-01 10:13 (KST)</span>
   </header>
+
+  <a class="hub-back" href="hub/">🏠 전체 현황판</a>
 
   <div class="home-search" onclick="openGlobalSearch()" role="button" aria-label="통합 검색">
     <span class="ico">🔍</span><span>통합 검색 — 기관·이벤트명·#번호 (발표 대기 포함)</span>

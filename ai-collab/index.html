@@ -70,6 +70,10 @@ a:hover{text-decoration:underline}
 @media (max-width:820px){ .topbar-mid{order:4;margin:4px 0 0;width:100%} .topbar-mid .seg{width:100%} .topbar-mid .seg button{flex:1} }
 
 .save-state{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;color:var(--dim);white-space:nowrap}
+.hub-link{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;font-size:11.5px;font-weight:700;
+  color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:999px;
+  white-space:nowrap;text-decoration:none;transition:color .15s,border-color .15s}
+.hub-link:hover{color:var(--text);border-color:var(--line2)}
 .save-state .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);transition:.2s}
 .save-state.saving .dot{background:var(--warn);animation:pulse 1s infinite}
 @keyframes pulse{50%{opacity:.35}}
@@ -373,6 +377,7 @@ pre.yaml .h{color:#e2e8f5;font-weight:700}
   </div>
 
   <div class="topbar-right">
+    <a class="hub-link" href="../hub/">🏠 전체 현황판</a>
     <span class="save-state" id="saveState"><span class="dot"></span><span id="saveText">자동 저장</span></span>
     <button class="btn ghost icon" id="exportBtn" title="설정 JSON 내보내기">⬇</button>
     <button class="btn ghost icon" id="importBtn" title="설정 JSON 불러오기">⬆</button>
