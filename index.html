@@ -1183,7 +1183,7 @@
 
       const dlAll = ENTRIES.filter(function (e) { return e.deadline === t; });
       const dlDone = dlAll.filter(function (e) { return e.status !== '예정' && e.status !== '제외' && e.status !== '마감'; }).length;
-      const dlRem = dlAll.filter(function (e) { return e.status === '예정' || e.status === '마감'; }).length;
+      const dlRem = dlAll.filter(function (e) { return e.status === '예정' || e.status === '마감' || e.status === '제외'; }).length;
       setText('deadlineTotal', dlAll.length);
       setText('deadlineSub1', '응모 완료 ' + dlDone + ' · 미응모 ' + dlRem);
       setText('deadlineSub2', mdOf(t) + ' 마감 건 현황');
