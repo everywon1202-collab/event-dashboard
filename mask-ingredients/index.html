@@ -180,7 +180,7 @@ footer b{color:var(--ink2)}
 @media (max-width:720px){
   header.hero{padding:22px 0 4px}
   .hero-stats{grid-template-columns:repeat(2,1fr)}
-  .ctrl{position:sticky}
+  .ctrl{position:static}
   .seg{width:100%;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch}
   .seg button{flex:0 0 auto;padding:8px 12px;font-size:12px}
   .board{grid-template-columns:1fr}
@@ -347,8 +347,8 @@ function renderHero() {
   document.getElementById("heroStats").innerHTML = `
     <div class="hstat"><div class="k">기준 · 하우스오브비</div><div class="v">${won(hobPrice)}</div><div class="s">1매 · 올리브영 4매 28,110원</div></div>
     <div class="hstat acc"><div class="k">3종 조합 합계</div><div class="v">${won(comboPrice)}</div><div class="s">메디필 2장 + VT PDRN 1장</div></div>
-    <div class="hstat"><div class="k">1회 차이</div><div class="v">−${won(hobPrice - comboPrice)}</div><div class="s">조합이 ${100 - pct(comboPrice, hobPrice)}% 저렴</div></div>
-    <div class="hstat"><div class="k">성분 커버</div><div class="v">${cs.matched}/${HOB.size}</div><div class="s">기준 ${HOB.size}개 중 · ${cs.ratio}%</div></div>`;
+    <div class="hstat"><div class="k">3종 조합 1회 차이</div><div class="v">−${won(hobPrice - comboPrice)}</div><div class="s">조합이 ${100 - pct(comboPrice, hobPrice)}% 저렴</div></div>
+    <div class="hstat"><div class="k">3종 조합 커버</div><div class="v">${cs.matched}/${HOB.size}</div><div class="s">기준 ${HOB.size}개 중 · ${cs.ratio}%</div></div>`;
 }
 
 /* ---------- render: controls ---------- */
@@ -419,7 +419,7 @@ function renderOnly() {
   const byCat = {};
   real.forEach(k => { (byCat[I[k].cat] = byCat[I[k].cat] || []).push(k); });
   const warnTxt = warn.length
-    ? `이 중 ${warn.map(k => esc(I[k].name)).join("·")}은 민감 피부에 부담이 되는 성분이라 <b>따라 하지 않는 게 나은</b> 차이입니다.`
+    ? `이 중 ${warn.map(k => esc(I[k].name)).join("·")} 같은 성분은 민감 피부에 부담이 되므로 <b>따라 하지 않는 게 나은</b> 차이입니다.`
     : "지금 비교 조합에는 부담 성분(향료·변성알코올)까지 모두 겹칩니다.";
   let html = `<h3>저렴이·조합이 덮지 못한 ${missing.length}개</h3>
     <p>같은 색으로 칠해지지 않은 기준 제품 고유 성분입니다. ${warnTxt}</p>`;
