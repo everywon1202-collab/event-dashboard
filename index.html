@@ -1175,7 +1175,8 @@
       setText('headerDate', '기준일 2026-12-02 10:55 (KST)');
       setText('allTotal', subAll.length);
       setText('allSub1', '설문·투표 ' + catCnt(subAll, '설문·투표') + ' · 이벤트 ' + catCnt(subAll, '이벤트') + ' · 공모전 ' + catCnt(subAll, '공모전'));
-      setText('allSub2', '무료샘플 ' + catCnt(subAll, '무료샘플') + ' · 삼성닷컴 ' + catCnt(subAll, '삼성닷컴'));
+      const partialCnt = ENTRIES.filter(function (e) { return e.status === '부분 완료'; }).length;
+      setText('allSub2', '무료샘플 ' + catCnt(subAll, '무료샘플') + ' · 삼성닷컴 ' + catCnt(subAll, '삼성닷컴') + (partialCnt ? ' · 부분 완료 ' + partialCnt : ''));
 
       const todayAll = subAll.filter(function (e) { return e.date === t; });
       setText('todayTotal', todayAll.length);
