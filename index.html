@@ -481,7 +481,7 @@
 <body>
   <header>
     <h1>응모 현황판</h1>
-    <span class="date" id="headerDate">기준일 2026-12-02 10:55 (KST)</span>
+    <span class="date" id="headerDate">기준일 2026-12-02 10:45 (KST)</span>
   </header>
 
   <a class="hub-back" href="hub/">🏠 전체 현황판</a>
@@ -1172,7 +1172,7 @@
       const t = todayISO();
       const subAll = ENTRIES.filter(function (e) { return e.status !== '예정' && e.status !== '제외' && e.status !== '마감'; });
       const catCnt = function (arr, cat) { return arr.filter(function (e) { return e.cat === cat; }).length; };
-      setText('headerDate', '기준일 2026-12-02 10:55 (KST)');
+      setText('headerDate', '기준일 2026-12-02 10:45 (KST)');
       setText('allTotal', subAll.length);
       setText('allSub1', '설문·투표 ' + catCnt(subAll, '설문·투표') + ' · 이벤트 ' + catCnt(subAll, '이벤트') + ' · 공모전 ' + catCnt(subAll, '공모전'));
       const partialCnt = ENTRIES.filter(function (e) { return e.status === '부분 완료'; }).length;
