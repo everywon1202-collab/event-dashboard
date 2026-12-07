@@ -481,7 +481,7 @@
 <body>
   <header>
     <h1>응모 현황판</h1>
-    <span class="date" id="headerDate">기준일 2026-12-07 10:12 (KST)</span>
+    <span class="date" id="headerDate">기준일 2026-12-07 18:15 (KST)</span>
   </header>
 
   <a class="hub-back" href="hub/">🏠 전체 현황판</a>
@@ -22205,12 +22205,12 @@
     "prize": "투썸플레이스 아메리카노",
     "deadline": "2026-12-08",
     "announce": "",
-    "status": "부분 완료",
-    "ann": "발표 대기",
-    "annStatus": "발표 대기",
-    "annNote": "미제출 — 네이버 로그인 차단",
+    "status": "완료",
+    "ann": "예정",
+    "annStatus": "예정",
+    "annNote": "발표 대기 (원터치 도우미 완료)",
     "url": "https://form.naver.com/response/YNQX6ww4fC",
-    "detail": "네이버폼이 네이버 로그인(nid.naver.com)으로 넘어가고, 저장 로그인(****) 사용 시 '보안 확인'(가상 영수증 퀴즈)이 발생해 규칙대로 중단 → 미제출. 본인이 로그인 1회만 넘겨 주시면 바로 제출 가능."
+    "detail": "12-07 원터치 도우미에서 본인이 네이버폼 제출 완료."
   },
   {
     "id": 1491,
@@ -22583,32 +22583,34 @@
   {
     "cat": "이벤트",
     "org": "판타지아대구페스타",
-    "title": "[판타지아대구페스타] 팔로우 이벤트 (부분완료)",
-    "detail": "12-07 오전 1조: 유튜브 구독+페북 팔로우 완료. 인스타(@fantasiadaegu_official) 팔로우+좋아요 및 네이버폼(form.naver.com/response/GXa85osCb8v) 폰 제출 남음.",
+    "title": "[판타지아대구페스타] 팔로우 이벤트",
+    "detail": "12-07 오전 1조 유튜브+페북 완료 후 원터치 도우미에서 본인이 네이버폼 제출 완료.",
     "url": "https://form.naver.com/response/GXa85osCb8v",
-    "status": "부분 완료",
+    "status": "완료",
     "prize": "뚜레쥬르 1만원 (10명)",
     "deadline": "2026-12-07",
     "announce": "2026-12-08",
     "annStatus": "예정",
-    "annNote": "발표 2026-12-08 (네이버폼 미제출)",
+    "annNote": "발표 2026-12-08",
     "id": 1516,
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "ann": "예정"
   },
   {
     "cat": "설문",
     "org": "국립수산물품질관리원",
-    "title": "[국립수산물품질관리원] 천일염이력제 만족도 조사 (부분완료)",
-    "detail": "12-07 오전 1조: 네이버폼(form.naver.com/response/8AKpRaVnvVW) 네이버 로그인 벽으로 폰 제출 대기(@nfqs.mof 팔로우 포함).",
+    "title": "[국립수산물품질관리원] 천일염이력제 만족도 조사",
+    "detail": "12-07 원터치 도우미에서 본인이 유튜브 구독 인증샷 포함 네이버폼 제출 완료.",
     "url": "https://form.naver.com/response/8AKpRaVnvVW",
-    "status": "부분 완료",
+    "status": "완료",
     "prize": "네이버페이 5,000원 (110명)",
     "deadline": "2026-12-07",
     "announce": "2026-12-11",
     "annStatus": "예정",
-    "annNote": "발표 2026-12-11 (네이버폼 미제출)",
+    "annNote": "발표 2026-12-11",
     "id": 1517,
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "ann": "예정"
   },
   {
     "cat": "이벤트",
@@ -23881,7 +23883,7 @@
       const t = todayISO();
       const subAll = ENTRIES.filter(function (e) { return e.status !== '예정' && e.status !== '제외' && e.status !== '마감'; });
       const catCnt = function (arr, cat) { return arr.filter(function (e) { return e.cat === cat; }).length; };
-      setText('headerDate', '기준일 2026-12-07 10:12 (KST)');
+      setText('headerDate', '기준일 2026-12-07 18:15 (KST)');
       setText('allTotal', subAll.length);
       setText('allSub1', '설문·투표 ' + catCnt(subAll, '설문·투표') + ' · 이벤트 ' + catCnt(subAll, '이벤트') + ' · 공모전 ' + catCnt(subAll, '공모전'));
       const partialCnt = ENTRIES.filter(function (e) { return e.status === '부분 완료'; }).length;
