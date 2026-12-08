@@ -481,7 +481,7 @@
 <body>
   <header>
     <h1>응모 현황판</h1>
-    <span class="date" id="headerDate">기준일 2026-12-08 17:55 (KST)</span>
+    <span class="date" id="headerDate">기준일 2026-12-08 21:20 (KST)</span>
   </header>
 
   <a class="hub-back" href="hub/">🏠 전체 현황판</a>
@@ -24613,9 +24613,9 @@
     "cat": "인스타",
     "org": "대전문화재단",
     "title": "대전문화재단 팔로우 이벤트",
-    "detail": "12-08 11:35 인스타 팔로우·좋아요·댓글 완료(네이버폼 원터치 도우미).",
+    "detail": "12-08 11:35 인스타 팔로우·좋아요·댓글 완료 + 21:17 원터치 도우미 네이버폼 제출 완료.",
     "url": "https://www.instagram.com/p/Dgga7Zvzuec",
-    "status": "부분완료",
+    "status": "완료",
     "prize": "아메리카노",
     "deadline": "2026-12-08",
     "announce": "미정",
@@ -25498,14 +25498,14 @@
     "cat": "인스타/네이버폼",
     "org": "강서구청",
     "title": "강서구 SNS 만족도 설문",
-    "detail": "12-08 13:55 @pomelo_999__ 인스타 참여 완료, 네이버폼 폰 제출 대기",
-    "status": "부분완료",
+    "detail": "12-08 13:55 @pomelo_999__ 인스타 참여 완료 + 21:17 원터치 도우미 네이버폼 제출 완료.",
+    "status": "완료",
     "prize": "커피 5천·올리브영 2만",
     "url": "https://naver.me/FWTpveAZ",
     "deadline": "2026-12-08",
-    "announce": "미정",
+    "announce": "2026-12-11",
     "annStatus": "대기",
-    "annNote": "네이버폼 폰 제출 필요"
+    "annNote": "발표 2026-12-11"
   },
   {
     "id": 1711,
@@ -27006,7 +27006,7 @@
       const t = todayISO();
       const subAll = ENTRIES.filter(function (e) { return e.status !== '예정' && e.status !== '제외' && e.status !== '마감'; });
       const catCnt = function (arr, cat) { return arr.filter(function (e) { return e.cat === cat; }).length; };
-      setText('headerDate', '기준일 2026-12-07 18:15 (KST)');
+      setText('headerDate', '기준일 2026-12-08 21:20 (KST)');
       setText('allTotal', subAll.length);
       setText('allSub1', '설문·투표 ' + catCnt(subAll, '설문·투표') + ' · 이벤트 ' + catCnt(subAll, '이벤트') + ' · 공모전 ' + catCnt(subAll, '공모전'));
       const partialCnt = ENTRIES.filter(function (e) { return e.status === '부분 완료'; }).length;
