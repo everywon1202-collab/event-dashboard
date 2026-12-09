@@ -154,6 +154,15 @@
   .shots-head { font-size: 12px; font-weight: 700; color: var(--text-sub); margin: 0 0 8px; }
   .card-actions { display: flex; gap: 7px; margin-top: 12px; flex-wrap: wrap; }
   .field-chip { display: inline-block; text-align: left; background: var(--surface-sub); border: 1px solid var(--border); border-radius: 10px; padding: 9px 11px; font-size: 13.5px; font-weight: 600; color: var(--text); cursor: pointer; }
+  /* layout fixes: keep everything inside narrow phone screens */
+  #profileBar { box-sizing: border-box; }
+  @media (min-width: 822px) { #profileBar { margin: 12px auto 0 !important; } }
+  #profileBody > * { min-width: 0; width: 100%; }
+  .container > *, .card, .card-head, .card-title-wrap, .fields, .field-btn, .field-left { min-width: 0; }
+  .field-val, .copy-val, .card-title, .card-note, .card-meta { overflow-wrap: anywhere; }
+  .shots-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+  .shots-grid img { max-width: 100%; }
+  .shot-item { min-width: 0; max-width: 100%; }
 </style>
 </head>
 <body>
@@ -168,17 +177,17 @@
     </div>
   </header>
 
-<div id="profileBar" style="max-width:720px;margin:12px auto 0;padding:12px 14px;background:#fff;border:1px solid #e2e8f0;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.04);">
+<div id="profileBar" style="max-width:796px;margin:12px 12px 0;padding:12px 14px;background:var(--surface);border:1px solid var(--border);border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.04);">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-    <strong style="font-size:14px;color:#0f172a;">🔒 내 정보 (이 기기 브라우저에만 저장 · 깃허브 미저장)</strong>
-    <button type="button" id="toggleProfileBtn" onclick="toggleProfileBody()" style="font-size:12px;padding:4px 10px;border-radius:8px;border:1px solid #cbd5e1;background:#f8fafc;cursor:pointer;">접기/열기</button>
+    <strong style="font-size:14px;color:var(--text);">🔒 내 정보 (이 기기 브라우저에만 저장 · 깃허브 미저장)</strong>
+    <button type="button" id="toggleProfileBtn" onclick="toggleProfileBody()" style="font-size:12px;padding:4px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface-sub);color:var(--text);cursor:pointer;">접기/열기</button>
   </div>
   <div id="profileBody" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-    <input id="pfName" type="text" placeholder="이름" style="padding:8px;border:1px solid #cbd5e1;border-radius:8px;font-size:13px;">
-    <input id="pfPhone" type="tel" placeholder="연락처 (01012345678)" style="padding:8px;border:1px solid #cbd5e1;border-radius:8px;font-size:13px;">
-    <input id="pfEmail" type="email" placeholder="이메일" style="padding:8px;border:1px solid #cbd5e1;border-radius:8px;font-size:13px;">
-    <input id="pfBirth" type="text" placeholder="생년월일 (YYYY-MM-DD)" style="padding:8px;border:1px solid #cbd5e1;border-radius:8px;font-size:13px;">
-    <input id="pfAddr" type="text" placeholder="주소" style="grid-column:1/-1;padding:8px;border:1px solid #cbd5e1;border-radius:8px;font-size:13px;">
+    <input id="pfName" type="text" placeholder="이름" style="padding:8px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--surface-sub);color:var(--text);">
+    <input id="pfPhone" type="tel" placeholder="연락처 (01012345678)" style="padding:8px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--surface-sub);color:var(--text);">
+    <input id="pfEmail" type="email" placeholder="이메일" style="padding:8px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--surface-sub);color:var(--text);">
+    <input id="pfBirth" type="text" placeholder="생년월일 (YYYY-MM-DD)" style="padding:8px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--surface-sub);color:var(--text);">
+    <input id="pfAddr" type="text" placeholder="주소" style="grid-column:1/-1;padding:8px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--surface-sub);color:var(--text);">
     <button type="button" onclick="saveLocalProfile()" style="grid-column:1/-1;padding:9px;background:#03c75a;color:#fff;font-weight:700;border:none;border-radius:8px;cursor:pointer;font-size:13px;">내 기기에 저장 &amp; 복사 버튼에 적용</button>
   </div>
 </div>
@@ -6290,8 +6299,11 @@ function showToast(msg) {
   toastTimer = setTimeout(() => t.classList.remove("show"), 1600);
 }
 
-function copyBtn(btn, isSimple) {
-  const val = btn.getAttribute("data-copy") || "";
+function resolveMy(v) {
+  return (typeof window.resolveMyPlaceholders === "function") ? window.resolveMyPlaceholders(v) : v;
+}
+
+function copyToClipboard(val) {
   const ta = document.createElement("textarea");
   ta.value = val;
   ta.setAttribute("readonly", "");
@@ -6303,12 +6315,37 @@ function copyBtn(btn, isSimple) {
   let ok = false;
   try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
   document.body.removeChild(ta);
+  if (!ok && navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(val).catch(() => {});
+    ok = true;
+  }
+  return ok;
+}
+
+function flashLabel(btn, text) {
+  if (!btn.dataset.origLabel) btn.dataset.origLabel = btn.textContent;
+  btn.textContent = text;
+  clearTimeout(btn._labelTimer);
+  btn._labelTimer = setTimeout(() => { btn.textContent = btn.dataset.origLabel; }, 1500);
+}
+
+function copyBtn(btn, isSimple) {
+  const val = resolveMy(btn.getAttribute("data-copy") || "");
+  const isLink = btn.classList.contains("btn-open") && /^https?:\/\//.test(val);
+  if (isLink) {
+    let w = null;
+    try { w = window.open(val, "_blank"); if (w) w.opener = null; } catch (e) { w = null; }
+    const ok = copyToClipboard(val);
+    flashLabel(btn, w ? "열림 ✓" : "링크 복사됨 ✓");
+    showToast(w ? "새 탭에서 열었어요 (링크도 복사됨)" : (ok ? "팝업이 막혔어요. 복사된 링크를 붙여넣어 주세요" : "링크를 열지 못했어요"));
+    return;
+  }
+  const ok = copyToClipboard(val);
 
   if (ok) {
     if (isSimple) {
-      btn.textContent = "복사됨 ✓";
-      showToast("링크 복사됨!");
-      setTimeout(() => { btn.textContent = "링크 복사"; }, 1500);
+      flashLabel(btn, "복사됨 ✓");
+      showToast("복사됨: " + val);
     } else {
       btn.classList.add("copied");
       const pill = btn.querySelector(".copy-pill");
@@ -6474,21 +6511,18 @@ function openLightbox(src, filename) {
 }
 
 function copyText(btn, val) {
-  const ta = document.createElement("textarea");
-  ta.value = val;
-  ta.setAttribute("readonly", "");
-  ta.style.position = "fixed";
-  ta.style.left = "-9999px";
-  document.body.appendChild(ta);
-  ta.select();
-  ta.setSelectionRange(0, val.length);
-  let ok = false;
-  try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
-  document.body.removeChild(ta);
+  val = resolveMy(val || "");
+  const ok = copyToClipboard(val);
   if (ok) {
-    btn.textContent = "복사됨 ✓";
+    const pill = btn.querySelector(".copy-pill");
+    if (pill) {
+      btn.classList.add("copied");
+      pill.textContent = "복사됨 ✓";
+      setTimeout(() => { btn.classList.remove("copied"); pill.textContent = "복사"; }, 1500);
+    } else {
+      flashLabel(btn, "복사됨 ✓");
+    }
     showToast("복사됨: " + val);
-    setTimeout(() => { btn.textContent = "복사"; }, 1500);
   } else {
     showToast("복사가 막혔어요. 길게 눌러 복사해 주세요");
   }
@@ -6608,6 +6642,12 @@ syncDone();
       "{{MY_ADDR_SHORT}}": pf.addr || "주소미입력",
       "{{MY_ADDR_DONG}}": pf.addr || "",
       "{{MY_APT}}": ""
+    };
+    window.resolveMyPlaceholders = function(v){
+      if(!v || v.indexOf("{{MY_") === -1) return v;
+      let nv = v;
+      for(const [k,r] of Object.entries(map)) nv = nv.split(k).join(r);
+      return nv;
     };
     document.querySelectorAll("[data-copy],[data-val],.copy-val,.val-text,button").forEach(el => {
       ["data-copy","data-val"].forEach(attr => {
