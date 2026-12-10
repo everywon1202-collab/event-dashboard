@@ -68,6 +68,25 @@ s, n = re.subn(r"\(smsCheck\(e\) \? '📩 문자 체크 수정' : '📩 문자 �
 if n:
     notes.append("버튼 문구")
 
+# 5) 안전망: 위 패턴이 코드 모양 변화로 안 맞아도, 페이지 끝에서 title 없는 항목을 채워 검색 오류를 막는다
+NET_MARK = "<!-- [fix] safety-net -->"
+if NET_MARK not in s and "</body>" in s:
+    net = (NET_MARK + "\n<script>\n"
+           "  try {\n"
+           "    if (typeof ENTRIES !== 'undefined' && Array.isArray(ENTRIES)) {\n"
+           "      ENTRIES.forEach(function (e) {\n"
+           "        if (typeof e.title !== 'string' || !e.title) e.title = (e.org ? '[' + e.org + '] ' : '') + (e.name || ('#' + e.id));\n"
+           "        if (!e.date && e.appliedDate) e.date = e.appliedDate;\n"
+           "        if (e.detail == null && e.note) e.detail = e.note;\n"
+           "        if (e.cat == null) e.cat = '';\n"
+           "      });\n"
+           "    }\n"
+           "  } catch (err) {}\n"
+           "</script>\n")
+    i = s.rindex("</body>")
+    s = s[:i] + net + s[i:]
+    notes.append("안전망 스크립트")
+
 if s != orig:
     open(PATH, "w", encoding="utf-8").write(s)
     print("수정 적용:", ", ".join(notes))

@@ -1,0 +1,40 @@
+name: 사이트 배포 (필수 수정 자동 적용)
+
+# 피클 등 외부 업데이트가 index.html을 예전 코드로 덮어써도,
+# 배포할 때마다 tools/apply_fixes.py로 검색·결과 바꾸기 수정을 다시 넣어서 내보낸다.
+# main 브랜치 파일은 바꾸지 않는다(커밋 충돌 없음).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 필수 수정 적용 (배포용 사본에만)
+        run: python3 tools/apply_fixes.py index.html
+      - name: 배포 파일 준비
+        run: |
+          mkdir -p _site
+          rsync -a --exclude '.git' --exclude '.github' --exclude '_site' ./ _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

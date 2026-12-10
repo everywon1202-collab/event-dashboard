@@ -1522,5 +1522,18 @@
       updateValueCard();
     })();
   </script>
+<!-- [fix] safety-net -->
+<script>
+  try {
+    if (typeof ENTRIES !== 'undefined' && Array.isArray(ENTRIES)) {
+      ENTRIES.forEach(function (e) {
+        if (typeof e.title !== 'string' || !e.title) e.title = (e.org ? '[' + e.org + '] ' : '') + (e.name || ('#' + e.id));
+        if (!e.date && e.appliedDate) e.date = e.appliedDate;
+        if (e.detail == null && e.note) e.detail = e.note;
+        if (e.cat == null) e.cat = '';
+      });
+    }
+  } catch (err) {}
+</script>
 </body>
 </html>
