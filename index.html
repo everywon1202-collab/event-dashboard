@@ -1035,6 +1035,11 @@
       const a = annOf(e);
       return a === '발표대기' || a === '발표연기';
     }
+    // 결과 체크 버튼을 붙일 수 있는 건: 발표 대기·연기 + 미당첨(자동 처리 포함)도 당첨으로 다시 바꿀 수 있게
+    function canRecheck(e) {
+      const a = annOf(e);
+      return isPendingTarget(e) || a === '미당첨';
+    }
     let pendFilter = '전체';
     let PEND_OPEN = {};
     let INLINE_OPEN = {};
@@ -1480,9 +1485,9 @@
       const sms = showSmsUI(e);
       const smsDate = annDateOf(e);
       const smsFuture = !sms && isSmsCandidate(e) && smsDate && smsDate > todayISO() && !isAlreadyDecided(e);
-      const canCheck = !sms && isPendingTarget(e);
+      const canCheck = !sms && canRecheck(e);
       const inlineOpen = canCheck && !!INLINE_OPEN[String(e.id)];
-      const toggleLabel = inlineOpen ? '× 문자 체크 닫기' : (smsCheck(e) ? '📩 문자 체크 수정' : '📩 문자 체크');
+      const toggleLabel = inlineOpen ? '× 문자 체크 닫기' : (smsCheck(e) ? '📩 문자 체크 수정' : (annOf(e) === '미당첨' ? '✏️ 결과 바꾸기' : '📩 문자 체크'));
       return `
         <div class="item">
           <div class="item-top">
