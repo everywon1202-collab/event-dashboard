@@ -88,7 +88,7 @@
 - [x] 12/14 | 써모스 | 궁금한 주방용품 고르기 (인스타) | 키친웨어 신제품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322533-59541532&go=2 → 완료 (12/11)
 - [x] 12/14 | 숏챌 | 룰렛 당첨 댓글 (인스타) | 메가커피 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322419-76434b6e&go=2 → 완료 (12/11)
 - [x] 12/14 | 청주공항 | 500만명 축하 댓글 (인스타) | 중국 왕복 항공권 4명, 커피 쿠폰 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322418-138da405&go=2 → 완료 (12/11)
-- [ ] 12/14 | 목포시 | SNS 운영방향 설문 (인스타) | 치킨 세트 84명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322417-637e85c7&go=2
+- [ ] 12/14 | 목포시 | SNS 운영방향 설문 (인스타) | 치킨 세트 84명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322417-637e85c7&go=2 · 인스타 완료 · @mokpocity_story 프로필 폼(구독인증샷) 폰 제출 대기 (12/12)
 - [x] 12/14 | 자담치킨 | 이행시 댓글 (인스타) | 인형 키링 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322416-0af8007b&go=2 → 완료 (12/11)
 - [x] 12/14 | 하나투어 | 혼자 여행 경험 댓글 (인스타) | 메가커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322415-92ae0dc1&go=2 → 완료 (12/11)
 - [x] 12/14 | 판티오 | 광고 속 제품명 맞히기 (인스타) | 영양제 5명, 배민 5천 원 40명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322414-42331d39&go=2 → 완료 (12/11)
@@ -97,7 +97,7 @@
 - [x] 12/14 | 성남시의료원 | 영상 댓글 (유튜브) | 케이크 교환권 26명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322411-d814601a&go=2 → 완료 (12/11)
 - [ ] 12/14 | 인천 도시재생지원센터 | 포럼 영상 퀴즈 (인스타) | 뚜레쥬르 케이크 3명, 던킨 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322410-87cf218f&go=2
 - [x] 12/14 | 직접판매공제조합 | 베스트 콘텐츠 투표 (인스타) | 커피 쿠폰 40명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322409-8d2041ab&go=2 → 완료 (12/11)
-- [ ] 12/14 | 청렴부산 | SNS 만족도 설문 (인스타) | 맘스터치 세트 22명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322408-daf7f4ac&go=2
+- [x] 12/14 | 청렴부산 | SNS 만족도 설문 (인스타) | 맘스터치 세트 22명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322408-daf7f4ac&go=2 → 완료 (12/11)
 - [ ] 12/14 | 한국영유아보육교육진흥원 | 교사 응원 댓글 (유튜브) | BBQ 세트 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322407-762c8bd5&go=2 · 댓글 완료 / 네이버폼 폰 제출 대기 (12/11)
 - [x] 12/14 | 한국관광공사 | 떠나고 싶은 여행지 댓글 (유튜브) | 숙박권 2명, 네이버페이 1만 원 75명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322406-18a0f3f8&go=2 · 댓글 게시(숨김) / 네이버폼 폰 제출 대기 (12/11) · (12/11) 타 이벤트 OX폼 제출함 · 이 줄의 유튜브 댓글은 미착수 → 완료 (12/11)
 - [x] 12/14 | 신한라이프 | 한 줄 감상평 (유튜브) | 투썸 아메리카노 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322405-28489228&go=2 → 완료 (12/11)
@@ -114,7 +114,7 @@
 - [ ] 12/14 | 공연예술통합전산망 KOPIS | 만족도 조사 (인스타) | 투썸 아메리카노 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322338-732fdd88&go=2
 - [-] 12/14 | 사리풀빌라 | 경주 두 글자 댓글 (인스타) | 풀빌라 숙박권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322334-3bdc71af&go=2 → 실패: 12/7 이미 종료된 이벤트 (12/11)
 - [ ] 12/14 | 케어뱅크 | 최소 나이 맞히기 (인스타) | 메가커피 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322329-7985608d&go=2
-- [ ] 12/14 | 영양군체육회 | 겨울축제 리그램 (인스타) | 투썸 아메리카노 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322328-da45f5b7&go=2
+- [-] 12/14 | 영양군체육회 | 겨울축제 리그램 (인스타) | 투썸 아메리카노 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322328-da45f5b7&go=2 → 실패: 리그램(피드/스토리 공유) 필수 (12/11)
 - [x] 12/14 | 한성백제박물관 | 유물 퀴즈 (인스타) | 투썸 1만 원 150명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322316-612f2f66&go=2 → 완료 (12/11)
 - [ ] 12/14 | 온리원 키즈 | 겨울간식 댓글 (인스타) | 네이버페이 1명, GS25 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322577-76c7e247&go=2
 - [x] 12/14 | 한국사회보장정보원 | ESG 우수사례 투표 (웹사이트) | 경품 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322576-0bbe9302&go=2 → 완료: 기응모 확인 (12/11)
@@ -143,7 +143,7 @@
 - [x] 12/15 | 부산시 소상공인활력증진센터 | 사행시 (인스타) | 밀키트 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322458-1e1bf15b&go=2 → 완료 (12/11)
 - [ ] 12/15 | 고흥군 | 기차 발사체 순간포착 (인스타) | 라떼 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322457-b2c6aade&go=2 · 댓글 완료 · 릴스 캡처 네이버폼 폰 제출 대기 (https://naver.me/GGGXqtEb) (12/11)
 - [x] 12/15 | 뱅크잇 | 금융앱·키오스크 경험 댓글 (인스타) | 네이버페이 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322456-90072c31&go=2 → 완료 (12/11)
-- [ ] 12/15 | 밀워키코리아 | 새해 덕담 댓글 (인스타) | 달력, 럭키박스 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322455-891c41d9&go=2
+- [ ] 12/15 | 밀워키코리아 | 새해 덕담 댓글 (인스타) | 달력, 럭키박스 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322455-891c41d9&go=2 · 인스타 완료 · 프로필 참여폼 폰 제출 대기 (12/12)
 - [x] 12/15 | 코오롱몰 | 연말룩 코디 댓글 (인스타) | 패션 아이템 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322454-4ad9c8dc&go=2 → 완료 (12/11)
 - [x] 12/15 | 제주항공 | 기억에 남는 콘텐츠 댓글 (인스타) | 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322453-a4dffe72&go=2 → 완료 (12/11)
 - [x] 12/15 | 닥터에디션 | 코 건강 초성퀴즈 (인스타) | 네이버페이 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322452-bb03a442&go=2 → 완료 (12/11)
@@ -176,13 +176,13 @@
 - [x] 12/15 | 경남청년 | 채널 설문 (인스타) | 올리브영 5천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322425-966d47fc&go=2 → 완료 (12/11)
 - [x] 12/15 | 경상북도개발공사 | 임대주택 수요조사 (인스타) | 커피 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322424-57ed7614&go=2 → 완료 (12/11)
 - [x] 12/15 | 부산 남구 | 최고 영상 투표 (인스타) | 투썸 케이크 35명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322423-029997e7&go=2 → 완료 (12/11)
-- [ ] 12/15 | 충북경제자유구역청 | 사다리 퀴즈 (인스타) | 네이버페이 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322422-dfd0b124&go=2
+- [ ] 12/15 | 충북경제자유구역청 | 사다리 퀴즈 (인스타) | 네이버페이 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322422-dfd0b124&go=2 · 인스타 완료 · @cbfez 프로필 폼 폰 제출 대기 (12/12)
 - [x] 12/15 | 카누 | 디카페인 필요도 댓글과 폼 제출 (인스타) | 에어팟 52명 외 509명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322421-c128d751&go=2 → 완료 (12/11)
 - [x] 12/15 | 동신항운 | 기차 이모지 댓글 (인스타) | 융프라우 달력 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322420-4b2145cc&go=2 → 완료 (12/11)
 - [-] 12/15 | 강원랜드 마음채움센터(블로그) | 하루 이모지 댓글 (블로그) | 네이버페이 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322357-e97f8109&go=2 → 실패: 네이버 블로그 댓글 — 블로그 로그인 필요로 대행 불가 (12/11)
 - [x] 12/15 | 강원랜드 마음채움센터(인스타) | 하루 이모지 댓글 (인스타) | 네이버페이 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322356-fdde1d65&go=2 → 완료 (12/11)
 - [-] 12/15 | 한국저작권위원회 | 뉴스레터 신규 구독 (인스타) | BBQ 세트 외 150명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322346-399c2581&go=2 → 실패: 게시물이 12/7 종료된 강의 추천 이벤트 (12/11)
-- [ ] 12/15 | 대한민국 국가어항 | 욕지항 삼행시 (인스타) | 네이버페이 10만 원 5명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322337-d2573cbd&go=2
+- [-] 12/15 | 대한민국 국가어항 | 욕지항 삼행시 (인스타) | 네이버페이 10만 원 5명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322337-d2573cbd&go=2 → 실패: 리그램(피드/스토리 공유) 필수 (12/11)
 - [ ] 12/16 | 한국항공우주산업 | KAI 영상 응원 댓글 (인스타) | 네이버 상품권 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322650-a1f5f0be&go=2
 - [x] 12/16 | 서운동산 | 크리스마스 눈 예측 댓글 (인스타) | 케이크 11명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322649-53ca8d6a&go=2 → 완료 (12/11)
 - [x] 12/16 | 비상교육 맘앤톡 | 산타에게 소원 댓글 (인스타) | 다이소 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322643-7b4cdc1b&go=2 → 완료 (12/11)
@@ -194,7 +194,7 @@
 - [x] 12/16 | 전북특별자치도 | 홍보채널 설문 (인스타) | 투썸 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322605-83a131c0&go=2 → 완료 (12/11)
 - [x] 12/16 | 윤선생 | 칭찬 댓글 (인스타) | 투썸 케이크 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322600-dbdcc225&go=2 → 완료 (12/11)
 - [x] 12/16 | 오뚜기 | 8자 응원문구 댓글 (인스타) | 헤드폰 세트 6명, 컵면 세트 88명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322590-df489402&go=2 → 완료 (12/11)
-- [ ] 12/16 | 제주시 | 제주특산물 댓글 (인스타) | 스타벅스 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322621-e50cd8a1&go=2
+- [ ] 12/16 | 제주시 | 제주특산물 댓글 (인스타) | 스타벅스 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322621-e50cd8a1&go=2 · 댓글 완료 · 유튜브 @wowjejusi 구독+구글폼(forms.gle/2SkwRvRa6yZtLYPQA) 대기 (12/12)
 - [-] 12/16 | 동아제약 | 따뜻한 한잔 순간 댓글 (인스타) | 레몬즙 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322687-121d310a&go=2 → 실패: 12/9 이미 종료된 이벤트 (12/11)
 - [x] 12/16 | 문화다양성아카이브 | 설문 (인스타) | 편의점 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322675-2823736b&go=2 → 완료 (12/11)
 - [ ] 12/16 | 경기도자원봉사센터 | 홍보 만족도 설문 (인스타) | 커피 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322669-2993f4ce&go=2 · (12/11) 확인: 봉공이 크리스마스 댓글 이벤트는 참여 완료, 이 줄의 홍보 만족도 설문은 미착수
@@ -202,31 +202,31 @@
 - [x] 12/16 | 클레이아크김해미술관 | 송년행사 이름 맞히기 (인스타) | GS25 1만 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322653-13f77da3&go=2 → 완료 (12/11)
 - [ ] 12/16 | 서울경제진흥원 | 인권존중 응원 댓글 (인스타) | 메가커피 세트 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322546-4e76c4e5&go=2 · 인스타 3종 완료 · 네이버폼 폰 제출 대기 (https://naver.me/GvWw1GUQ) (12/11)
 - [ ] 12/16 | 대구 동구 | SNS 만족도 설문 (인스타) | 스타벅스 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322544-81c7a187&go=2
-- [ ] 12/16 | GKL | 방한 관광객 목표 맞히기 (인스타) | 투썸 스초생 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322542-864bbdfc&go=2
+- [x] 12/16 | GKL | 방한 관광객 목표 맞히기 (인스타) | 투썸 스초생 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322542-864bbdfc&go=2 → 완료 (12/11)
 - [ ] 12/16 | 청양군 | 블루베리 도감 퀴즈 (유튜브) | 네이버페이 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322484-fbfbc4ef&go=2
 - [x] 12/16 | 외교부 | 영상 시청 참여 (유튜브) | 네이버페이 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322483-bfed3fc6&go=2 → 완료 (12/11)
 - [x] 12/16 | 경기도 캐릭터 봉공이 | 행복한 추억 댓글 (인스타) | 아웃백 3만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322482-204ac54b&go=2 → 완료 (12/11)
 - [ ] 12/16 | 대전지역사회서비스지원단 | 홈페이지 만족도 설문 (인스타) | 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322481-19a6db57&go=2
 - [ ] 12/16 | 한국폴리텍대학 | 산타 선물 AI 이미지 만들기 (인스타) | 메가커피 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322480-42ebe56a&go=2
-- [ ] 12/16 | 올더뮤 | 제품명 맞히기 (인스타) | 이노베리 밸런스 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322479-60623970&go=2
+- [x] 12/16 | 올더뮤 | 제품명 맞히기 (인스타) | 이노베리 밸런스 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322479-60623970&go=2 → 완료 (12/11)
 - [x] 12/16 | 농어업농어촌특별위원회 | SNS 만족도 설문 (인스타) | 커피 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322478-71e1e618&go=2 → 완료 (12/11)
 - [ ] 12/16 | 지식재산처 | 정책소통 투표 (인스타) | 치킨 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322477-f5637a6f&go=2 · 댓글 완료 · 정책소통k.com 국민심사+구글폼(forms.gle/pBW1RNH9FT3dGK3c7) 직접 처리 대기 (12/11)
 - [-] 12/16 | 한국장기조직기증원 | 기증자 가족 응원 댓글 (웹사이트) | 모바일 이용권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322476-3a79f33a&go=2 → 제외 (게시물 삭제/비공개, 12/11)
 - [x] 12/16 | LS엠트론 | 대표 컬러 퀴즈 (인스타) | 네이버페이 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322475-1908cd43&go=2 → 완료: 팔로우·좋아요·컬러 퀴즈 댓글 (12/11)
 - [x] 12/16 | 온리원 라이브 | 학습기능 댓글 (인스타) | 다이소 상품권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322474-d7642cc3&go=2 → 완료 (12/11)
-- [ ] 12/16 | 우지커피 | 드라마 속 메뉴 맞히기 (인스타) | 우지커피 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322473-79ec2109&go=2
+- [x] 12/16 | 우지커피 | 드라마 속 메뉴 맞히기 (인스타) | 우지커피 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322473-79ec2109&go=2 → 완료 (12/11)
 - [x] 12/16 | 엘지명가 | 바꾸고 싶은 가전 댓글 (인스타) | 에어프라이어 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322472-93f85105&go=2 → 완료 (12/11)
 - [-] 12/16 | 야마자키 | 팔로우하고 제품 고르기 (인스타) | 생활용품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322471-b004d1e9&go=2 → 실패: 게시물 삭제 (페이지를 사용할 수 없습니다) (12/11)
 - [x] 12/16 | 동성로 | 공연 기대평 (인스타) | 투썸 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322470-429ba5b2&go=2 → 완료 (12/11)
 - [x] 12/16 | 뉴케어 | 축하 댓글 (인스타) | 고칼슘 영양갱 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322469-e7669200&go=2 → 완료 (12/11)
 - [-] 12/16 | 한국콘텐츠진흥원 | 희망 콘텐츠 댓글 (블로그) (블로그) | 네이버페이 5만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322468-047cceb3&go=2 → 실패: 네이버 블로그 로그인 필수 (원격 차단) (12/11)
-- [ ] 12/16 | 울산 북구 | 겨울바다 명소 맞히기 (인스타) | 피자 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322467-d088f723&go=2
+- [-] 12/16 | 울산 북구 | 겨울바다 명소 맞히기 (인스타) | 피자 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322467-d088f723&go=2 → 실패: 울산 거주자 제한 + 구정소식지 우편 배송 (12/11)
 - [ ] 12/16 | 한국도자재단 | OX퀴즈 (인스타) | 네이버페이 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322466-f5712523&go=2 · 댓글 완료 · 인증샷 폼 폰 제출 대기 (12/11)
 - [-] 12/16 | 울산광역시의회 | SNS 만족도 설문 (인스타) | 올리브영 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322465-f2084ea5&go=2 → 실패: 폼 응답 종료 (12/11)
 - [x] 12/16 | 오드로이 | 숨은 단어 찾기 (인스타) | 뷰티제품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322464-1bb72bce&go=2 → 완료 (12/11)
 - [ ] 12/16 | 한국보건의료정보원 | 뉴스레터 구독, 지인 태그 (인스타) | 투썸 케이크 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322463-0aa6e509&go=2 · 팔로우·좋아요·지인태그 완료 · 뉴스레터+네이버폼 폰 제출 대기 (12/11)
 - [x] 12/16 | 함양군 | 친구 태그 (인스타) | 치킨 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322365-66dfa176&go=2 → 완료 (12/11)
-- [ ] 12/16 | 국가기록원 | 기록포털 퀴즈 (인스타) | 커피 1만 원 120명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322354-466d4da3&go=2
+- [ ] 12/16 | 국가기록원 | 기록포털 퀴즈 (인스타) | 커피 1만 원 120명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322354-466d4da3&go=2 · 정답 댓글 완료 · 카드뉴스 QR 링크 미확인 (12/12)
 - [ ] 12/16 | 아르코 대학로예술극장 | 홍보채널 설문 (인스타) | 문화상품권 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322323-bc9233d3&go=2
 - [x] 12/17 | JDC (제주국제자유도시개발센터) | 계정 팔로우, 게시물 좋아요, 영리더스포럼 퀴즈 정답 댓글 | 편의점 5천 원 10명 | https://www.instagram.com/p/DgY3Lfnvq_k/ → 완료 (12/11)
 - [ ] 12/17 | HSAD | 영상 댓글 (유튜브) (유튜브) | 네이버페이 1만 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322691-4338b015&go=2
