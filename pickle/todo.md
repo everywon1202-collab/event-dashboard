@@ -154,7 +154,7 @@
 - [ ] 12/15 | 서울도서관 | SNS 만족도 설문 (인스타) | 편의점 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322447-f64db5cd&go=2
 - [ ] 12/15 | 들락날락 충북 | 인생 여행지 댓글 (인스타) | 네이버페이 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322446-e4b8be27&go=2
 - [x] 12/15 | 은행연합회 | 빈칸 댓글 (인스타) | 올리브영 3만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322445-39c6a789&go=2 → 완료 (12/11)
-- [ ] 12/15 | 행정안전부 | AI 민주정부 OX퀴즈 (인스타) | 네이버페이 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322444-89ab2166&go=2
+- [-] 12/15 | 행정안전부 | AI 민주정부 OX퀴즈 (인스타) | 네이버페이 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322444-89ab2166&go=2 → 실패: 103 행정안전부와 동일 게시물 중복 (1인 1회) (12/11)
 - [x] 12/15 | 항공일자리센터 | 숏츠 댓글 (유튜브) | 케이크+커피 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322443-96f92eb6&go=2 → 완료 (12/11)
 - [ ] 12/15 | 국가유산진흥원 | 유튜브 감상평 (유튜브) | 아메리카노 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322442-76a25c7f&go=2 · 댓글 완료 / 네이버폼 폰 제출 대기 (12/11)
 - [x] 12/15 | 대구광역시 | 영상 감상평 (유튜브) | 편의점 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322441-8e191575&go=2 → 완료 (12/11)
@@ -180,19 +180,19 @@
 - [ ] 12/15 | 카누 | 디카페인 필요도 댓글과 폼 제출 (인스타) | 에어팟 52명 외 509명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322421-c128d751&go=2
 - [x] 12/15 | 동신항운 | 기차 이모지 댓글 (인스타) | 융프라우 달력 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322420-4b2145cc&go=2 → 완료 (12/11)
 - [-] 12/15 | 강원랜드 마음채움센터(블로그) | 하루 이모지 댓글 (블로그) | 네이버페이 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322357-e97f8109&go=2 → 실패: 네이버 블로그 댓글 — 블로그 로그인 필요로 대행 불가 (12/11)
-- [ ] 12/15 | 강원랜드 마음채움센터(인스타) | 하루 이모지 댓글 (인스타) | 네이버페이 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322356-fdde1d65&go=2
+- [x] 12/15 | 강원랜드 마음채움센터(인스타) | 하루 이모지 댓글 (인스타) | 네이버페이 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322356-fdde1d65&go=2 → 완료 (12/11)
 - [ ] 12/15 | 한국저작권위원회 | 뉴스레터 신규 구독 (인스타) | BBQ 세트 외 150명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322346-399c2581&go=2
 - [ ] 12/15 | 대한민국 국가어항 | 욕지항 삼행시 (인스타) | 네이버페이 10만 원 5명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322337-d2573cbd&go=2
 - [ ] 12/16 | 한국항공우주산업 | KAI 영상 응원 댓글 (인스타) | 네이버 상품권 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322650-a1f5f0be&go=2
 - [ ] 12/16 | 서운동산 | 크리스마스 눈 예측 댓글 (인스타) | 케이크 11명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322649-53ca8d6a&go=2
-- [ ] 12/16 | 비상교육 맘앤톡 | 산타에게 소원 댓글 (인스타) | 다이소 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322643-7b4cdc1b&go=2
+- [x] 12/16 | 비상교육 맘앤톡 | 산타에게 소원 댓글 (인스타) | 다이소 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322643-7b4cdc1b&go=2 → 완료 (12/11)
 - [ ] 12/16 | 한국만화영상진흥원 | 수상작 응원 댓글 (유튜브) | 커피 쿠폰 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322639-363ab8f7&go=2
 - [ ] 12/16 | 부산시설공단 | 적극행정 우수사례 투표 (인스타) | 커피 쿠폰 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322633-6301cc21&go=2
 - [ ] 12/16 | 한국해양수산개발원 | 홍보효과 설문 (인스타) | 투썸 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322619-bf6ef407&go=2
 - [ ] 12/16 | 사학연금 | 홍보성과 설문 (인스타) | 기프티콘 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322612-82d43922&go=2
 - [ ] 12/16 | 산업연구원 | 홈페이지 만족도 설문 (인스타) | 음료권 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322609-e0f8e89f&go=2
 - [ ] 12/16 | 전북특별자치도 | 홍보채널 설문 (인스타) | 투썸 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322605-83a131c0&go=2
-- [ ] 12/16 | 윤선생 | 칭찬 댓글 (인스타) | 투썸 케이크 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322600-dbdcc225&go=2
+- [x] 12/16 | 윤선생 | 칭찬 댓글 (인스타) | 투썸 케이크 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322600-dbdcc225&go=2 → 완료 (12/11)
 - [ ] 12/16 | 오뚜기 | 8자 응원문구 댓글 (인스타) | 헤드폰 세트 6명, 컵면 세트 88명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322590-df489402&go=2
 - [ ] 12/16 | 제주시 | 제주특산물 댓글 (인스타) | 스타벅스 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322621-e50cd8a1&go=2
 - [ ] 12/16 | 동아제약 | 따뜻한 한잔 순간 댓글 (인스타) | 레몬즙 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322687-121d310a&go=2
