@@ -210,7 +210,7 @@
 - [ ] 12/16 | 한국폴리텍대학 | 산타 선물 AI 이미지 만들기 (인스타) | 메가커피 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322480-42ebe56a&go=2
 - [x] 12/16 | 올더뮤 | 제품명 맞히기 (인스타) | 이노베리 밸런스 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322479-60623970&go=2 → 완료 (12/11)
 - [x] 12/16 | 농어업농어촌특별위원회 | SNS 만족도 설문 (인스타) | 커피 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322478-71e1e618&go=2 → 완료 (12/11)
-- [ ] 12/16 | 지식재산처 | 정책소통 투표 (인스타) | 치킨 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322477-f5637a6f&go=2 · 댓글 완료 · 정책소통k.com 국민심사+구글폼(forms.gle/pBW1RNH9FT3dGK3c7) 직접 처리 대기 (12/11)
+- [ ] 12/16 | 지식재산처 | 정책소통 투표 (인스타) | 치킨 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322477-f5637a6f&go=2 · 댓글 완료 · 정책소통k.com 국민심사+구글폼(forms.gle/pBW1RNH9FT3dGK3c7) 직접 처리 대기 (12/11) · 네이버 로그인 필요한 투표(form.naver.com/response/4xuXAnzHhCB) 남음 (12/12)
 - [-] 12/16 | 한국장기조직기증원 | 기증자 가족 응원 댓글 (웹사이트) | 모바일 이용권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322476-3a79f33a&go=2 → 제외 (게시물 삭제/비공개, 12/11)
 - [x] 12/16 | LS엠트론 | 대표 컬러 퀴즈 (인스타) | 네이버페이 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322475-1908cd43&go=2 → 완료: 팔로우·좋아요·컬러 퀴즈 댓글 (12/11)
 - [x] 12/16 | 온리원 라이브 | 학습기능 댓글 (인스타) | 다이소 상품권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322474-d7642cc3&go=2 → 완료 (12/11)
@@ -231,7 +231,7 @@
 - [x] 12/17 | JDC (제주국제자유도시개발센터) | 계정 팔로우, 게시물 좋아요, 영리더스포럼 퀴즈 정답 댓글 | 편의점 5천 원 10명 | https://www.instagram.com/p/DgY3Lfnvq_k/ → 완료 (12/11)
 - [ ] 12/17 | HSAD | 영상 댓글 (유튜브) (유튜브) | 네이버페이 1만 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322691-4338b015&go=2
 - [-] 12/17 | 컴포즈커피 | 겨울음료 댓글 (인스타) | 5천 원 금액권 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322672-068b7f09&go=2 → 실패: 12/4~12/11 이미 마감 (12/11)
-- [ ] 12/17 | 솔브 | 숫자 30 개수 맞히기 (인스타) | 올리브영 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322662-fb27c536&go=2
+- [x] 12/17 | 솔브 | 숫자 30 개수 맞히기 (인스타) | 올리브영 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322662-fb27c536&go=2 → 완료 (12/11)
 - [x] 12/17 | 행정안전부 | 지역경제 초성퀴즈 (인스타) | 디지털 상품권 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322654-24e2c8a9&go=2 → 완료 (12/11)
 - [ ] 12/17 | 루나 | 팔로우 (인스타) | 컨실러 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322652-699fcf65&go=2
 - [x] 12/17 | 서울특별시체육회 | MVP 감사 댓글 (인스타) | 배민 1만 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322636-41737ef2&go=2 → 완료 (12/11)
