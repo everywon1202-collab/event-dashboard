@@ -76,7 +76,7 @@
 - [ ] 12/13 | 6G Vision Fest | 행사 만족도 설문 (인스타) | 편의점 상품권 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322384-e14351b5&go=2
 - [x] 12/13 | 참좋은여행 | 디저트 퀴즈 (인스타) | 해태 윈터박스 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322383-2816c81d&go=2 → 완료 (12/11)
 - [ ] 12/13 | 국립평화통일민주교육원 | 영상 응원 (인스타) | 편의점 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322382-46eb947c&go=2
-- [ ] 12/13 | 중앙응급의료센터 | 종사자 응원 댓글 (인스타) | 메가커피 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322381-4cf29ec9&go=2
+- [x] 12/13 | 중앙응급의료센터 | 종사자 응원 댓글 (인스타) | 메가커피 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322381-4cf29ec9&go=2 → 완료 (12/11)
 - [x] 12/13 | KIA 타이거즈 | SNS 운영 설문 (인스타) | 구단 굿즈 40명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322380-f9d6289b&go=2 → 완료 (12/11)
 - [ ] 12/14 | 한국문화예술위원회 (아르코) | 프로필 링크 설문(약 5분) 후 응모 | 투썸 아메리카노 선착순 150명, 올리브영 1만 원 추첨 26명 | 로그인 후 확인: 링크 없음, 기관 공식 인스타에서 게시물 찾기
 - [x] 12/14 | 백호돌이 | 운동 예상기록 댓글 (유튜브) | 백호돌이 트리 인형 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322571-ff839c42&go=2 → 완료 (12/11)
