@@ -211,7 +211,7 @@
 - [ ] 12/16 | 올더뮤 | 제품명 맞히기 (인스타) | 이노베리 밸런스 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322479-60623970&go=2
 - [ ] 12/16 | 농어업농어촌특별위원회 | SNS 만족도 설문 (인스타) | 커피 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322478-71e1e618&go=2
 - [ ] 12/16 | 지식재산처 | 정책소통 투표 (인스타) | 치킨 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322477-f5637a6f&go=2
-- [ ] 12/16 | 한국장기조직기증원 | 기증자 가족 응원 댓글 (웹사이트) | 모바일 이용권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322476-3a79f33a&go=2
+- [-] 12/16 | 한국장기조직기증원 | 기증자 가족 응원 댓글 (웹사이트) | 모바일 이용권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322476-3a79f33a&go=2 → 제외 (게시물 삭제/비공개, 12/11)
 - [ ] 12/16 | LS엠트론 | 대표 컬러 퀴즈 (인스타) | 네이버페이 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322475-1908cd43&go=2
 - [x] 12/16 | 온리원 라이브 | 학습기능 댓글 (인스타) | 다이소 상품권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322474-d7642cc3&go=2 → 완료 (12/11)
 - [ ] 12/16 | 우지커피 | 드라마 속 메뉴 맞히기 (인스타) | 우지커피 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322473-79ec2109&go=2
@@ -312,7 +312,7 @@
 - [ ] 12/20 | 공주시 | 연말 격려 댓글 (인스타) | 투썸 케이크 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322526-3297f3c2&go=2
 - [ ] 12/20 | 동행복권 | 우수콘텐츠 투표 (블로그, 복권 구매 요구 시 멈추기) (블로그) | CU 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322523-a5b93717&go=2
 - [x] 12/20 | 한국어촌어항공단 | 어촌여행 영상 감상평 (유튜브) | 신세계 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322519-367697b5&go=2 → 완료 (12/11)
-- [ ] 12/20 | 한국은행 | 국제금융 통계 퀴즈 (인스타) | 컴포즈 아메리카노 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322518-fcc48712&go=2
+- [ ] 12/20 | 한국은행 | 국제금융 통계 퀴즈 (인스타) | 컴포즈 아메리카노 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322518-fcc48712&go=2 · 댓글 완료 · 네이버폼 폰 제출 대기 (https://naver.me/5RAg5nCR, 12/11)
 - [ ] 12/20 | 한국토지주택공사 | SNS 개선의견 댓글 (인스타) | 네이버페이 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322513-0cfdedb5&go=2 · 댓글 완료 · 구글폼 제출 대기 (linktr.ee/2026lhpr) (12/11)
 - [ ] 12/20 | 대전 동구 | SNS 만족도 조사 (인스타) | 네이버페이 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322508-ce913c92&go=2
 - [ ] 12/20 | 우체국쇼핑 | 비밀퀴즈 (인스타) | 온라인상품권 3천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322505-cb9fae91&go=2
