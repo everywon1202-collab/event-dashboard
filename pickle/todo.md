@@ -104,7 +104,7 @@
 - [ ] 12/14 | 용인관광 | 보카패스 명소 퀴즈 (인스타) | 케이크·치킨·투어패스 28명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322404-a4a59138&go=2 · 댓글 완료 · 네이버폼 폰 제출 대기 (https://naver.me/x8k1n4kP) (12/11)
 - [x] 12/14 | 맥심티오피 | 올해 최고 기록 댓글 (인스타) | 티오피 1박스 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322403-14a55156&go=2 → 완료 (12/11)
 - [x] 12/14 | 르그랑코리아 | 광고 응원 댓글 (인스타) | 배민 5만 원 1명 외 41명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322402-13220a6f&go=2 → 완료 (12/11)
-- [ ] 12/14 | 국립어린이과학관 | AI 축하작품 만들기 (인스타) | 배민 4만 원 외 99명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322401-35a131d6&go=2
+- [-] 12/14 | 국립어린이과학관 | AI 축하작품 만들기 (인스타) | 배민 4만 원 외 99명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322401-35a131d6&go=2 → 실패: AI 작품 개인 인스타 게시물 업로드 필수 (12/11)
 - [-] 12/14 | 대한상공회의소 소플 | 우수 댓글 (웹사이트) | 네이버페이 5천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322400-6df1faa3&go=2 → 실패: sople.me/event/354992 '교양이연구소 우수댓글 이벤트' — 소플 자체 로그인 후 앱·웹 안에 (12/11)
 - [x] 12/14 | 코웨이 | 방송 알림 신청 (웹사이트) | 바나나우유 1,000명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322399-f253a2ef&go=2 → 완료 (12/11)
 - [ ] 12/14 | 국무조정실 규제정책 | 팔로우 인증 (인스타) | 치킨 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322398-dca62abf&go=2 · 댓글 완료 · 네이버폼 폰 제출 대기 (https://naver.me/5t7pjfZI) (12/11)
@@ -183,7 +183,7 @@
 - [x] 12/15 | 강원랜드 마음채움센터(인스타) | 하루 이모지 댓글 (인스타) | 네이버페이 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322356-fdde1d65&go=2 → 완료 (12/11)
 - [-] 12/15 | 한국저작권위원회 | 뉴스레터 신규 구독 (인스타) | BBQ 세트 외 150명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322346-399c2581&go=2 → 실패: 게시물이 12/7 종료된 강의 추천 이벤트 (12/11)
 - [-] 12/15 | 대한민국 국가어항 | 욕지항 삼행시 (인스타) | 네이버페이 10만 원 5명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322337-d2573cbd&go=2 → 실패: 리그램(피드/스토리 공유) 필수 (12/11)
-- [ ] 12/16 | 한국항공우주산업 | KAI 영상 응원 댓글 (인스타) | 네이버 상품권 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322650-a1f5f0be&go=2
+- [ ] 12/16 | 한국항공우주산업 | KAI 영상 응원 댓글 (인스타) | 네이버 상품권 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322650-a1f5f0be&go=2 · 댓글+캡처 후 네이버폼 폰 제출 필요 (12/12)
 - [x] 12/16 | 서운동산 | 크리스마스 눈 예측 댓글 (인스타) | 케이크 11명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322649-53ca8d6a&go=2 → 완료 (12/11)
 - [x] 12/16 | 비상교육 맘앤톡 | 산타에게 소원 댓글 (인스타) | 다이소 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322643-7b4cdc1b&go=2 → 완료 (12/11)
 - [ ] 12/16 | 한국만화영상진흥원 | 수상작 응원 댓글 (유튜브) | 커피 쿠폰 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322639-363ab8f7&go=2
@@ -315,7 +315,7 @@
 - [ ] 12/20 | 한국은행 | 국제금융 통계 퀴즈 (인스타) | 컴포즈 아메리카노 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322518-fcc48712&go=2 · 댓글 완료 · 네이버폼 폰 제출 대기 (https://naver.me/5RAg5nCR, 12/11)
 - [x] 12/20 | 한국토지주택공사 | SNS 개선의견 댓글 (인스타) | 네이버페이 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322513-0cfdedb5&go=2 · 댓글 완료 · 구글폼 제출 대기 (linktr.ee/2026lhpr) (12/11) → 완료 (12/11)
 - [ ] 12/20 | 대전 동구 | SNS 만족도 조사 (인스타) | 네이버페이 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322508-ce913c92&go=2
-- [ ] 12/20 | 우체국쇼핑 | 비밀퀴즈 (인스타) | 온라인상품권 3천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322505-cb9fae91&go=2
+- [x] 12/20 | 우체국쇼핑 | 비밀퀴즈 (인스타) | 온라인상품권 3천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322505-cb9fae91&go=2 → 완료 (12/11)
 - [ ] 12/20 | 대한민국 구석구석 | 오디 만족도 조사 (웹사이트) | 헤드폰·캐리어 외 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322504-da5047ff&go=2
 - [ ] 12/20 | 고양산업진흥원 | SNS 만족도 설문 (인스타) | 투썸 케이크, 메가커피 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322539-6d2b5988&go=2
 - [-] 12/20 | 울산광역시 | 눈덩이 게임 (인스타) | 교촌·배라·투썸·CU 500명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322358-8354c1aa&go=2 → 실패: 카카오톡 채널 추가 응모 (12/11)
@@ -342,7 +342,7 @@
 - [x] 12/22 | 한국어촌어항공단 | 수산부산물 영상퀴즈 (인스타) | 커피 상품권 외 68명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322344-c96f2238&go=2 → 완료 (12/11)
 - [x] 12/22 | 햄킷 | 신제품 이름 댓글 (인스타) | 마라탕 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322325-c9d7f67a&go=2 → 완료 (12/11)
 - [ ] 12/23 | 서울시50플러스재단 | 만족도 조사 (웹사이트) | 치킨 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322668-8d671955&go=2
-- [ ] 12/23 | 유니스터디 | 산타 소원 댓글 (인스타) | 버거 세트 외 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322667-c006c432&go=2
+- [x] 12/23 | 유니스터디 | 산타 소원 댓글 (인스타) | 버거 세트 외 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322667-c006c432&go=2 → 완료 (12/11)
 - [x] 12/23 | 행정안전부 | 집중안전점검 대상시설 고르기 (웹사이트) | 편의점 1만 원 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322655-4be4f81e&go=2 → 완료 (12/11)
 - [ ] 12/23 | 계룡시 | 영상 시청 참여 (유튜브) | 케이크 외 18명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322637-9f452f8b&go=2
 - [ ] 12/23 | 용산공원 | 용플루언서 2편 댓글 (유튜브) | 네이버페이 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322632-24592cc3&go=2
@@ -380,7 +380,7 @@
 - [ ] 12/31 | 비짓전남광주 | SNS 만족도 설문 (인스타) | 신세계 5만 원 외 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322521-2462882e&go=2
 - [ ] 12/31 | 인사혁신처 | 홍보 문구 공모 (웹사이트) | 10만 원 상당 선물 외 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322517-72fcc124&go=2
 - [ ] 12/31 | 정식품 | 베지밀 기부 챌린지 (구매 요구 시 멈추기) (인스타) | 온누리상품권 10만 원 외 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322515-3214b0aa&go=2
-- [ ] 12/31 | 진천군 | SNS 콘텐츠 선호도 설문 (인스타) | 신세계 10만 원 외 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322511-a87e1728&go=2
+- [-] 12/31 | 진천군 | SNS 콘텐츠 선호도 설문 (인스타) | 신세계 10만 원 외 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322511-a87e1728&go=2 → 실패: 카카오톡 채널 친구 추가 필수 (12/11)
 - [ ] 12/31 | NH아문디자산운용 | 투자테마 댓글 (금융상품 가입 요구 시 멈추기) (인스타) | 배민 3천 원 500명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322332-7c89d913&go=2 · 팔로우·좋아요·댓글 완료 · 응모폼 QR 미확인 (12/11)
 - [ ] 1/3 | 삼성물산 상사부문 | 취준생 응원 댓글 (인스타) | 교보문고 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322651-6cb9c1e3&go=2
 - [-] 1/3 | 하이픈 | 카톡 친구추가 인증 (인스타) | 파자마 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322324-a325faa2&go=2 → 실패: 카카오 채널 필수 (12/11)
