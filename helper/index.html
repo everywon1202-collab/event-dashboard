@@ -8071,7 +8071,7 @@ function getKstNowScore() {
 function syncDone() {
   const container = document.querySelector("main.container");
   const cards = Array.from(container.querySelectorAll("section.card"));
-  cards.sort((a, b) => (getDueScore(a) - getDueScore(b)) || (Number(a.id.replace("card_", "")) - Number(b.id.replace("card_", ""))));
+  cards.sort((a, b) => (getDueScore(a) - getDueScore(b)) || (Number(b.id.replace("card_", "")) - Number(a.id.replace("card_", ""))));
   const nowScore = getKstNowScore();
   let doneCount = 0;
   let missedCount = 0;
