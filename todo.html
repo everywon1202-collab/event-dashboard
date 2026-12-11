@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>응모 예정 목록</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0f1115;color:#e8eaee;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:15px;line-height:1.5}
+header{padding:18px 16px 10px}
+h1{font-size:19px;margin:0 0 4px}
+.sub{color:#9aa1ac;font-size:13px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 16px 14px;position:sticky;top:0;background:#0f1115;border-bottom:1px solid #232733;z-index:5}
+.chip{flex:0 0 auto;border:1px solid #2c313d;background:#171b23;color:#c8cdd6;padding:7px 12px;border-radius:999px;font-size:13px;font-family:inherit}
+.chip.on{background:#4f7cff;border-color:#4f7cff;color:#fff;font-weight:600}
+main{padding:8px 12px 60px}
+.row{background:#171b23;border:1px solid #232733;border-radius:12px;padding:12px;margin:8px 0}
+.top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.dl{background:#232733;color:#9aa1ac;font-size:12px;padding:2px 7px;border-radius:6px;font-variant-numeric:tabular-nums}
+.org{font-weight:700;font-size:15px;flex:1;min-width:0}
+.badge{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;white-space:nowrap;color:#0f1115}
+.b-open{background:#4f7cff}.b-done{background:#16a34a}.b-fail{background:#9ca3af}
+.task{color:#b7bdc8;font-size:13px}
+.prize{color:#79808d;font-size:12px;margin-top:6px}
+a{color:#7ea2ff;word-break:break-all}
+.empty{color:#79808d;text-align:center;padding:40px 0}
+</style>
+</head>
+<body>
+<header>
+<h1>📋 응모 예정 목록</h1>
+<div class="sub" id="sub">불러오는 중…</div>
+</header>
+<div class="chips" id="chips"></div>
+<main id="list"></main>
+<script>
+var ITEMS = [], cur = 'open';
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function cls(st){return st==='x'?'b-done':(st==='-'?'b-fail':'b-open');}
+function label(st){return st==='x'?'완료':(st==='-'?'제외':'예정');}
+function render(){
+  var rows = cur==='all'?ITEMS:ITEMS.filter(function(x){return x.chk===cur;});
+  document.getElementById('list').innerHTML = rows.length ? rows.map(function(x){
+    return '<div class="row"><div class="top"><span class="dl">'+esc(x.dl)+'</span><span class="org">'+esc(x.org)+'</span><span class="badge '+cls(x.chk)+'">'+label(x.chk)+'</span></div>'+
+      '<div class="task">'+esc(x.task)+'</div>'+
+      (x.prize?'<div class="prize">🎁 '+esc(x.prize)+'</div>':'')+
+      (x.url?'<div class="prize">'+esc(x.url).replace(/(https?:[^ ]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>')+'</div>':'')+
+      (x.note?'<div class="prize" style="color:#8f97a5">'+esc(x.note)+'</div>':'')+'</div>';
+  }).join('') : '<div class="empty">해당 항목이 없어요</div>';
+}
+function chips(){
+  var c={open:0,done:0,fail:0};
+  ITEMS.forEach(function(x){ if(x.chk==='x')c.done++; else if(x.chk==='-')c.fail++; else c.open++; });
+  var defs=[['open','예정 '+c.open],['done','완료 '+c.done],['fail','제외 '+c.fail],['all','전체 '+ITEMS.length]];
+  var box=document.getElementById('chips');
+  box.innerHTML=defs.map(function(d){return '<button class="chip'+(d[0]===cur?' on':'')+'" data-k="'+d[0]+'">'+d[1]+'</button>';}).join('');
+  Array.prototype.forEach.call(box.querySelectorAll('.chip'),function(b){
+    b.addEventListener('click',function(){cur=b.dataset.k;chips();render();window.scrollTo({top:0,behavior:'smooth'});});
+  });
+  document.getElementById('sub').textContent='전체 '+ITEMS.length+'건 · 예정 '+c.open+' · 완료 '+c.done+' · 제외 '+c.fail;
+}
+fetch('pickle/todo.md').then(function(r){return r.text();}).then(function(txt){
+  ITEMS = txt.split('\n').filter(function(l){return l.indexOf('- [')===0;}).map(function(l){
+    var m=l.match(/^- \[( |x|-)\] (.+)$/); if(!m) return null;
+    var body=m[2];
+    var note='';
+    var nm=body.match(/\s→\s(완료|실패)[^(]*\([^)]*\)\s*$/);
+    if(nm){ note=nm[0].replace(/^\s*→\s*/,''); body=body.replace(nm[0],''); }
+    var p=body.split(' | ');
+    return {chk:m[1], dl:(p[0]||'').trim(), org:(p[1]||'').trim(), task:(p[2]||'').trim(), prize:(p[3]||'').trim(), url:(p[4]||'').replace(/^로그인 후 확인:\s*/,'').trim(), note:note};
+  }).filter(Boolean);
+  chips(); render();
+}).catch(function(e){
+  document.getElementById('sub').textContent='목록을 불러오지 못했어요';
+});
+</script>
+</body>
+</html>

@@ -481,7 +481,7 @@
 <body>
   <header>
     <h1>응모 현황판</h1>
-    <span class="date" id="headerDate">기준일 2026-12-11 20:20 (KST)</span>
+    <span class="date" id="headerDate">기준일 2026-12-11 20:35 (KST)</span>
   </header>
 
   <a class="hub-back" href="hub/">🏠 전체 현황판</a>
@@ -526,11 +526,11 @@
       <div class="sub2" id="todoSub2">마감 지난 4건 정리 완료</div>
     </div>
 
-    <div class="card" onclick="openModal('planned')">
+    <div class="card" onclick="location.href='todo.html'">
       <div class="label">응모 예정 <span class="chev">›</span></div>
       <div class="num c-blue" id="plannedTotal">5</div>
       <div class="sub1" id="plannedSub1">설문·투표 0 · 공모전 0 · 이벤트 5</div>
-      <div class="sub2">인터넷 탐색 + 오늘의 줍줍판 대기열</div>
+      <div class="sub2" id="plannedSub2">클로드 목록 · 눌러서 전체 보기</div>
     </div>
 
     <div class="card" onclick="openModal('anncheck')">
@@ -1204,7 +1204,7 @@
       const t = todayISO();
       const subAll = ENTRIES.filter(function (e) { return e.status !== '예정' && e.status !== '제외' && e.status !== '마감'; });
       const catCnt = function (arr, cat) { return arr.filter(function (e) { return e.cat === cat; }).length; };
-      setText('headerDate', '기준일 2026-12-11 20:20 (KST)');
+      setText('headerDate', '기준일 2026-12-11 20:35 (KST)');
       setText('allTotal', subAll.length);
       setText('allSub1', '설문·투표 ' + catCnt(subAll, '설문·투표') + ' · 이벤트 ' + catCnt(subAll, '이벤트') + ' · 공모전 ' + catCnt(subAll, '공모전'));
       const partialCnt = ENTRIES.filter(function (e) { return e.status === '부분 완료'; }).length;
@@ -1227,6 +1227,17 @@
       const plannedAll = ENTRIES.filter(function (e) { return e.status === '예정'; });
       setText('plannedTotal', plannedAll.length);
       setText('plannedSub1', '설문·투표 ' + catCnt(plannedAll, '설문·투표') + ' · 공모전 ' + catCnt(plannedAll, '공모전') + ' · 이벤트 ' + catCnt(plannedAll, '이벤트'));
+      fetch('pickle/todo.md').then(function (r) { return r.text(); }).then(function (txt) {
+        var L = txt.split('\n').filter(function (l) { return l.indexOf('- [') === 0; });
+        var open = L.filter(function (l) { return l.indexOf('- [ ]') === 0; }).length;
+        var done = L.filter(function (l) { return l.indexOf('- [x]') === 0; }).length;
+        var fail = L.filter(function (l) { return l.indexOf('- [-]') === 0; }).length;
+        if (L.length) {
+          setText('plannedTotal', open);
+          setText('plannedSub1', '완료 ' + done + ' · 제외 ' + fail + ' · 전체 ' + L.length);
+          setText('plannedSub2', '클로드 목록 · 눌러서 전체 보기');
+        }
+      }).catch(function () { });
 
       setText('annTotal', checkedTotal(c));
       setText('annSub1', '당첨 ' + c['당첨'] + ' · 미당첨 ' + c['미당첨'] + ' · 연기 ' + c['발표연기'] + ' · 개별문자 ' + c['개별문자']);
