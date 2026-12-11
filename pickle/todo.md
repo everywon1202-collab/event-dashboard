@@ -84,10 +84,10 @@
 - [x] 12/14 | 부산 남구 | 오륙도 빈칸퀴즈 (인스타) | 커피+디저트 상품권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322569-4ad7d7c5&go=2 → 완료 (12/11)
 - [ ] 12/14 | 맥심 원두커피 | 맛보고 싶은 원두 댓글 (인스타) | 원두 1kg | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322568-f7c1782a&go=2
 - [ ] 12/14 | 뚜비 | 사다리 번호 고르기 (인스타) | 피자헛 세트, 투썸 케이크 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322567-7511da8d&go=2
-- [ ] 12/14 | 중앙응급의료센터 | 새 홍보대사 맞히기 (인스타) | 메가커피 아메리카노 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322566-08a568e0&go=2
+- [x] 12/14 | 중앙응급의료센터 | 새 홍보대사 맞히기 (인스타) | 메가커피 아메리카노 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322566-08a568e0&go=2 → 완료 (12/11)
 - [ ] 12/14 | 써모스 | 궁금한 주방용품 고르기 (인스타) | 키친웨어 신제품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322533-59541532&go=2
-- [ ] 12/14 | 숏챌 | 룰렛 당첨 댓글 (인스타) | 메가커피 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322419-76434b6e&go=2
-- [ ] 12/14 | 청주공항 | 500만명 축하 댓글 (인스타) | 중국 왕복 항공권 4명, 커피 쿠폰 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322418-138da405&go=2
+- [x] 12/14 | 숏챌 | 룰렛 당첨 댓글 (인스타) | 메가커피 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322419-76434b6e&go=2 → 완료 (12/11)
+- [x] 12/14 | 청주공항 | 500만명 축하 댓글 (인스타) | 중국 왕복 항공권 4명, 커피 쿠폰 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322418-138da405&go=2 → 완료 (12/11)
 - [ ] 12/14 | 목포시 | SNS 운영방향 설문 (인스타) | 치킨 세트 84명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322417-637e85c7&go=2
 - [x] 12/14 | 자담치킨 | 이행시 댓글 (인스타) | 인형 키링 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322416-0af8007b&go=2 → 완료 (12/11)
 - [x] 12/14 | 하나투어 | 혼자 여행 경험 댓글 (인스타) | 메가커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322415-92ae0dc1&go=2 → 완료 (12/11)
