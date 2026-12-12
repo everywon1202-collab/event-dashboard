@@ -130,12 +130,12 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/16 | 한국영유아보육교육진흥원 | 마음UP 검사 만족도 설문 (채널 확인) | 굽네 3명 등 143명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321643-fe7e9723&go=2 → 실패: 마음UP 검사 이용 교직원 대상 (12/12)
 - 12/17 | 파주시 | SNS 만족도 설문 (인스타) | 다이소 1만 원+키링 70명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322620-795fd94d&go=2 → 실패: 네이버 로그인 필요, 팔로우만 완료 (12/12)
 - 12/17 | 서울 동작구 | SNS 선호도 설문 (채널 확인) | CU 5천 원 45명, 투썸 5천 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322299-166a5ee3&go=2 → 실패: 구독 인증 첨부 필요 (12/12)
-- 12/17 | 국민권익위원회 | 홈페이지 설문 (채널 확인) | 상품권 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322282-b4013e16&go=2
-- 12/17 | 국토안전관리원 | 우수 혁신과제 투표 (채널 확인) | 상품권 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322104-11d78003&go=2
-- 12/17 | 부산경찰청 | 치안정책 설문 (채널 확인) | 텀블러 세트 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321961-2daed988&go=2
-- 12/18 | 경기도일자리재단 | 일자리정보 만족도 설문 (웹사이트) | 상품권 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322661-be68ef79&go=2
-- 12/18 | 여수광양항만공사 | 올해의 영상 투표 (유튜브) | 투썸 치즈케이크 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322641-0ba3a11f&go=2
-- 12/18 | 서울 중구 | AI내편중구 만족도 조사 (웹사이트) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322626-93eef4e4&go=2
+- 12/17 | 국민권익위원회 | 홈페이지 설문 (채널 확인) | 상품권 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322282-b4013e16&go=2 → 실패: 공식 게시물 찾을 수 없음 (12/12)
+- 12/17 | 국토안전관리원 | 우수 혁신과제 투표 (채널 확인) | 상품권 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322104-11d78003&go=2 → 실패: 본인인증 로그인 필요 (12/12)
+- 12/17 | 부산경찰청 | 치안정책 설문 (채널 확인) | 텀블러 세트 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321961-2daed988&go=2 → 실패: 부산 시민 대상 (12/12)
+- 12/18 | 경기도일자리재단 | 일자리정보 만족도 설문 (웹사이트) | 상품권 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322661-be68ef79&go=2 → 실패: 설문 폼이 AI 대리 답변 거부, 직접 제출 안내 (12/12)
+- 12/18 | 여수광양항만공사 | 올해의 영상 투표 (유튜브) | 투썸 치즈케이크 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322641-0ba3a11f&go=2 → 실패: 유튜브 로그인 필요 (12/12)
+- 12/18 | 서울 중구 | AI내편중구 만족도 조사 (웹사이트) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322626-93eef4e4&go=2 → 실패: 로그인·회원 가입 필요 (12/12)
 - 12/18 | 대구광역시 | 상시제안 시민투표 (웹사이트) | 모바일 상품권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322489-0fee267a&go=2
 - 12/18 | 충북소방본부 | SNS 구독, 설문 (인스타) | 편의점 1만 원 280명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322340-6b63ead0&go=2
 - 12/18 | 보육활동보호센터 담풀 | 만족도 설문 (인스타) | GS25 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322322-ab1dcbd0&go=2
@@ -246,12 +246,12 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/13 | 중앙응급의료센터 | 종사자 응원 댓글 (인스타) | 메가커피 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322381-4cf29ec9&go=2 → 완료 (12/11)
 - [x] 12/13 | KIA 타이거즈 | SNS 운영 설문 (인스타) | 구단 굿즈 40명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322380-f9d6289b&go=2 → 완료 (12/11)
 - [ ] 12/13 | 한국건강가정진흥원 | 블로그 이웃 맺기 (채널 확인) | 컴포즈커피 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322695-a984e433&go=2
-- [ ] 12/13 | 동행복권 | 복권기금 팝업 기대평 댓글 (채널 확인) | 소금빵세트 10명, 투썸 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322270-ae7d27cf&go=2 → 네이버폼 폰 제출 대기 (마감 12/20, 6b8lGXyiHzd)
+- [ ] 12/13 | 동행복권 | 복권기금 팝업 기대평 댓글 (채널 확인) | 소금빵세트 10명, 투썸 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322270-ae7d27cf&go=2
 - [ ] 12/13 | 관광지식정보시스템 투어고 | 관광정보 설문 (채널 확인) | 올리브영 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322161-20495c44&go=2
 - [ ] 12/13 | 국립대구과학관 | 마음 전하는 댓글 (채널 확인) | 레고 11명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322160-094dcbcf&go=2
 - [ ] 12/13 | 대구 수성구 | 빈칸 퀴즈 (채널 확인) | GS25 5천 원 40명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322158-727e7fd4&go=2
 - [ ] 12/13 | 행복얼라이언스 | 12월 14일 무슨 날 맞히기 (채널 확인) | CU 5천 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322154-a35fb887&go=2
-- [x] 12/13 | 국회방송 | 감사 댓글 (채널 확인) | 에어팟·치킨·커피 285명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322151-c8466d3b&go=2 → 기참여 확인 (12/12)
+- [ ] 12/13 | 국회방송 | 감사 댓글 (채널 확인) | 에어팟·치킨·커피 285명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322151-c8466d3b&go=2
 - [ ] 12/13 | 전남광주통합특별시 북구의회 | 지역 정책 퀴즈 (채널 확인) | 상품권 5천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322139-7c0626e5&go=2
 - [ ] 12/13 | 그린솔 | 윤활유 퀴즈 (채널 확인) | 윤활유 미니 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322138-8f75cccb&go=2
 - [ ] 12/13 | 플랜튜드 | 추억 댓글 (채널 확인) | 식사권·영화권 8명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322134-5db628d2&go=2
@@ -261,7 +261,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/13 | 구미시 | 예스구미 디자인 투표 (채널 확인) | 먹깨비 5천 원 400명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322083-76a09405&go=2
 - [ ] 12/13 | 세종특별자치시 | SNS 설문 (채널 확인) | 신세계 5만 원 5명 등 125명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322082-ddd7d5c1&go=2
 - [ ] 12/13 | 범죄예방365 | SNS 설문 (채널 확인) | 배민 3천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322081-45bc8736&go=2
-- [-] 12/13 | 국민권익위원회 | KTX 유아동반칸 의견 설문 (채널 확인) | 상품권 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322080-f9d96ff3&go=2 → 실패: 로그인·본인인증 필요 (withpeople.go.kr) (12/12)
+- [ ] 12/13 | 국민권익위원회 | KTX 유아동반칸 의견 설문 (채널 확인) | 상품권 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322080-f9d96ff3&go=2
 - [ ] 12/13 | 글래드 호텔앤리조트 | 사진 속 지점 맞히기 (채널 확인) | 숙박권 1명, 네이버페이 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322079-0efc6d57&go=2
 - [ ] 12/13 | 부산신용보증재단 | SNS 만족도 설문 (채널 확인) | 투썸 케이크 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322078-8eca4f7c&go=2
 - [ ] 12/13 | 충청북도교육도서관 | SNS 만족도 조사 (채널 확인) | 메가커피 5천 원 90명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322076-f8555ac7&go=2
@@ -276,12 +276,12 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/13 | 서가앤쿡 | 20주년 축하 댓글 (채널 확인) | 갤럭시 Z 플립8 1명 등 22명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322066-a8613395&go=2
 - [ ] 12/13 | 한국장애인개발원 | 통계 뉴스레터 설문 (채널 확인) | 상품권 1만 원 80명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322065-47683ec5&go=2
 - [ ] 12/13 | LG그룹 | 나를 웃게 한 이야기 댓글 (채널 확인) | 네이버페이 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322064-ddb20dc4&go=2
-- [x] 12/13 | 국민체력100 | 새해 건강 목표 댓글 (채널 확인) | 올리브영 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321975-1c0f5c70&go=2 → 기참여 확인 (12/12)
+- [ ] 12/13 | 국민체력100 | 새해 건강 목표 댓글 (채널 확인) | 올리브영 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321975-1c0f5c70&go=2
 - [ ] 12/13 | 서울미래인재재단 | 올해 추억·새해 기대 댓글 (채널 확인) | GS25 5천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321971-51b72dc0&go=2
 - [ ] 12/13 | 평창군 | 겨울 평창 별명 짓기 댓글 (채널 확인) | 네이버페이 5천 원 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321967-d9dcb6ae&go=2
-- [x] 12/13 | 법제처 | 십자말풀이 (채널 확인) | GS25 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321965-5a8f414a&go=2 → 기참여 확인 (12/12)
+- [ ] 12/13 | 법제처 | 십자말풀이 (채널 확인) | GS25 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321965-5a8f414a&go=2
 - [ ] 12/13 | 국립광주과학관 | 산타에게 소원 댓글 (채널 확인) | 투썸 케이크 10명, 배민 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321958-95dc21a1&go=2
-- [x] 12/13 | 청년정책 | 나에게 주는 상 댓글 (채널 확인) | 커피 2만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321950-ebc0b6ad&go=2 → 기참여 확인 (12/12)
+- [ ] 12/13 | 청년정책 | 나에게 주는 상 댓글 (채널 확인) | 커피 2만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321950-ebc0b6ad&go=2
 - [ ] 12/13 | 해양환경공단 | SNS 만족도 조사 (채널 확인) | GS25 5천 원 80명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321944-a31f0ce4&go=2
 - [ ] 12/13 | 한국화학연구원 | 희망 콘텐츠 설문 (채널 확인) | 올리브영 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321938-84c0298f&go=2
 - [ ] 12/13 | 서울역사박물관 | SNS 만족도 조사 (채널 확인) | 소정의 상품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321922-2ca5ba9d&go=2
@@ -303,7 +303,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/13 | 교원그룹 | 상품명 맞히기 (채널 확인) | 투썸 아메리카노 70명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321833-d5a2e8c0&go=2
 - [ ] 12/13 | 안양시 | 10대 뉴스 투표 (채널 확인) | 메가커피 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321827-d5eca5ed&go=2
 - [ ] 12/13 | 한국콜마 | 기억에 남는 추천템 댓글 (채널 확인) | 올리브영 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321822-c5bb787e&go=2
-- [x] 12/13 | 채움포용 | SNS 만족도 설문 (채널 확인) | 네이버페이 5천 원 90명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321815-e3404943&go=2 → 완료 (12/12)
+- [ ] 12/13 | 채움포용 | SNS 만족도 설문 (채널 확인) | 네이버페이 5천 원 90명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321815-e3404943&go=2
 - [ ] 12/13 | 한화자산운용 | 영상 시청 댓글 (채널 확인) | 투썸 2만 원 2명 등 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321811-628e0a96&go=2
 - [ ] 12/13 | 한국농수산식품유통공사 | 영상 시청 소감 댓글 (채널 확인) | 컴포즈 5천 원 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321798-55921536&go=2
 - [ ] 12/13 | 사이언스올 | 과학포털 만족도 설문 (채널 확인) | 네이버페이 2만 원 10명, 5천 원 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321796-acfa0034&go=2
@@ -317,7 +317,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/13 | 이마트 | 음식 조합 레시피 댓글 (채널 확인) | 이마티콘 3만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321693-b99d6983&go=2
 - [ ] 12/13 | 시흥시 | 올해의 콘텐츠 투표 (채널 확인) | 케이크·라떼 230명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321692-02ad6164&go=2
 - [ ] 12/13 | 한국농수산식품유통공사 | 김장 영상 이행시 (채널 확인) | 네이버페이 3만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321682-8f7fc110&go=2
-- [x] 12/13 | 티켓링크 | 영화 기대평 댓글 (채널 확인) | 영화예매권 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321671-100023f4&go=2 → 완료 (12/12)
+- [ ] 12/13 | 티켓링크 | 영화 기대평 댓글 (채널 확인) | 영화예매권 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321671-100023f4&go=2
 - [ ] 12/13 | 울산광역시교육청 | 응원 댓글 (채널 확인) | 롯데리아 세트 등 220명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321664-65718919&go=2
 - [ ] 12/13 | 광주시문화재단 | 인스타 팔로우 (채널 확인) | 투썸 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321662-9874e187&go=2
 - [ ] 12/13 | 인천시상수도사업본부 | SNS 만족도 설문 (채널 확인) | 네이버페이 5천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321660-b76d94bd&go=2
@@ -577,21 +577,21 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [-] 12/17 | 한국저작권위원회 | 웹툰 계약 영상 감상평 (유튜브) | 네이버페이 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322486-eddcce4f&go=2 → 실패: 게시물 기간 11/27~12/7 이미 종료 (12/11)
 - [x] 12/17 | 피터씨마켓 | 생선 먹이고 싶은 사람 댓글 (인스타) | 고등어 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322485-8b1afc96&go=2 → 완료: 팔로우·좋아요·댓글 (12/11)
 - [-] 12/17 | 서울 동작구 | SNS 선호도 설문 (채널 확인) | CU 5천 원 45명, 투썸 5천 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322299-166a5ee3&go=2 · → 뮤즈 담당 (12/12) → 실패: 구독 인증 첨부 필요 (12/12)
-- [ ] 12/17 | 국민권익위원회 | 홈페이지 설문 (채널 확인) | 상품권 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322282-b4013e16&go=2 · → 뮤즈 담당 (12/12)
+- [-] 12/17 | 국민권익위원회 | 홈페이지 설문 (채널 확인) | 상품권 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322282-b4013e16&go=2 · → 뮤즈 담당 (12/12) → 실패: 공식 게시물 찾을 수 없음 (12/12)
 - [ ] 12/17 | 하남시 | 올해 최고의 순간 댓글 (채널 확인) | 메가커피 80명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322176-58b1e1ba&go=2
 - [ ] 12/17 | 카운트다운부산 | 계정 팔로우 (채널 확인) | BHC 골드킹 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322108-8919496d&go=2
-- [ ] 12/17 | 국토안전관리원 | 우수 혁신과제 투표 (채널 확인) | 상품권 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322104-11d78003&go=2 · → 뮤즈 담당 (12/12)
+- [-] 12/17 | 국토안전관리원 | 우수 혁신과제 투표 (채널 확인) | 상품권 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322104-11d78003&go=2 · → 뮤즈 담당 (12/12) → 실패: 본인인증 로그인 필요 (12/12)
 - [ ] 12/17 | 푸디버디 | 아이 칭찬 댓글 (채널 확인) | 이브자리 이불세트 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322100-cce6223b&go=2
 - [ ] 12/17 | S2B 학교장터 | 영상 OX 퀴즈 (채널 확인) | 투썸 디저트세트 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322092-21644074&go=2
 - [ ] 12/17 | 영월문화관광재단 | 단종문화제 슬로건 공모 (채널 확인) | 상금 100만 원 등 5명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322089-ff363e62&go=2
-- [ ] 12/17 | 부산경찰청 | 치안정책 설문 (채널 확인) | 텀블러 세트 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321961-2daed988&go=2 · → 뮤즈 담당 (12/12)
+- [-] 12/17 | 부산경찰청 | 치안정책 설문 (채널 확인) | 텀블러 세트 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321961-2daed988&go=2 · → 뮤즈 담당 (12/12) → 실패: 부산 시민 대상 (12/12)
 - [ ] 12/17 | LG전자 | 가전 연말정산 퀴즈 (채널 확인) | 50만 원권 1명, 네이버페이 2천 원 4000명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321670-b09f10d3&go=2
 - [x] 12/18 | 경기창작캠퍼스 | 프로필 링크의 구글폼 고객만족도 설문 작성 → 게시물에 "참여 완료" 댓글 | 커피 쿠폰 30명 | https://www.instagram.com/p/DgoGO0DEl8o/ → 완료 (12/11)
 - [ ] 12/18 | 대외경제정책연구원 | 세계경제 퀴즈 (인스타) | 네이버페이 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322690-f06b9eb2&go=2
-- [ ] 12/18 | 경기도일자리재단 | 일자리정보 만족도 설문 (웹사이트) | 상품권 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322661-be68ef79&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/18 | 여수광양항만공사 | 올해의 영상 투표 (유튜브) | 투썸 치즈케이크 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322641-0ba3a11f&go=2 · → 뮤즈 담당 (12/12)
+- [-] 12/18 | 경기도일자리재단 | 일자리정보 만족도 설문 (웹사이트) | 상품권 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322661-be68ef79&go=2 · → 뮤즈 담당 (12/12) → 실패: 설문 폼이 AI 대리 답변 거부, 직접 제출 안내 (12/12)
+- [-] 12/18 | 여수광양항만공사 | 올해의 영상 투표 (유튜브) | 투썸 치즈케이크 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322641-0ba3a11f&go=2 · → 뮤즈 담당 (12/12) → 실패: 유튜브 로그인 필요 (12/12)
 - [x] 12/18 | 쉐보레 | 올해 주행거리 댓글 (인스타) | 투썸 3만 원 150명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322640-0594ccac&go=2 → 완료 (12/11)
-- [ ] 12/18 | 서울 중구 | AI내편중구 만족도 조사 (웹사이트) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322626-93eef4e4&go=2 · → 뮤즈 담당 (12/12)
+- [-] 12/18 | 서울 중구 | AI내편중구 만족도 조사 (웹사이트) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322626-93eef4e4&go=2 · → 뮤즈 담당 (12/12) → 실패: 로그인·회원 가입 필요 (12/12)
 - [-] 12/18 | 창원시 | 10대 뉴스 투표 (웹사이트) | 누비전 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322597-1b9060b7&go=2 → 실패: 경남도민 대상·12/13 종료 (12/11)
 - [ ] 12/18 | 신용보증기금 | 레티널 영상 댓글 (유튜브) | 네이버페이 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322528-1ff05894&go=2
 - [x] 12/18 | 베이비시오나 | 치아건강 OX퀴즈 (인스타) | 커피 쿠폰 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322501-b8b4b565&go=2 → 완료 (12/11)
