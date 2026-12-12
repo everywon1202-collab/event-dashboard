@@ -210,12 +210,12 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/14 | 대구 남구 | 웹드라마 감상평 댓글 (채널 확인) | 치킨 1명, 커피 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322310-3fff31d5&go=2 → 실패: 캡처·유튜브 로그인 필요, 피클에게 넘김 (12/12)
 - 12/14 | 국민체육진흥공단 | 유튜브 영상 소감 댓글 (채널 확인) | 트리 인형 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322271-a7c628b4&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/14 | 수원 군 공항 이전 | 응원 댓글 (채널 확인) | 뿌링클 10명, 투썸 케이크 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322132-ce8b53cd&go=2 → 피클이 이미 처리함: 네이버폼 폰 제출 대기 (12/12) — 건너뛰기
-- 12/14 | LS ELECTRIC | 영상 시청 댓글 (채널 확인) | 네이버페이 1만 원 40명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322109-4ea3ab0e&go=2
-- 12/14 | 던던 동대문점 | 신규 입점 브랜드 맞히기 (채널 확인) | 세븐일레븐 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322096-8af9c7a3&go=2
+- 12/14 | LS ELECTRIC | 영상 시청 댓글 (채널 확인) | 네이버페이 1만 원 40명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322109-4ea3ab0e&go=2 → 실패: 유튜브 로그인 필요, 피클에게 넘김 (12/12)
+- 12/14 | 던던 동대문점 | 신규 입점 브랜드 맞히기 (채널 확인) | 세븐일레븐 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322096-8af9c7a3&go=2 → 완료 (12/12)
 - 12/14 | 교보문고 | 영화 기대평 댓글 (채널 확인) | 영화예매권 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321913-b5504581&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
-- 12/14 | 근로복지공단병원 | 개원영상 댓글 (채널 확인) | 배민 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321856-8b7e2b67&go=2
-- 12/14 | 월드프렌즈코리아 | 해외봉사단 응원 댓글 (채널 확인) | CU 1만 원 360명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321719-1992d31a&go=2
-- 12/14 | 국립생태원 | 영상 감상평 댓글 (채널 확인) | 투썸 1만 원 10명, 컴포즈 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321709-03b98afb&go=2
+- 12/14 | 근로복지공단병원 | 개원영상 댓글 (채널 확인) | 배민 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321856-8b7e2b67&go=2 → 실패: 유튜브 로그인·캡처 필요, 팔로우·좋아요 완료, 피클에게 넘김 (12/12)
+- 12/14 | 월드프렌즈코리아 | 해외봉사단 응원 댓글 (채널 확인) | CU 1만 원 360명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321719-1992d31a&go=2 → 실패: 유튜브 로그인·캡처 필요, 팔로우·좋아요 완료, 피클에게 넘김 (12/12)
+- 12/14 | 국립생태원 | 영상 감상평 댓글 (채널 확인) | 투썸 1만 원 10명, 컴포즈 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321709-03b98afb&go=2 → 실패: 유튜브 로그인·캡처 필요, 피클에게 넘김 (12/12)
 - 12/15 | 아르떼 | 홈페이지 만족도 설문 (인스타) | 네이버페이 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322432-25fe4419&go=2 → 완료 (12/12)
 - 12/15 | 부산시설공단 | SNS 만족도 설문 (인스타) | 커피·디저트 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322429-47eec509&go=2 → 완료 (12/12)
 - 12/15 | 공공디자인 | 채널 설문 (채널 확인) | 메가커피 아메리카노 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322149-b6e6b733&go=2 → 완료 (12/12, 인스타 팔로우·댓글 남음)
@@ -224,7 +224,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/15 | 한국영유아보육교육진흥원 | 기관 인지도 조사 (채널 확인) | 올리브영 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321894-b3f0350a&go=2 → 실패: 설문 종료 (12/12)
 - 12/15 | 서울 양천구 | SNS 만족도 설문 (채널 확인) | 신세계 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321804-74718a3a&go=2 → 실패: 구독 인증 캡처 필요 (12/12)
 - 12/15 | 안산시정신건강복지센터 | 성과보고회 응원 댓글 (인스타) | 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322524-e50a1134&go=2 → 피클이 이미 처리함: 실패: 배치 excluded · 안산시 거주 전제('우리 동네 안산') 개인 경 (12/12) — 건너뛰기
-- 12/15 | 금융결제원 | 예금토큰 영상 감상평 댓글 (채널 확인) | 고디바 케이크 50명, 투썸 세트 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322312-babd5ab6&go=2
+- 12/15 | 금융결제원 | 예금토큰 영상 감상평 댓글 (채널 확인) | 고디바 케이크 50명, 투썸 세트 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322312-babd5ab6&go=2 → 실패: 유튜브 로그인·캡처 필요, 팔로우·좋아요 완료, 피클에게 넘김 (12/12)
 - 12/15 | 인천환경공단 | 분리배출 퀴즈 (채널 확인) | CU 3만 원 1명, BHC 7명, 메가커피 23명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322293-82f410af&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/15 | KT | 초대드림 함께할 사람 댓글 (채널 확인) | 롯데 5만 원 5명, GS25 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322276-ca422993&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/15 | 서울자전거 따릉이 | 자전거 안전 퀴즈 (채널 확인) | 파리바게뜨 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322159-f29bb103&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
