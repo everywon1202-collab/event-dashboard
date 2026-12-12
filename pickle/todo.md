@@ -124,12 +124,12 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/16 | 인천 제물포구 | 안전앱 만족도 설문 (앱 설치를 요구하면 실패) (채널 확인) | 커피 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322136-f4a30e68&go=2 → 실패: 앱 가입자 대상 (12/12)
 - 12/16 | 웰촌 | 농촌체험마을 투표 (채널 확인) | 온누리상품권 등 120명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321916-65dfe0f6&go=2 → 실패: 카카오 로그인 필요, 팔로우만 완료 (12/12)
 - 12/16 | 국민체육진흥공단 | 경영가치체계 설문 (채널 확인) | 커피 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321914-61a78c38&go=2 → 완료 (12/12)
-- 12/16 | 부산 중구 | 포토스팟 투표 (채널 확인) | 네이버페이 등 130명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321906-16750581&go=2
-- 12/16 | 대한상공회의소 소플 | 수출 유망산업 의견 댓글 (채널 확인) | 네이버페이 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321900-7aef97dd&go=2
-- 12/16 | 지역N문화 | 만족도 조사 (채널 확인) | 카카오 3만 원 10명, 이디야 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321885-aff96db5&go=2
-- 12/16 | 한국영유아보육교육진흥원 | 마음UP 검사 만족도 설문 (채널 확인) | 굽네 3명 등 143명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321643-fe7e9723&go=2
-- 12/17 | 파주시 | SNS 만족도 설문 (인스타) | 다이소 1만 원+키링 70명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322620-795fd94d&go=2
-- 12/17 | 서울 동작구 | SNS 선호도 설문 (채널 확인) | CU 5천 원 45명, 투썸 5천 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322299-166a5ee3&go=2
+- 12/16 | 부산 중구 | 포토스팟 투표 (채널 확인) | 네이버페이 등 130명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321906-16750581&go=2 → 완료 (12/12)
+- 12/16 | 대한상공회의소 소플 | 수출 유망산업 의견 댓글 (채널 확인) | 네이버페이 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321900-7aef97dd&go=2 → 실패: 네이버페이 동의·로그인 필요 (12/12)
+- 12/16 | 지역N문화 | 만족도 조사 (채널 확인) | 카카오 3만 원 10명, 이디야 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321885-aff96db5&go=2 → 완료 (12/12)
+- 12/16 | 한국영유아보육교육진흥원 | 마음UP 검사 만족도 설문 (채널 확인) | 굽네 3명 등 143명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321643-fe7e9723&go=2 → 실패: 마음UP 검사 이용 교직원 대상 (12/12)
+- 12/17 | 파주시 | SNS 만족도 설문 (인스타) | 다이소 1만 원+키링 70명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322620-795fd94d&go=2 → 실패: 네이버 로그인 필요, 팔로우만 완료 (12/12)
+- 12/17 | 서울 동작구 | SNS 선호도 설문 (채널 확인) | CU 5천 원 45명, 투썸 5천 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322299-166a5ee3&go=2 → 실패: 구독 인증 첨부 필요 (12/12)
 - 12/17 | 국민권익위원회 | 홈페이지 설문 (채널 확인) | 상품권 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322282-b4013e16&go=2
 - 12/17 | 국토안전관리원 | 우수 혁신과제 투표 (채널 확인) | 상품권 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322104-11d78003&go=2
 - 12/17 | 부산경찰청 | 치안정책 설문 (채널 확인) | 텀블러 세트 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321961-2daed988&go=2
@@ -547,9 +547,9 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/16 | 삼척시 | 새해 소망 댓글 (채널 확인) | 네이버페이 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321934-85c75a14&go=2
 - [-] 12/16 | 웰촌 | 농촌체험마을 투표 (채널 확인) | 온누리상품권 등 120명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321916-65dfe0f6&go=2 · → 뮤즈 담당 (12/12) → 실패: 카카오 로그인 필요, 팔로우만 완료 (12/12)
 - [x] 12/16 | 국민체육진흥공단 | 경영가치체계 설문 (채널 확인) | 커피 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321914-61a78c38&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
-- [ ] 12/16 | 부산 중구 | 포토스팟 투표 (채널 확인) | 네이버페이 등 130명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321906-16750581&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/16 | 대한상공회의소 소플 | 수출 유망산업 의견 댓글 (채널 확인) | 네이버페이 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321900-7aef97dd&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/16 | 지역N문화 | 만족도 조사 (채널 확인) | 카카오 3만 원 10명, 이디야 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321885-aff96db5&go=2 · → 뮤즈 담당 (12/12)
+- [x] 12/16 | 부산 중구 | 포토스팟 투표 (채널 확인) | 네이버페이 등 130명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321906-16750581&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
+- [-] 12/16 | 대한상공회의소 소플 | 수출 유망산업 의견 댓글 (채널 확인) | 네이버페이 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321900-7aef97dd&go=2 · → 뮤즈 담당 (12/12) → 실패: 네이버페이 동의·로그인 필요 (12/12)
+- [x] 12/16 | 지역N문화 | 만족도 조사 (채널 확인) | 카카오 3만 원 10명, 이디야 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321885-aff96db5&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
 - [ ] 12/16 | 강동구도시관리공단 | 카톡 채널 친구추가 (채널 확인) | 투썸 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321877-e1b91ceb&go=2
 - [ ] 12/16 | YBM교원연수 | 신규 연수명 맞히기 (채널 확인) | 네이버페이 2천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321868-fb64aeee&go=2
 - [ ] 12/16 | 인천 부평구 | 부평것들 영상 응원 댓글 (채널 확인) | 네이버페이 2만 원 10명 등 90명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321848-330783a2&go=2
@@ -557,7 +557,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/16 | 한국해양진흥공사 | 영상 장면 댓글 (채널 확인) | 투썸 스초생 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321795-42278dac&go=2
 - [ ] 12/16 | 사이좋은 디지털 세상 | 디지털 시민성 초성퀴즈 (채널 확인) | 교촌 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321773-72eea1da&go=2
 - [ ] 12/16 | 삼성 희망디딤돌 | 연말 소원 댓글 (채널 확인) | 케이크 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321768-4e026bd5&go=2
-- [ ] 12/16 | 한국영유아보육교육진흥원 | 마음UP 검사 만족도 설문 (채널 확인) | 굽네 3명 등 143명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321643-fe7e9723&go=2 · → 뮤즈 담당 (12/12)
+- [-] 12/16 | 한국영유아보육교육진흥원 | 마음UP 검사 만족도 설문 (채널 확인) | 굽네 3명 등 143명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321643-fe7e9723&go=2 · → 뮤즈 담당 (12/12) → 실패: 마음UP 검사 이용 교직원 대상 (12/12)
 - [x] 12/17 | JDC (제주국제자유도시개발센터) | 계정 팔로우, 게시물 좋아요, 영리더스포럼 퀴즈 정답 댓글 | 편의점 5천 원 10명 | https://www.instagram.com/p/DgY3Lfnvq_k/ → 완료 (12/11)
 - [ ] 12/17 | HSAD | 영상 댓글 (유튜브) (유튜브) | 네이버페이 1만 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322691-4338b015&go=2
 - [-] 12/17 | 컴포즈커피 | 겨울음료 댓글 (인스타) | 5천 원 금액권 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322672-068b7f09&go=2 → 실패: 12/4~12/11 이미 마감 (12/11)
@@ -567,7 +567,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/17 | 서울특별시체육회 | MVP 감사 댓글 (인스타) | 배민 1만 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322636-41737ef2&go=2 → 완료 (12/11)
 - [-] 12/17 | 한국주택금융공사 | 규제개선 만족도 설문 (인스타) | 편의점 3천 원 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322631-cd327186&go=2 → 실패: 카카오폼(카카오 로그인 필수) (12/11)
 - [x] 12/17 | 한전KPS | 주주가치 활동 만족도 설문 (인스타) | 치킨 5명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322625-104372f2&go=2 → 완료 (12/11)
-- [ ] 12/17 | 파주시 | SNS 만족도 설문 (인스타) | 다이소 1만 원+키링 70명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322620-795fd94d&go=2 · → 뮤즈 담당 (12/12)
+- [-] 12/17 | 파주시 | SNS 만족도 설문 (인스타) | 다이소 1만 원+키링 70명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322620-795fd94d&go=2 · → 뮤즈 담당 (12/12) → 실패: 네이버 로그인 필요, 팔로우만 완료 (12/12)
 - [x] 12/17 | 시흥시 | 게시물 5개 좋아요 (인스타) | 메가커피 세트 70명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322618-469d092c&go=2 → 완료 (12/11)
 - [ ] 12/17 | 현대해상다이렉트 | 특약 맞히기 퀴즈 (보험 가입 요구 시 멈추기) (인스타) | 네이버페이 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322588-c1e04d3a&go=2
 - [x] 12/17 | KT | 겨울간식 대항전 댓글 (인스타) | 네이버페이 5만 원 5명, 다이소 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322586-f7a617a4&go=2 → 완료 (12/11)
@@ -576,7 +576,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/17 | 보상나라 | 밸런스게임 댓글 (인스타) | 투썸 케이크 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322488-ea0ec304&go=2 → 완료 (12/11)
 - [-] 12/17 | 한국저작권위원회 | 웹툰 계약 영상 감상평 (유튜브) | 네이버페이 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322486-eddcce4f&go=2 → 실패: 게시물 기간 11/27~12/7 이미 종료 (12/11)
 - [x] 12/17 | 피터씨마켓 | 생선 먹이고 싶은 사람 댓글 (인스타) | 고등어 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322485-8b1afc96&go=2 → 완료: 팔로우·좋아요·댓글 (12/11)
-- [ ] 12/17 | 서울 동작구 | SNS 선호도 설문 (채널 확인) | CU 5천 원 45명, 투썸 5천 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322299-166a5ee3&go=2 · → 뮤즈 담당 (12/12)
+- [-] 12/17 | 서울 동작구 | SNS 선호도 설문 (채널 확인) | CU 5천 원 45명, 투썸 5천 원 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322299-166a5ee3&go=2 · → 뮤즈 담당 (12/12) → 실패: 구독 인증 첨부 필요 (12/12)
 - [ ] 12/17 | 국민권익위원회 | 홈페이지 설문 (채널 확인) | 상품권 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322282-b4013e16&go=2 · → 뮤즈 담당 (12/12)
 - [ ] 12/17 | 하남시 | 올해 최고의 순간 댓글 (채널 확인) | 메가커피 80명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322176-58b1e1ba&go=2
 - [ ] 12/17 | 카운트다운부산 | 계정 팔로우 (채널 확인) | BHC 골드킹 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322108-8919496d&go=2
