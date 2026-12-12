@@ -20,6 +20,60 @@
 
 형식: `- [ ] 마감 | 주최 | 할 일 (플랫폼) | 경품 | 링크`
 
+## 폰 제출 한눈에 (마감순, Claude 12/12 19:50 기준)
+
+수동 제출란과 Slack #피클-네이버폼·#뮤즈-네이버폼·#ai거부-직접제출을 합친 목록이에요. 같은 폼은 한 줄로 합쳤어요. 정답·예시 문구 자세한 건 아래 수동 제출란에 있어요.
+형식: 마감 | 이벤트 | 첨부·할 것 | 폼 | 어디서 왔나. 다 내면 줄 끝에 ` → 제출 (날짜)`를 붙여 주세요.
+
+- 12/12 23:59 | 원주한지테마파크 유네스코 축하 댓글 | 댓글·팔로우 캡처 2장 (#피클-네이버폼 16:03 이미지) | https://form.naver.com/response/DGeRIjwUtvX | 피클
+- 12/13 | 국립스포츠박물관 유물 퀴즈 | 정답 김연아, 팔로우·댓글 캡처 2장 | https://naver.me/GM312wc3 | 수동란·뮤즈 (같은 폼, 한 번만)
+- 12/13 | 아산시시설관리공단 반부패·인권 퀴즈 | 문항은 폼 안에만 있음, 블로그 이웃추가를 요구할 수 있음 | https://form.naver.com/response/75y8lf0jjrb | 수동란·뮤즈 (같은 폼, 한 번만)
+- 12/13 | 한국여성정책연구원 유튜브 응원 | 유튜브 댓글 완료, 폼만 (인스타 쪽 폼과 같은 폼일 가능성) | https://naver.me/F5sUMOUu | 수동란·뮤즈 (같은 폼, 한 번만)
+- 12/13 | 전북여행 콘텐츠 설문 | 팔로우·좋아요 캡처 2장 | https://form.naver.com/response/8Bd22NWGgH4 | 수동란·뮤즈 (같은 폼, 한 번만)
+- 12/13 | 청주시의회 「바꿔줘! 홈즈」 | 댓글과 게시물이 함께 보이는 캡처 | https://form.naver.com/response/EFQ9M5vVB2m | 피클
+- 12/13 23:59 | 구미시 예스구미 디자인 선호도 | 설문·투표만 | https://form.naver.com/response/LUUgtt0cXOn | 피클
+- 12/14 | 인천 도시재생지원센터 포럼 퀴즈 | 정답 ② 도시재생 정책의 흐름, 3채널 팔로우 인증샷 | https://form.naver.com/response/E7JB4OjLtB1 | 수동란
+- 12/14 | 한국영유아보육교육진흥원 교사 응원 | 구독·댓글 캡처 2장 | https://form.naver.com/response/KKBummvFfU5 | 수동란
+- 12/14 | 용인관광 보카패스 명소 퀴즈 | 답 보정동 카페거리, 팔로우·댓글 캡처 2장 | https://form.naver.com/response/EBFRCSReIKd | 수동란
+- 12/14 | 국무조정실 규제정책 팔로우 인증 | 팔로우 인증 캡처 | https://form.naver.com/response/4N8ssVsdEEk | 수동란
+- 12/14 | 미래에셋 스마트머니 10년 후 목표 | 폼 퀴즈 정답 투자 | https://form.naver.com/response/65V3JxflDYC | 수동란
+- 12/14 | 대전청소년활동진흥센터 고객만족도 | 🙋 AI 대리응답 금지라 진 님 본인 의견으로 직접 응답 | https://answer.moaform.com/answers/EQkqGQ | 뮤즈 #ai거부-직접제출
+- 12/15 | 통영시지속가능발전협의회 분야별 의견 | 의견 4분야 (예시는 수동란) | https://naver.me/xfbMBtQi | 수동란
+- 12/15 | 중소기업중앙회 학생 영상 기대평 | 댓글 완료 | @rethink_kbiz 인스타 프로필 링크 | 수동란
+- 12/15 | 국립민속박물관 민밖로그 외전 | 영상 시청 후 응답 | https://form.naver.com/response/Hv8xet0ca3Q | 수동란
+- 12/15 | 국립민속박물관 「함께해, 양!」 비하인드 | 영상 시청 후 응답 | https://form.naver.com/response/4yxhPs9dE4j | 수동란
+- 12/15 | 고흥군 기차 발사체 순간포착 | 릴스 캡처 | https://form.naver.com/response/HeVie44l0ll | 수동란
+- 12/15 | 괴산군 축하 댓글 | 축하 댓글 캡처 | https://form.naver.com/response/zo4nDfCgFD | 수동란
+- 12/15 | 국가유산진흥원 감상평·ODA 응원 | 댓글 인증 캡처 (두 줄이 같은 이벤트, 한 번만) | https://form.naver.com/response/1LzrFj74Vz0 | 수동란
+- 12/15 18:00 | 김해문화관광재단 청렴 OX | 게시글 좋아요·팔로우, OX 3문제 | https://form.naver.com/response/64N3xx21ODX | 수동란
+- 12/15 | 전통공연예술진흥재단 국악 PLAY | 댓글 캡처 | https://form.naver.com/response/przC7xdG9t | 수동란
+- 12/15 | 화성시 새해소원 | 댓글·팔로잉 캡처 1장 (#피클-네이버폼 19:14 이미지) | https://form.naver.com/response/9h2a8PqpzFN | 피클
+- 12/15 | 서울 양천구 SNS 만족도 | 설문만 | https://form.naver.com/response/KEiEMlDVCys | 피클 (뮤즈 칸 같은 이벤트)
+- 12/16 | 한국항공우주산업 KAI 영상 응원 | 폼 주소 못 찾음 | 게시물에서 찾기 | 수동란
+- 12/16 | 서울경제진흥원 인권존중 응원 | 인스타 3종 인증샷 | https://form.naver.com/response/HGtoDTl3wNO | 수동란
+- 12/16 | 한국폴리텍대학 산타 선물 AI 이미지 | AI로 만든 이미지 첨부 | https://form.naver.com/response/KWSgVjx87JU | 수동란
+- 12/16 | 지식재산처 정책소통 국민심사 | 네이버 투표 + 인증샷 구글폼 따로 | https://form.naver.com/response/4xuXAnzHhCB | 수동란
+- 12/16 | 한국보건의료정보원 뉴스레터 구독 | 뉴스레터 구독 캡처 | @khis_insta 인스타 프로필 링크 | 수동란
+- 12/16 | 경기도자원봉사센터 홍보 만족도 | 🙋 AI 대리응답 금지라 진 님 본인 의견으로 직접 응답 | https://answer.moaform.com/answers/W7wo72 | 뮤즈 #ai거부-직접제출
+- 12/16 | 한국해양수산개발원 홍보효과 설문 | 🙋 AI 대리응답 금지라 진 님 본인 의견으로 직접 응답 | https://answer.moaform.com/answers/Me4BGa | 피클
+- 12/17 | 남해군 김밥 재료 고르기 | 정답 3번 (남해 한우불고기) | https://form.naver.com/response/EVOQBr2nXuE | 수동란
+- 12/17 | 파주시 SNS 만족도 | 설문만 | https://form.naver.com/response/6uLyokDUPe3 | 피클 (뮤즈 칸 같은 이벤트)
+- 12/18 | 대구상수도사업본부 동파방지 OX | 댓글로 단 정답과 같게 입력 | https://form.naver.com/response/KNGJGVBy05Z | 수동란
+- 12/18 | KISTI 과학향기 구독·좋아요 | 구독·좋아요 캡처 2장 | https://form.naver.com/response/4iDGHlVvZXx | 피클
+- 12/18 | 경기도일자리재단 일자리정보 만족도 | 🙋 AI 대리응답 금지라 진 님 본인 의견으로 직접 응답 | https://answer.moaform.com/answers/MLaAqY | 뮤즈 #ai거부-직접제출
+- 12/20 | 김해시 체력측정 종목 댓글 | 유튜브 구독·좋아요·댓글 캡처 | @gimhae_city 인스타 프로필 링크 | 수동란
+- 12/20 | 한국은행 국제금융 통계 퀴즈 | 정답 입력 | https://form.naver.com/response/6cAlSQB7P9E | 수동란
+- 12/20 | 인천광역시의회 이모지 슬로건 퀴즈 | 닉네임·댓글 보이는 인증샷 | https://form.naver.com/response/KRqtEgoJqgw | 수동란
+- 12/20 | 강릉시 유튜브 구독 | 구독 캡처, 유튜브 아이디 | https://www.instagram.com/p/Dgen0f7oB4p/ 게시물 응모폼 (폰 인스타) | 피클
+- 12/20 | 광주광역시 반도체 메가클러스터 | 팔로우 캡처 2장 | @jngj_gwangju 프로필 하이라이트 이벤트 (폰 인스타) | 피클
+- 12/20 | 한국장애인문화예술원 이음 이용자 설문 | 🙋 AI 대리응답 금지라 진 님 본인 의견으로 직접 응답 | https://answer.moaform.com/answers/E6wgg3 | 뮤즈 #ai거부-직접제출
+- 12/22 | 밀양시 농산물 인식조사 | 설문 | https://www.instagram.com/p/DgquY2xH0CY/ 캡션 링크 | 뮤즈
+- 12/23 | 정책소통K 우수사례 투표 | 투표 | https://www.instagram.com/p/DgtPc2lHnWC/ 프로필 링크 홈페이지 | 뮤즈
+- 12/23 | 아르떼 아르떼365 독자 설문 | 🙋 AI 대리응답 금지라 진 님 본인 의견으로 직접 응답 | https://answer.moaform.com/answers/Mxw85D | 뮤즈 #ai거부-직접제출
+- 12/24 | 용인시 유튜브 만족도 | 유튜브 구독·댓글도 남음 + 설문 | https://www.youtube.com/watch?v=VmqOQ45cItM 설명란 | 뮤즈
+- 12/27 | 한국중부발전 대국민 소통 만족도 | 설문 | https://www.instagram.com/p/Dgrh2RWho13/ 캡션 링크 | 뮤즈
+- 12/28 23:30 | 서울특별시교육청 서울교육ON | 댓글 완료 | https://naver.me/xM5fOOFG | 수동란
+
 ## 수동 제출 (진 님 직접)
 
 네이버 로그인이 필요해서 피클이 못 하는 네이버폼이에요. 피클은 인스타·유튜브 쪽만 하고, 폼은 진 님께 직접 제출해 달라고 알려 주세요. 이 칸의 줄에는 체크 상자가 없어요. 진 님이 제출을 마치면 할 일 목록의 원래 줄을 [x]로 바꿔요.
