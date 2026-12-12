@@ -483,7 +483,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/13 | 질병관리청 | 소통 만족도 조사 (채널 확인) | 네이버페이 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321920-98f0d4a7&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
 - [ ] 12/13 | 식품의약품안전처 | 혁신사례 투표 (채널 확인) | 음식물처리기 1명 등 131명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321917-59bb19ab&go=2 → 네이버폼 폰 제출 대기 (12/12)
 - [-] 12/13 | 제주광역정신건강복지센터 | 나에게 한마디 설문 (채널 확인) | 배민 교환권 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321907-bd080784&go=2 · → 뮤즈 담당 (12/12) → 실패: 카카오톡 채널 (12/12)
-- [ ] 12/13 | 광주교통공사 | 홍보 이미지 만족도 조사 (채널 확인) | 음료 5천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321904-ed07698d&go=2 → 네이버폼 폰 제출 대기 (12/12)
+- [x] 12/13 | 광주교통공사 | 홍보 이미지 만족도 조사 (채널 확인) | 음료 5천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321904-ed07698d&go=2 → 네이버폼 폰 제출 대기 (12/12) → 기참여 확인 (12/12)
 - [ ] 12/13 | 승가원 | 유튜브 구독 후 퀴즈 (채널 확인) | 케이크 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321898-658a2250&go=2 · → 뮤즈 담당 (12/12)
 - [x] 12/13 | 승가원 | 캐릭터 이름 맞히기 (채널 확인) | 투썸 케이크 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321897-92ccc12b&go=2 → 기참여 확인 (12/12)
 - [x] 12/13 | 메디쥬얼리 | 받고 싶은 화장품 댓글 (채널 확인) | 스킨케어 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321890-584c53e1&go=2 · → 뮤즈 담당 (12/12) → 기참여 확인 (12/12)
@@ -745,7 +745,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/16 | 부산 중구 | 포토스팟 투표 (채널 확인) | 네이버페이 등 130명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321906-16750581&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
 - [-] 12/16 | 대한상공회의소 소플 | 수출 유망산업 의견 댓글 (채널 확인) | 네이버페이 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321900-7aef97dd&go=2 · → 뮤즈 담당 (12/12) → 실패: 네이버페이 동의·로그인 필요 (12/12)
 - [x] 12/16 | 지역N문화 | 만족도 조사 (채널 확인) | 카카오 3만 원 10명, 이디야 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321885-aff96db5&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
-- [ ] 12/16 | 강동구도시관리공단 | 카톡 채널 친구추가 (채널 확인) | 투썸 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321877-e1b91ceb&go=2
+- [-] 12/16 | 강동구도시관리공단 | 카톡 채널 친구추가 (채널 확인) | 투썸 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321877-e1b91ceb&go=2 → 제외: 카톡 채널 추가 불가 (12/12)
 - [x] 12/16 | YBM교원연수 | 신규 연수명 맞히기 (채널 확인) | 네이버페이 2천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321868-fb64aeee&go=2 · → 뮤즈 담당 (12/12) → 기참여 확인 (12/12)
 - [ ] 12/16 | 인천 부평구 | 부평것들 영상 응원 댓글 (채널 확인) | 네이버페이 2만 원 10명 등 90명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321848-330783a2&go=2
 - [x] 12/16 | 한국순환자원유통지원센터 | 자원순환 퍼즐 (채널 확인) | 투썸 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321806-97d7e1e2&go=2 · → 뮤즈 담당 (12/12) → 기참여 확인 (12/12)
@@ -1007,11 +1007,11 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/31 | 리스너즈 | 하루 한 줄 댓글 (채널 확인) | 메가커피 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321816-619ce137&go=2 · → 뮤즈 담당 (12/12)
 - [x] 12/31 | 미래에셋자산운용 | ETF 빈칸 퀴즈 (채널 확인) | 이디야 라떼 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321777-4cb68d2b&go=2 → 기참여 확인 (12/12)
 - [ ] 12/31 | 세르프 | 카톡 채널 추가 (채널 확인) | 올리브영 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321760-d731788a&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/31 | 한솥도시락 | 카톡 채널 추가 (채널 확인) | 한솥 시식권 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321755-ef00b84b&go=2
+- [-] 12/31 | 한솥도시락 | 카톡 채널 추가 (채널 확인) | 한솥 시식권 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321755-ef00b84b&go=2 → 제외: 카톡 채널 추가 불가 (12/12)
 - [ ] 12/31 | 코레일유통 | 100일 축하 댓글 (채널 확인) | 스토리웨이 포인트 221명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321754-027e39f2&go=2 · → 뮤즈 담당 (12/12) → 네이버폼 폰 제출 대기 (12/12)
 - [x] 12/31 | 돌하루팡 | 연말·새해 소원 댓글 (채널 확인) | 아메리카노 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321751-209d6f86&go=2 → 기참여 확인 (12/12)
 - [ ] 12/31 | 현대모비스 | 유튜브 12월 댓글 (채널 확인) | 네이버페이 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321706-356bd957&go=2 · → 뮤즈 담당 (12/12) → 유튜브 스팸필터 보류 (12/12)
-- [ ] 12/31 | 바이온텍 | 카톡 채널 친구추가 (채널 확인) | 케이크 3명, 맘스터치 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321680-6045b9e6&go=2
+- [-] 12/31 | 바이온텍 | 카톡 채널 친구추가 (채널 확인) | 케이크 3명, 맘스터치 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321680-6045b9e6&go=2 → 제외: 카톡 채널 추가 불가 (12/12)
 - [ ] 12/31 | 대한항공 | 오카야마에서 하고 싶은 것 고르기 (채널 확인) | 대한항공 5만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321672-a12f84ac&go=2 · → 뮤즈 담당 (12/12)
 - [x] 12/31 | 아소비 | 크리스마스 소원 댓글 (채널 확인) | 파리바게뜨 3만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321665-f631988b&go=2 → 기참여 확인 (12/12)
 - [x] 12/31 | 한국교통안전공단 | 여행 안전수칙 퀴즈 (채널 확인) | 여행용 파우치 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321655-574b1e3a&go=2 · → 뮤즈 담당 (12/12) → 기참여 확인 (12/12)
