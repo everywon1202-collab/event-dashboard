@@ -95,12 +95,12 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/14 | 인천투어 | 콘텐츠 어워즈 투표 (채널 확인) | 이마트 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321905-5277b4bd&go=2 → 실패: 제출 결과 불확실, 재제출 안 함 (12/12)
 - 12/14 | 한국과학기술단체총연합회 | 10대 과학기술뉴스 투표 (채널 확인) | 스타벅스 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321842-14b19b99&go=2 → 실패: 제출 결과 불확실, 재제출 안 함 (12/12)
 - 12/14 | 통일부 | 센터 명칭 설문 (채널 확인) | 상품권 1만 원 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321834-1c532dc6&go=2 → 실패: 이미 마감 (12/12)
-- 12/14 | 대전청소년활동진흥센터 | 고객만족도 조사 (채널 확인) | 기념품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321797-cce6fcfd&go=2
-- 12/14 | 한국문화예술교육진흥원 빠띠쿱 | 예술교육가 역량 투표 (채널 확인) | 네이버페이 10만 원 2명 등 57명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321775-71014980&go=2
-- 12/14 | 안성시 | SNS 만족도 설문 (채널 확인) | 네이버페이 등 110명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321691-e24d5234&go=2
-- 12/14 | 새마을운동중앙회 | SNS 만족도 설문 (채널 확인) | 투썸 스초생 등 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321686-13c6a381&go=2
-- 12/14 | 수원시정신건강통합홈페이지 | 마음건강 습관챌린지 설문 (채널 확인) | 기프티콘 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321669-9b242b61&go=2
-- 12/14 | 참 괜찮은 강소기업 | 채용 홈페이지 의견 설문 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321636-e618bc0b&go=2
+- 12/14 | 대전청소년활동진흥센터 | 고객만족도 조사 (채널 확인) | 기념품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321797-cce6fcfd&go=2 → 실패: 설문 폼이 AI 대리 답변 거부 (12/12)
+- 12/14 | 한국문화예술교육진흥원 빠띠쿱 | 예술교육가 역량 투표 (채널 확인) | 네이버페이 10만 원 2명 등 57명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321775-71014980&go=2 → 실패: 빠띠 로그인/가입 필요 (12/12)
+- 12/14 | 안성시 | SNS 만족도 설문 (채널 확인) | 네이버페이 등 110명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321691-e24d5234&go=2 → 완료 (12/12, 카카오톡 채널 팔로우 제외)
+- 12/14 | 새마을운동중앙회 | SNS 만족도 설문 (채널 확인) | 투썸 스초생 등 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321686-13c6a381&go=2 → 완료 (12/12)
+- 12/14 | 수원시정신건강통합홈페이지 | 마음건강 습관챌린지 설문 (채널 확인) | 기프티콘 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321669-9b242b61&go=2 → 실패: 앱 설치·회원가입 필요 (12/12)
+- 12/14 | 참 괜찮은 강소기업 | 채용 홈페이지 의견 설문 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321636-e618bc0b&go=2 → 완료 (12/12)
 - 12/15 | 아르떼 | 홈페이지 만족도 설문 (인스타) | 네이버페이 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322432-25fe4419&go=2
 - 12/15 | 부산시설공단 | SNS 만족도 설문 (인스타) | 커피·디저트 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322429-47eec509&go=2
 - 12/15 | 공공디자인 | 채널 설문 (채널 확인) | 메가커피 아메리카노 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322149-b6e6b733&go=2
@@ -391,16 +391,16 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [-] 12/14 | 한국과학기술단체총연합회 | 10대 과학기술뉴스 투표 (채널 확인) | 스타벅스 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321842-14b19b99&go=2 · → 뮤즈 담당 (12/12) → 실패: 제출 결과 불확실, 재제출 안 함 (12/12)
 - [-] 12/14 | 통일부 | 센터 명칭 설문 (채널 확인) | 상품권 1만 원 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321834-1c532dc6&go=2 · → 뮤즈 담당 (12/12) → 실패: 이미 마감 (12/12)
 - [ ] 12/14 | 국립경국대학교 | 퀴즈 (채널 확인) | 아이패드 에어 등 240명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321819-e8bd7007&go=2
-- [ ] 12/14 | 대전청소년활동진흥센터 | 고객만족도 조사 (채널 확인) | 기념품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321797-cce6fcfd&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/14 | 한국문화예술교육진흥원 빠띠쿱 | 예술교육가 역량 투표 (채널 확인) | 네이버페이 10만 원 2명 등 57명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321775-71014980&go=2 · → 뮤즈 담당 (12/12)
+- [-] 12/14 | 대전청소년활동진흥센터 | 고객만족도 조사 (채널 확인) | 기념품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321797-cce6fcfd&go=2 · → 뮤즈 담당 (12/12) → 실패: 설문 폼이 AI 대리 답변 거부 (12/12)
+- [-] 12/14 | 한국문화예술교육진흥원 빠띠쿱 | 예술교육가 역량 투표 (채널 확인) | 네이버페이 10만 원 2명 등 57명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321775-71014980&go=2 · → 뮤즈 담당 (12/12) → 실패: 빠띠 로그인/가입 필요 (12/12)
 - [ ] 12/14 | 월드프렌즈코리아 | 해외봉사단 응원 댓글 (채널 확인) | CU 1만 원 360명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321719-1992d31a&go=2
 - [ ] 12/14 | 동양생명 | 올해 이룬 목표 댓글 (채널 확인) | 스타벅스 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321711-e08deae4&go=2
 - [ ] 12/14 | 국립생태원 | 영상 감상평 댓글 (채널 확인) | 투썸 1만 원 10명, 컴포즈 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321709-03b98afb&go=2
-- [ ] 12/14 | 안성시 | SNS 만족도 설문 (채널 확인) | 네이버페이 등 110명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321691-e24d5234&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/14 | 새마을운동중앙회 | SNS 만족도 설문 (채널 확인) | 투썸 스초생 등 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321686-13c6a381&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/14 | 수원시정신건강통합홈페이지 | 마음건강 습관챌린지 설문 (채널 확인) | 기프티콘 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321669-9b242b61&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/14 | 참 괜찮은 강소기업 | 캐릭터 이름 맞히기 (채널 확인) | 배민 1만 원 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321637-de34926b&go=2
-- [ ] 12/14 | 참 괜찮은 강소기업 | 채용 홈페이지 의견 설문 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321636-e618bc0b&go=2 · → 뮤즈 담당 (12/12)
+- [x] 12/14 | 안성시 | SNS 만족도 설문 (채널 확인) | 네이버페이 등 110명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321691-e24d5234&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12, 카카오톡 채널 팔로우 제외)
+- [x] 12/14 | 새마을운동중앙회 | SNS 만족도 설문 (채널 확인) | 투썸 스초생 등 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321686-13c6a381&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
+- [-] 12/14 | 수원시정신건강통합홈페이지 | 마음건강 습관챌린지 설문 (채널 확인) | 기프티콘 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321669-9b242b61&go=2 · → 뮤즈 담당 (12/12) → 실패: 앱 설치·회원가입 필요 (12/12)
+- [x] 12/14 | 참 괜찮은 강소기업 | 캐릭터 이름 맞히기 (채널 확인) | 배민 1만 원 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321637-de34926b&go=2 → 완료 (12/12)
+- [x] 12/14 | 참 괜찮은 강소기업 | 채용 홈페이지 의견 설문 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321636-e618bc0b&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
 - [ ] 12/15 | 통영시지속가능발전협의회 | 게시물 안내대로 설문 접속, 분야별 의견 제출 | 통영사랑상품권 10만 원 3명, 5만 원 5명, 1만 원 35명 (통영에서만 쓰는 상품권) | https://www.instagram.com/p/DeOj9xQH_oD/ · 네이버폼 폰 제출 대기 (12/11) · → 수동 제출란 (12/12)
 - [x] 12/15 | 행정안전부 | AI 정부서비스 매칭테스트 (인스타) | 네이버페이 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322656-4e13368c&go=2 → 완료 (12/11)
 - [ ] 12/15 | 중소기업중앙회 | 학생 영상 기대평 (인스타) | 투썸 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322686-bc6482da&go=2 · 인스타 댓글 완료 · @rethink_kbiz 프로필 네이버폼 폰 제출 대기 (12/12) · → 수동 제출란 (12/12)
