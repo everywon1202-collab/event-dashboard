@@ -112,12 +112,12 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/16 | 대구 동구 | SNS 만족도 설문 (인스타) | 스타벅스 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322544-81c7a187&go=2 → 완료 (12/12, 인스타 팔로우·댓글 남음)
 - 12/16 | 대전지역사회서비스지원단 | 홈페이지 만족도 설문 (인스타) | 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322481-19a6db57&go=2 → 완료 (12/12)
 - 12/16 | 아르코 대학로예술극장 | 홍보채널 설문 (인스타) | 문화상품권 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322323-bc9233d3&go=2 → 완료 (12/12)
-- 12/16 | 부산항만공사 | 부산항 10대 성과 투표 (채널 확인) | 커피 기프티콘 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322304-148ad968&go=2
-- 12/16 | 인천교통공사 | 굿즈 투표 (채널 확인) | 커피 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322298-5ee38a86&go=2
-- 12/16 | 부천시 | 신년 사자성어 투표 (채널 확인) | 음료쿠폰 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322296-7196f82f&go=2
-- 12/16 | 서울특별시 | 시민의견 설문 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322284-6a710f5d&go=2
-- 12/16 | 가톨릭신문 | 가톨릭 POLL 12월 설문 (채널 확인) | 커피 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322274-4bae0d59&go=2
-- 12/16 | 대한적십자사 혈액관리본부 | 헌혈 SNS 만족도 설문 (채널 확인) | 네이버페이 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322164-fe9f634d&go=2
+- 12/16 | 부산항만공사 | 부산항 10대 성과 투표 (채널 확인) | 커피 기프티콘 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322304-148ad968&go=2 → 완료 (12/12)
+- 12/16 | 인천교통공사 | 굿즈 투표 (채널 확인) | 커피 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322298-5ee38a86&go=2 → 실패: 네이버 로그인 차단, 팔로우만 완료 (12/12)
+- 12/16 | 부천시 | 신년 사자성어 투표 (채널 확인) | 음료쿠폰 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322296-7196f82f&go=2 → 완료 (12/12)
+- 12/16 | 서울특별시 | 시민의견 설문 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322284-6a710f5d&go=2 → 실패: 제출 결과 불확실, 재제출 안 함 (12/12)
+- 12/16 | 가톨릭신문 | 가톨릭 POLL 12월 설문 (채널 확인) | 커피 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322274-4bae0d59&go=2 → 완료 (12/12)
+- 12/16 | 대한적십자사 혈액관리본부 | 헌혈 SNS 만족도 설문 (채널 확인) | 네이버페이 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322164-fe9f634d&go=2 → 완료 (12/12)
 - 12/16 | 대전상수도사업본부 | 수돗물 만족도 설문 (채널 확인) | 커피 5천 원 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322155-0ec12acf&go=2
 - 12/16 | 한국로봇산업진흥원 | SNS 만족도 설문 (채널 확인) | 네이버페이 3천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322147-06bf8fc3&go=2
 - 12/16 | 국가독성과학연구소 | SNS 만족도 설문 (채널 확인) | 투썸 케이크 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322142-7f7681e7&go=2
@@ -526,12 +526,12 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/16 | 아르코 대학로예술극장 | 홍보채널 설문 (인스타) | 문화상품권 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322323-bc9233d3&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
 - [ ] 12/16 | LG전자 | 영상 후기 보고 퀴즈 풀기 (채널 확인) | 배민 3만 원 1명, 네이버페이 1만 원 8명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322698-97bd1d10&go=2
 - [ ] 12/16 | 송도해상케이블카 | 송도 여행 소감 댓글 (채널 확인) | 케이블카 이용권 2매 4명, 아메리카노 5명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322660-c534600b&go=2
-- [ ] 12/16 | 부산항만공사 | 부산항 10대 성과 투표 (채널 확인) | 커피 기프티콘 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322304-148ad968&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/16 | 인천교통공사 | 굿즈 투표 (채널 확인) | 커피 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322298-5ee38a86&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/16 | 부천시 | 신년 사자성어 투표 (채널 확인) | 음료쿠폰 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322296-7196f82f&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/16 | 서울특별시 | 시민의견 설문 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322284-6a710f5d&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/16 | 가톨릭신문 | 가톨릭 POLL 12월 설문 (채널 확인) | 커피 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322274-4bae0d59&go=2 · → 뮤즈 담당 (12/12)
-- [ ] 12/16 | 대한적십자사 혈액관리본부 | 헌혈 SNS 만족도 설문 (채널 확인) | 네이버페이 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322164-fe9f634d&go=2 · → 뮤즈 담당 (12/12)
+- [x] 12/16 | 부산항만공사 | 부산항 10대 성과 투표 (채널 확인) | 커피 기프티콘 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322304-148ad968&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
+- [-] 12/16 | 인천교통공사 | 굿즈 투표 (채널 확인) | 커피 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322298-5ee38a86&go=2 · → 뮤즈 담당 (12/12) → 실패: 네이버 로그인 차단, 팔로우만 완료 (12/12)
+- [x] 12/16 | 부천시 | 신년 사자성어 투표 (채널 확인) | 음료쿠폰 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322296-7196f82f&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
+- [-] 12/16 | 서울특별시 | 시민의견 설문 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322284-6a710f5d&go=2 · → 뮤즈 담당 (12/12) → 실패: 제출 결과 불확실, 재제출 안 함 (12/12)
+- [x] 12/16 | 가톨릭신문 | 가톨릭 POLL 12월 설문 (채널 확인) | 커피 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322274-4bae0d59&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
+- [x] 12/16 | 대한적십자사 혈액관리본부 | 헌혈 SNS 만족도 설문 (채널 확인) | 네이버페이 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322164-fe9f634d&go=2 · → 뮤즈 담당 (12/12) → 완료 (12/12)
 - [ ] 12/16 | 국민체육진흥공단 경륜경정 | 올바른 로고 찾기 (채널 확인) | 메가커피 라떼 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322163-7a6feff9&go=2
 - [ ] 12/16 | 대전상수도사업본부 | 수돗물 만족도 설문 (채널 확인) | 커피 5천 원 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322155-0ec12acf&go=2 · → 뮤즈 담당 (12/12)
 - [ ] 12/16 | 한국로봇산업진흥원 | SNS 만족도 설문 (채널 확인) | 네이버페이 3천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322147-06bf8fc3&go=2 · → 뮤즈 담당 (12/12)
