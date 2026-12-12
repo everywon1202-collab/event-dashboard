@@ -53,7 +53,7 @@
 - [x] 12/13 | 한국여성정책연구원(인스타) | 응원 댓글 (인스타) | 투썸 아메리카노 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322352-1465acd9&go=2 → 완료 (12/11) · 인스타 참여 확인(팔로우·좋아요·댓글) / 네이버폼 폰 제출 대기 (12/11)
 - [ ] 12/13 | 한국여성정책연구원(유튜브) | 영상 응원 댓글 (유튜브) | 투썸 아메리카노 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322379-7a134ee2&go=2 · 네이버폼 폰 제출 대기 (12/11)
 - [-] 12/13 | 빨간펜 | 비밀 메시지 맞히기 (인스타) | 투썸 아메리카노 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322565-506fd7c5&go=2 → 실패: 공식계정 @kyowonedu_official 확인 후 팔로우 완료(19:48). 그러나 12/01 시작 '또 (12/11)
-- [-] 12/13 | 한국도로공사 | 고속도로혁신대상 국민심사 (웹사이트) | 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322564-8429507b&go=2 → 실패: 모두의 광장(modu.go.kr) 국민심사 — 우수사례 10선 중 3건 선택 투표. 참여에 Any-ID 본인 (12/11)
+- [x] 12/13 | 한국도로공사 | 고속도로혁신대상 국민심사 (웹사이트) | 기프티콘 | https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=bdf8e937ee0a40eabb604046e39ccd28 → 완료 (12/12, 모두의 광장 카톡 간편인증·3건 선택+저장)
 - [x] 12/13 | 대경여지도 | 만휴정 인증샷 투표 (인스타) | 배민 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322563-9631a368&go=2 → 완료 (12/11)
 - [-] 12/13 | 먕이 | 희망 관람요일 댓글 (인스타) | 서울일러스트페어 초대권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322562-ed5bcf13&go=2 → 실패: 초대권/관람권 제외 기준 (12/11)
 - [x] 12/13 | 또래오래 | 캐릭터 이름 댓글 (인스타) | 또래오래 5만 원, 올리브영 5천 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322561-9abd633a&go=2 → 완료 (12/11)
