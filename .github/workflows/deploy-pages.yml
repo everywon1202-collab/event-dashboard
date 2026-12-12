@@ -37,4 +37,13 @@ jobs:
         with:
           path: _site
       - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # GitHub가 방금 올린 배포 파일을 가끔 바로 못 찾아 실패한다("No artifacts named github-pages").
+      # 그럴 때만 잠깐 기다렸다가 한 번 더 배포한다.
+      - name: 잠깐 기다리기 (첫 배포가 실패했을 때만)
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
