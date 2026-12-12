@@ -339,14 +339,14 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/24 | 한국청소년상담복지개발원 | 인지도 조사 (인스타) | 배민 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322527-77edac6e&go=2 → 실패: QR 전용, 팔로우만 완료 (12/12)
 - 12/24 | 용인시 | 유튜브 만족도 조사 (유튜브) | GS25 3만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322320-b1669de3&go=2 → 실패: 네이버 로그인·유튜브 로그인 필요, #뮤즈-네이버폼 안내 (12/12)
 - 12/25 | KTX매거진 | 독자 설문 (채널 확인) | 숙박권 2명 등 14명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321715-310a61f7&go=2 → 완료 (12/12)
-- 12/25 | 전남광주통합특별시 북구 | 국회도서관 광주분관 유치 서명 (채널 확인) | 커피쿠폰 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322112-ad13bfb7&go=2
+- 12/25 | 전남광주통합특별시 북구 | 국회도서관 광주분관 유치 서명 (채널 확인) | 커피쿠폰 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322112-ad13bfb7&go=2 → 실패: 스크린샷 제출 필요, 피클에게 넘김 (12/12)
 - 12/26 | 데일리홈케어 | 초성퀴즈 (채널 확인) | 백화점 상품권 5만 원 2명 등 17명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321880-b5ad09a2&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/27 | 러붸 | 뷰티 설문 (인스타) | 신세계 30만 원 외 33명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322330-72e85a5b&go=2 → 실패: Google 로그인 필요, 팔로우만 완료 (12/12)
 - 12/27 | 서울 송파구 | SNS 이용 설문 (채널 확인) | 문화상품권 1만 원 100명, 메가커피 5천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322696-23e81ef3&go=2 → 실패: Google 로그인 필요, 팔로우만 완료 (12/12)
 - 12/27 | 한국중부발전 | 대국민 소통 만족도 설문 (채널 확인) | 굽네 고추바사삭 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322289-f9c4a543&go=2 → 실패: 네이버 로그인 필요, 팔로우만 완료, #뮤즈-네이버폼 안내 (12/12)
-- 12/27 | 소비자공익네트워크 | 건강한 저녁메뉴 추천 댓글 (채널 확인) | 네이버페이 5천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322699-f0cce4c4&go=2
+- 12/27 | 소비자공익네트워크 | 건강한 저녁메뉴 추천 댓글 (채널 확인) | 네이버페이 5천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322699-f0cce4c4&go=2 → 완료 (12/12)
 - 12/27 | 에쓰오일 세븐 | GOLD 등장 횟수 맞히기 (채널 확인) | BHC 골드킹 7명 등 31명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322129-9b78ac1f&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
-- 12/27 | 킨도 | 소원트리 댓글 (채널 확인) | 시그니엘 라운지 1명, 메가커피 300명 등 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321955-a1e9bf0f&go=2
+- 12/27 | 킨도 | 소원트리 댓글 (채널 확인) | 시그니엘 라운지 1명, 메가커피 300명 등 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321955-a1e9bf0f&go=2 → 완료 (12/12)
 - 12/28 | 원주시 | 1인 가구 생활실태 설문 (채널 확인) | 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322305-5cf4801a&go=2 → 실패: 원주 1인 가구 대상, 팔로우만 완료 (12/12)
 - 12/29 | 달쑤 | 커피 받아야 할 이유 댓글 (채널 확인) | 커피 15명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321782-1eb113e0&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/30 | 서울시자립지원전담기관 | 홍보 채널 만족도 조사 (채널 확인) | 편의점 상품권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322273-a29ff520&go=2 → 실패: 이미 마감(12/11) (12/12)
@@ -357,24 +357,24 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/31 | 프랭클린 | 제품 사용후기 설문 (구매를 요구하면 실패) (채널 확인) | 백화점 10만 원 1명 등 111명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321629-41a8d6a2&go=2 → 실패: 제품 사용 경험 필요, 팔로우만 완료 (12/12)
 - 12/31 | 서울특별시 | 관심 축제 고르기 (웹사이트) | 치킨 10명, 투썸 150명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322599-12200f07&go=2 → 피클이 이미 처리함: 네이버폼 폰 제출 대기 (12/12) — 건너뛰기
 - 12/31 | 인사혁신처 | 홍보 문구 공모 (웹사이트) | 10만 원 상당 선물 외 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322517-72fcc124&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
-- 12/31 | 대한항공 | 비엔나 방문 목적 고르기 (채널 확인) | 대한항공 5만 원권 60명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322279-621847fe&go=2
+- 12/31 | 대한항공 | 비엔나 방문 목적 고르기 (채널 확인) | 대한항공 5만 원권 60명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322279-621847fe&go=2 → 실패: 회원 로그인 필요, 피클에게 넘김 (12/12)
 - 12/31 | 산업통상부 | 12월 무역 퀴즈 (채널 확인) | 커피 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322168-1a8f9b96&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/31 | 대구신세계 | 개점 10주년 축하 댓글 (채널 확인) | 신세계상품권 100만 원 1명 등 21명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322097-eefc33e1&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
-- 12/31 | 서천군 | 눈 속 캐릭터 맞히기 (채널 확인) | 배민 5천 원 40명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321935-2a315285&go=2
+- 12/31 | 서천군 | 눈 속 캐릭터 맞히기 (채널 확인) | 배민 5천 원 40명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321935-2a315285&go=2 → 완료 (12/12)
 - 12/31 | 탠디 | 소원 말하기 응모 (채널 확인) | 메가커피 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321847-18aa5e9b&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
-- 12/31 | 리스너즈 | 하루 한 줄 댓글 (채널 확인) | 메가커피 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321816-619ce137&go=2
-- 12/31 | 세르프 | 카톡 채널 추가 (채널 확인) | 올리브영 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321760-d731788a&go=2
+- 12/31 | 리스너즈 | 하루 한 줄 댓글 (채널 확인) | 메가커피 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321816-619ce137&go=2 → 실패: 앱 다운로드 필요, 피클에게 넘김 (12/12)
+- 12/31 | 세르프 | 카톡 채널 추가 (채널 확인) | 올리브영 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321760-d731788a&go=2 → 실패: 카톡 채널 추가 필요, 팔로우·좋아요 완료, 피클에게 넘김 (12/12)
 - 12/31 | 코레일유통 | 100일 축하 댓글 (채널 확인) | 스토리웨이 포인트 221명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321754-027e39f2&go=2 → 피클이 이미 처리함: 네이버폼 폰 제출 대기 (12/12) — 건너뛰기
 - 12/31 | 현대모비스 | 유튜브 12월 댓글 (채널 확인) | 네이버페이 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321706-356bd957&go=2 → 피클이 이미 처리함: 유튜브 스팸필터 보류 (12/12) — 건너뛰기
-- 12/31 | 대한항공 | 오카야마에서 하고 싶은 것 고르기 (채널 확인) | 대한항공 5만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321672-a12f84ac&go=2
+- 12/31 | 대한항공 | 오카야마에서 하고 싶은 것 고르기 (채널 확인) | 대한항공 5만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321672-a12f84ac&go=2 → 실패: 회원 로그인 필요, 피클에게 넘김 (12/12)
 - 12/31 | 한국교통안전공단 | 여행 안전수칙 퀴즈 (채널 확인) | 여행용 파우치 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321655-574b1e3a&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
-- 12/31 | 웅진프리드라이프 | 카톡 채널 친구추가 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321641-07cb7abb&go=2
+- 12/31 | 웅진프리드라이프 | 카톡 채널 친구추가 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321641-07cb7abb&go=2 → 실패: 카톡 친구추가·채팅 입력 필요, 피클에게 넘김 (12/12)
 - 12/31 | 리로스쿨 | 새해 계획 댓글 (채널 확인) | 네이버페이 5천 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321626-398d3522&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 1/3 | 라움클린 | 참여 댓글 (채널 확인) | 신세계 10만 원 2명 등 17명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321887-aea793dc&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
-- 1/4 | 필리핀관광부 | 여행 소원 댓글 (채널 확인) | 상품권·망고빙수 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322165-ee67cc64&go=2
+- 1/4 | 필리핀관광부 | 여행 소원 댓글 (채널 확인) | 상품권·망고빙수 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322165-ee67cc64&go=2 → 완료 (12/12)
 - 1/6 | 슈마커 | 갖고 싶은 신발 댓글 (채널 확인) | 소원 신발 5명, 포인트 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321936-d0875c3d&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
-- 1/8 | 한국건강증진개발원 | 금연 스타일 테스트 (인스타) | 스탠바이미 외 41명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322317-0263ae03&go=2
-- 1/31 | 대한항공 | 필리핀 여행 취향 고르기 (웹사이트) | 대한항공 5만 원권 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322591-05fb7d98&go=2
+- 1/8 | 한국건강증진개발원 | 금연 스타일 테스트 (인스타) | 스탠바이미 외 41명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322317-0263ae03&go=2 → 실패: 건강정보 입력 필요, 팔로우·좋아요 완료 (12/12)
+- 1/31 | 대한항공 | 필리핀 여행 취향 고르기 (웹사이트) | 대한항공 5만 원권 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322591-05fb7d98&go=2 → 실패: 회원 로그인 필요, 피클에게 넘김 (12/12)
 
 ## 할 일 (655건, 마감순)
 
