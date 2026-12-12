@@ -197,11 +197,11 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/11 | 국립괴산호국원 | 이달의 전쟁영웅 맞히기 (인스타) | 커피 1만 원 12명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322375-eb55c60c&go=2 → 완료 (12/11)
 - [x] 12/11 | 호식이두마리치킨 | 나만의 상 이름 댓글 (인스타) | 치킨 세트 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322374-5706fab5&go=2 → 완료: 기응모 확인 (12/11)
 - [x] 12/12 | 이스턴크루즈 | 캐릭터 이름 맞히기 (인스타) | 네이버페이 1만 원 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322538-f186b24f&go=2 → 완료 (12/11)
-- [ ] 12/12 | 베이미아 | 참여 댓글 (채널 확인) | 머플러 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322141-cbb23909&go=2
-- [ ] 12/12 | 원주한지테마파크 | 유네스코 등재 축하 댓글 (채널 확인) | GS25 5천 원 65명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322063-9122e4b4&go=2
-- [ ] 12/12 | 수원시 | 시립미술관 홈페이지 만족도 조사 (채널 확인) | 커피 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322062-201ec42f&go=2
-- [ ] 12/12 | 소비자24 | 만족도 조사 (채널 확인) | 투썸 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321836-dd59e9ba&go=2
-- [ ] 12/12 | 울산 북구 | SNS·소식지 구독 (채널 확인) | 파리바게뜨 3만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321666-2299f10d&go=2
+- [x] 12/12 | 베이미아 | 참여 댓글 (채널 확인) | 머플러 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322141-cbb23909&go=2 → 기참여 완료 (12/12)
+- [ ] 12/12 | 원주한지테마파크 | 유네스코 등재 축하 댓글 (채널 확인) | GS25 5천 원 65명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322063-9122e4b4&go=2 → 인스타 완료·네이버폼 폰 제출 대기 https://form.naver.com/response/DGeRIjwUtvX (12/12)
+- [-] 12/12 | 수원시 | 시립미술관 홈페이지 만족도 조사 (채널 확인) | 커피 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322062-201ec42f&go=2 → 제외: 12/12 00:00 마감 (12/12)
+- [x] 12/12 | 소비자24 | 만족도 조사 (채널 확인) | 투썸 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321836-dd59e9ba&go=2 → 설문 제출 완료 (12/12)
+- [-] 12/12 | 울산 북구 | SNS·소식지 구독 (채널 확인) | 파리바게뜨 3만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321666-2299f10d&go=2 → 제외: 울산 거주자 한정·우편 소식지 구독 필수 (12/12)
 - [x] 12/13 | 국무총리실 | SNS 만족도 설문 작성 (1인 1회) | 네이버페이 1만 원 550명 | 설문 https://naver.me/5suprQm9 · 게시물 https://www.instagram.com/p/DggeWx3Enoy/ · 네이버폼 폰 제출 대기 (12/11) → 완료 (12/11)
 - [x] 12/13 | 소방청 | SNS 만족도 설문 작성 | 올리브영 5천 원 26명, GS25 3천 원 64명, 메가커피 아메리카노 500명 | 설문 https://forms.gle/ogaprX9dGn2D4PyF8 · 게시물 https://www.instagram.com/p/Dgd-t64gCj7/ → 완료: 기응모 확인 (12/11)
 - [x] 12/13 | 한국문화예술교육진흥원 | 프로필 링크의 SNS 만족도 설문 작성 | 빔프로젝터·필름카메라·커피머신 등 30명 | https://www.instagram.com/p/DgWthqUjYfj/ → 완료 (12/11)
