@@ -178,11 +178,11 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/13 | 부산신용보증재단 | SNS 만족도 설문 (채널 확인) | 투썸 케이크 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322078-8eca4f7c&go=2 → 피클이 이미 처리함: 네이버폼 폰 제출 대기 (12/12) — 건너뛰기
 - 12/13 | 서울 종로구 | 새해 띠 퀴즈 (채널 확인) | 네이버페이 10만 원 1명, 1만 원 90명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322074-325b7b3b&go=2 → 피클이 이미 처리함: 네이버폼 폰 제출 대기 (12/12) — 건너뛰기
 - 12/13 | 강화군 | 관광 SNS 만족도 조사 (채널 확인) | 투썸 아박 55명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322072-b0bf1004&go=2 → 피클이 이미 처리함: 완료 (12/12) — 건너뛰기
-- 12/13 | CJ그룹 | 회사에 나왔으면 하는 메뉴 댓글 (채널 확인) | CJ 10만 원 1명 등 14명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322070-039f180e&go=2 → 실패: 유튜브 로그인 필요, 피클에게 넘김 (12/12)
+- 12/13 | CJ그룹 | 회사에 나왔으면 하는 메뉴 댓글 (채널 확인) | CJ 10만 원 1명 등 14명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322070-039f180e&go=2 → 완료 (12/13)
 - 12/13 | 한국섬진흥원 | 섬 이야기 제보 댓글 (채널 확인) | 배민 2만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322068-e4b760f5&go=2 → 피클이 이미 처리함: 네이버폼 폰 제출 대기 (12/12) — 건너뛰기
 - 12/13 | 서가앤쿡 | 20주년 축하 댓글 (채널 확인) | 갤럭시 Z 플립8 1명 등 22명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322066-a8613395&go=2 → 피클이 이미 처리함: 완료 (12/12) — 건너뛰기
 - 12/13 | LG그룹 | 나를 웃게 한 이야기 댓글 (채널 확인) | 네이버페이 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322064-ddb20dc4&go=2 → 피클이 이미 처리함: 완료 (12/12) — 건너뛰기
-- 12/13 | 서울미래인재재단 | 올해 추억·새해 기대 댓글 (채널 확인) | GS25 5천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321971-51b72dc0&go=2 → 실패: 유튜브 로그인 필요, 팔로우만 완료, 피클에게 넘김 (12/12)
+- 12/13 | 서울미래인재재단 | 올해 추억·새해 기대 댓글 (채널 확인) | GS25 5천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321971-51b72dc0&go=2 → 완료 (12/13)
 - 12/13 | 법제처 | 십자말풀이 (채널 확인) | GS25 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321965-5a8f414a&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/13 | 청년정책 | 나에게 주는 상 댓글 (채널 확인) | 커피 2만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321950-ebc0b6ad&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/13 | 한국화학연구원 | 희망 콘텐츠 설문 (채널 확인) | 올리브영 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321938-84c0298f&go=2 → 피클이 이미 처리함: 완료 (12/12) — 건너뛰기
@@ -206,9 +206,9 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/13 | 광주시문화재단 | 인스타 팔로우 (채널 확인) | 투썸 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321662-9874e187&go=2 → 피클이 이미 처리함: 네이버폼 폰 제출 대기 (12/12) — 건너뛰기
 - 12/13 | 경기도농수산진흥원 | 홍보 설문 (채널 확인) | 아이스 아메리카노 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321658-66602735&go=2 → 피클이 이미 처리함: 완료 (12/12) — 건너뛰기
 - 12/13 | 울산문화관광재단 | 만족도 설문 (채널 확인) | 커피 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321621-eee9fe46&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
-- 12/13 | 영상물등급위원회 | 인스타 팔로우 후 SNS 만족도 설문 | 스초생 5명, 문화상품권 2만 원 30명 | https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform
-- 12/13 | 인천광역치매센터 | 치매인식개선 설문 (채널 확인) | 모바일상품권 5천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322705-2b55fc6f&go=2
-- 12/13 | 경북 앵커U | 희망 콘텐츠 제안 설문 (채널 확인) | 투썸 케이크 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322702-599157f3&go=2
+- 12/13 | 영상물등급위원회 | 인스타 팔로우 후 SNS 만족도 설문 | 스초생 5명, 문화상품권 2만 원 30명 | https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform → 완료 (12/13)
+- 12/13 | 인천광역치매센터 | 치매인식개선 설문 (채널 확인) | 모바일상품권 5천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322705-2b55fc6f&go=2 → 완료 (12/13)
+- 12/13 | 경북 앵커U | 희망 콘텐츠 제안 설문 (채널 확인) | 투썸 케이크 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322702-599157f3&go=2 → 완료 (12/13)
 - 12/13 | 미추홀구 미추홀릭TV | 용현시장 뮤직비디오 시청, 추천 댓글, 구독·좋아요 캡처를 네이버폼에 제출 (유튜브) | 배달앱 상품권 1만 원 40명 | 네이버폼 https://naver.me/FG3CtAQ2 · 모음 사이트 https://www.suto.co.kr/cpevent/676844
 - 12/14 | 한국문화예술위원회 (아르코) | 프로필 링크 설문(약 5분) 후 응모 | 투썸 아메리카노 선착순 150명, 올리브영 1만 원 추첨 26명 | 로그인 후 확인: 링크 없음, 기관 공식 인스타에서 게시물 찾기 → 완료 (12/12)
 - 12/14 | 인천 연수구 | SNS 만족도 설문 (채널 확인) | 투썸 뉴욕치즈피스+아메리카노 2잔 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322309-06f20bda&go=2 → 실패: 구민패널 새 가입·민감 개인정보 필요 (12/12)
@@ -226,7 +226,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/14 | 새마을운동중앙회 | SNS 만족도 설문 (채널 확인) | 투썸 스초생 등 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321686-13c6a381&go=2 → 완료 (12/12)
 - 12/14 | 수원시정신건강통합홈페이지 | 마음건강 습관챌린지 설문 (채널 확인) | 기프티콘 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321669-9b242b61&go=2 → 실패: 앱 설치·회원가입 필요 (12/12)
 - 12/14 | 참 괜찮은 강소기업 | 채용 홈페이지 의견 설문 (채널 확인) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321636-e618bc0b&go=2 → 완료 (12/12)
-- 12/14 | 대구 남구 | 웹드라마 감상평 댓글 (채널 확인) | 치킨 1명, 커피 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322310-3fff31d5&go=2 → 실패: 캡처·유튜브 로그인 필요, 피클에게 넘김 (12/12)
+- 12/14 | 대구 남구 | 웹드라마 감상평 댓글 (채널 확인) | 치킨 1명, 커피 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322310-3fff31d5&go=2 → 완료 (12/13)
 - 12/14 | 국민체육진흥공단 | 유튜브 영상 소감 댓글 (채널 확인) | 트리 인형 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322271-a7c628b4&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/14 | 수원 군 공항 이전 | 응원 댓글 (채널 확인) | 뿌링클 10명, 투썸 케이크 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322132-ce8b53cd&go=2 → 피클이 이미 처리함: 네이버폼 폰 제출 대기 (12/12) — 건너뛰기
 - 12/14 | LS ELECTRIC | 영상 시청 댓글 (채널 확인) | 네이버페이 1만 원 40명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322109-4ea3ab0e&go=2 → 실패: 유튜브 로그인 필요, 피클에게 넘김 (12/12)
@@ -244,7 +244,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/15 | 한국영유아보육교육진흥원 | 기관 인지도 조사 (채널 확인) | 올리브영 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321894-b3f0350a&go=2 → 실패: 설문 종료 (12/12)
 - 12/15 | 서울 양천구 | SNS 만족도 설문 (채널 확인) | 신세계 1만 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321804-74718a3a&go=2 → 실패: 구독 인증 캡처 필요 (12/12)
 - 12/15 | 안산시정신건강복지센터 | 성과보고회 응원 댓글 (인스타) | 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322524-e50a1134&go=2 → 피클이 이미 처리함: 실패: 배치 excluded · 안산시 거주 전제('우리 동네 안산') 개인 경 (12/12) — 건너뛰기
-- 12/15 | 금융결제원 | 예금토큰 영상 감상평 댓글 (채널 확인) | 고디바 케이크 50명, 투썸 세트 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322312-babd5ab6&go=2 → 실패: 유튜브 로그인·캡처 필요, 팔로우·좋아요 완료, 피클에게 넘김 (12/12)
+- 12/15 | 금융결제원 | 예금토큰 영상 감상평 댓글 (채널 확인) | 고디바 케이크 50명, 투썸 세트 300명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322312-babd5ab6&go=2 → 완료 (12/13)
 - 12/15 | 인천환경공단 | 분리배출 퀴즈 (채널 확인) | CU 3만 원 1명, BHC 7명, 메가커피 23명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322293-82f410af&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/15 | KT | 초대드림 함께할 사람 댓글 (채널 확인) | 롯데 5만 원 5명, GS25 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322276-ca422993&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/15 | 서울자전거 따릉이 | 자전거 안전 퀴즈 (채널 확인) | 파리바게뜨 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322159-f29bb103&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
@@ -271,7 +271,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/16 | 지역N문화 | 만족도 조사 (채널 확인) | 카카오 3만 원 10명, 이디야 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321885-aff96db5&go=2 → 완료 (12/12)
 - 12/16 | 한국영유아보육교육진흥원 | 마음UP 검사 만족도 설문 (채널 확인) | 굽네 3명 등 143명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321643-fe7e9723&go=2 → 실패: 마음UP 검사 이용 교직원 대상 (12/12)
 - 12/16 | 대전 서구 | 2027년 새해소원 댓글 (인스타) | 빽다방 라떼 35명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322657-9e0e3218&go=2 → 실패: 유튜브 로그인·캡처 필요, 팔로우·좋아요 완료, 피클에게 넘김 (12/12)
-- 12/16 | LG전자 | 영상 후기 보고 퀴즈 풀기 (채널 확인) | 배민 3만 원 1명, 네이버페이 1만 원 8명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322698-97bd1d10&go=2 → 실패: 유튜브 로그인 필요, 피클에게 넘김 (12/12)
+- 12/16 | LG전자 | 영상 후기 보고 퀴즈 풀기 (채널 확인) | 배민 3만 원 1명, 네이버페이 1만 원 8명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322698-97bd1d10&go=2 → 완료 (12/13)
 - 12/16 | 국민체육진흥공단 경륜경정 | 올바른 로고 찾기 (채널 확인) | 메가커피 라떼 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322163-7a6feff9&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/16 | 케어센스 | 카톡 채널 친구추가 (채널 확인) | 네이버페이·다이소·메가커피 200명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322118-0803dadb&go=2 → 실패: 카톡 로그인·캡처 필요, 피클에게 넘김 (12/12)
 - 12/16 | 한국바이오안전성정보센터 | GMO·유전자편집 퀴즈 (채널 확인) | 메가커피 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322106-28c6b630&go=2 → 피클이 이미 처리함: 네이버폼 폰 제출 대기 (12/12) — 건너뛰기
@@ -293,7 +293,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/17 | LG전자 | 가전 연말정산 퀴즈 (채널 확인) | 50만 원권 1명, 네이버페이 2천 원 4000명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321670-b09f10d3&go=2 → 실패: LGE 로그인 필요, 피클에게 넘김 (12/12)
 - 12/17 | 한국여성경제인협회 | 유튜브 구독, S.H.E.O 영상 감상평 댓글 → 캡처를 네이버폼에 제출 (유튜브) | 네이버페이 5천 원 20명 | https://naver.me/58qKKccV
 - 12/18 | 경기도일자리재단 | 일자리정보 만족도 설문 (웹사이트) | 상품권 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322661-be68ef79&go=2 → 실패: 설문 폼이 AI 대리 답변 거부, 직접 제출 안내 (12/12)
-- 12/18 | 여수광양항만공사 | 올해의 영상 투표 (유튜브) | 투썸 치즈케이크 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322641-0ba3a11f&go=2 → 실패: 유튜브 로그인 필요 (12/12)
+- 12/18 | 여수광양항만공사 | 올해의 영상 투표 (유튜브) | 투썸 치즈케이크 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322641-0ba3a11f&go=2 → 완료 (12/13)
 - 12/18 | 서울 중구 | AI내편중구 만족도 조사 (웹사이트) | 커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322626-93eef4e4&go=2 → 실패: 로그인·회원 가입 필요 (12/12)
 - 12/18 | 대구광역시 | 상시제안 시민투표 (웹사이트) | 모바일 상품권 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322489-0fee267a&go=2 → 실패: 대구시민 대상 (12/12)
 - 12/18 | 충북소방본부 | SNS 구독, 설문 (인스타) | 편의점 1만 원 280명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322340-6b63ead0&go=2 → 실패: 네이버 로그인 필요, 팔로우만 완료 (12/12)
@@ -341,7 +341,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/20 | 호텔패스 | 여행 다섯 글자평 댓글 (채널 확인) | 다이소 5천 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321799-8244e4de&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 12/20 | 리브로가구 | 성탄 소원 댓글 (채널 확인) | 신세계 10만 원 1명 등 18명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321770-b79b3dcc&go=2 → 피클이 이미 처리함: 실패: 배치 excluded · 스토리/리그램 공유 필수 — 스토리 공유 금지  (12/12) — 건너뛰기
 - 12/20 | 한국어촌어항공단 | 보고 싶은 콘텐츠 댓글 (채널 확인) | 신세계 2만 원 20명, 1만 원 160명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321656-75b3f1f4&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
-- 12/20 | 지방시대위원회 | 인스타 @balance.go.kr·유튜브 @Balanced.Development 팔로우 후 국민 의견 설문 | 최대 30만 원 등 20명 | https://forms.gle/y8seVd2prmHmaRTo9
+- 12/20 | 지방시대위원회 | 인스타 @balance.go.kr·유튜브 @Balanced.Development 팔로우 후 국민 의견 설문 | 최대 30만 원 등 20명 | https://forms.gle/y8seVd2prmHmaRTo9 → 완료 (12/13)
 - 12/21 | 더술닷컴 | 만족도 설문 (인스타) | 네이버페이 5천 원 120명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322677-48a9ecd9&go=2 → 완료 (12/12)
 - 12/21 | 남원시 | 남원IC 명칭 설문 (채널 확인) | 다이소 5천 원 55명, 메가커피 아메리카노 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322697-900520b4&go=2 → 실패: 남원시민 대상, 팔로우만 완료 (12/12)
 - 12/21 | 한일전기 | 1년 뒤 편지 댓글 (인스타) | 컴포즈 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322603-f1c18010&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
