@@ -1057,7 +1057,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/17 | 한국에너지정보문화재단 | 홈페이지 이벤트 응모 후 이어지는 만족도 조사 제출 | 맥북 1명·커피 300명 등 | https://www.e-policy.or.kr/web/lay1/bbs/S1T15C178/A/34/view.do?article_seq=6787
 - [ ] 12/17 | 조세심판원 | 2026 우수심판례 대국민 투표 (네이버폼) | 교보 5만 원·네이버페이 1만 원 등 111명 | https://form.naver.com/response/Ab8mFY6c0tH
 - [x] 12/18 | 경기창작캠퍼스 | 프로필 링크의 구글폼 고객만족도 설문 작성 → 게시물에 "참여 완료" 댓글 | 커피 쿠폰 30명 | https://www.instagram.com/p/DgoGO0DEl8o/ → 완료 (12/11)
-- [ ] 12/18 | 대외경제정책연구원 | 세계경제 퀴즈 (인스타) | 네이버페이 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322690-f06b9eb2&go=2 → 네이버폼 폰 제출 대기 · #피클-네이버폼 (피클 12/13)
+- [x] 12/18 | 대외경제정책연구원 | 세계경제 퀴즈 (인스타) | 네이버페이 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322690-f06b9eb2&go=2 → 완료 (유진 님 네이버폼 제출 + 피클 @kiepinfo 팔로우·참여완료 댓글 12/15)
 - [-] 12/18 | 경기도일자리재단 | 일자리정보 만족도 설문 (웹사이트) | 상품권 1만 원 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322661-be68ef79&go=2 · → 뮤즈 담당 (12/12) → 실패: 설문 폼이 AI 대리 답변 거부, 직접 제출 안내 (12/12)
 - [-] 12/18 | 여수광양항만공사 | 올해의 영상 투표 (유튜브) | 투썸 치즈케이크 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322641-0ba3a11f&go=2 · → 뮤즈 담당 (12/12) → 실패: 유튜브 로그인 필요 (12/12)
 - [x] 12/18 | 쉐보레 | 올해 주행거리 댓글 (인스타) | 투썸 3만 원 150명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322640-0594ccac&go=2 → 완료 (12/11)
