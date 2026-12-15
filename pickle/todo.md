@@ -865,12 +865,11 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/15 | 전남광주경제자유구역청 | 팔로우, 응원글·팔로우 인증 폼 (인스타) | 메가커피 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322722-a9125351&go=2 → 완료 (피클 12/14)
 - [x] 12/15 | 부산광역시 동구 | 팔로우·좋아요, 고양이 캐릭터 이름 댓글 (인스타) | 모바일쿠폰 5천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322719-f1b27c6d&go=2 → 완료 (피클 12/14)
 - [ ] 12/15 | 미래에셋 스마트머니 | 구독, 댓글, 폼 제출 (유튜브) | 버거킹 세트 80명 | 원문 주소 확인 필요 (eventhouse 번호 322720-486f0946)
-- [ ] 12/15 | 김포문화재단 | 2026 문화G기 시민참여 만족도 조사 (구글폼) | 스타벅스 1만 원 | https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform
-- [ ] 12/15 | TIME 액티브 ETF(타임폴리오) | 연금 고민 설문 (공식 홈페이지 게시판) | 투썸 커피 | https://timeetf.co.kr/board/board.php?bbsid=event&idx=5
-- [ ] 12/15 | 창원문화재단 | 웹진 문화누리 12월호 오픈북 퀴즈 (구글폼) | 커피 쿠폰 | https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform
-- [ ] 12/15 | 헬스조선 | 건강똑똑 폐암 전북 편 (구글폼) | 참여 선물 | https://forms.gle/2515sFqLrWXBN8g6A
-- [ ] 12/15 | 한국장애인개발원 | 장애인복지서비스 인지조사·챗코디 만족도 (네이버폼) | 상품권 | https://form.naver.com/response/BSVsqyqZKSG
-- [ ] 12/15 | 전주시 | 12월 "가장 기억에 남는 순간" 이벤트 (네이버폼) | 빽다방 라떼 | https://form.naver.com/response/EMkAgc4Kx7i
+- [x] 12/15 | 김포문화재단 | 2026 문화G기 시민참여 만족도 조사 (구글폼) | 스타벅스 1만 원 | https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform → 완료 (피클 12/15)
+- [x] 12/15 | TIME 액티브 ETF(타임폴리오) | 연금 고민 설문 (공식 홈페이지 게시판) | 투썸 커피 | https://timeetf.co.kr/board/board.php?bbsid=event&idx=5 → 질문 이벤트 완료 (피클 12/15, 매수 인증 제외)
+- [x] 12/15 | 창원문화재단 | 웹진 문화누리 12월호 오픈북 퀴즈 (구글폼) | 커피 쿠폰 | https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform → 완료 (피클 12/15)
+- [x] 12/15 | 한국장애인개발원 | 장애인복지서비스 인지조사·챗코디 만족도 (네이버폼) | 상품권 | https://form.naver.com/response/BSVsqyqZKSG → 완료 (피클 12/15)
+- [ ] 12/15 | 전주시 | 12월 "가장 기억에 남는 순간" 이벤트 (네이버폼) | 빽다방 라떼 | https://form.naver.com/response/EMkAgc4Kx7i → 네이버폼 폰 제출 대기 · #피클-네이버폼 (12/15, 오늘 23:30 마감)
 - [ ] 12/16 | 한국항공우주산업 | KAI 영상 응원 댓글 (인스타) | 네이버 상품권 5천 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322650-a1f5f0be&go=2 · 댓글+캡처 후 네이버폼 폰 제출 필요 (12/12) · → 수동 제출란 (12/12)
 - [x] 12/16 | 서운동산 | 크리스마스 눈 예측 댓글 (인스타) | 케이크 11명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322649-53ca8d6a&go=2 → 완료 (12/11)
 - [x] 12/16 | 비상교육 맘앤톡 | 산타에게 소원 댓글 (인스타) | 다이소 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322643-7b4cdc1b&go=2 → 완료 (12/11)
