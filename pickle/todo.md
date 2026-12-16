@@ -1003,7 +1003,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/16 | 한국로봇산업진흥원 | 2026 로봇산업 고객 인지도 조사 (설문) | 경품 원문 확인 | https://m.site.naver.com/2mmrZ
 - [x] 12/16 | 행정안전부 | 착한가격업소·홈페이지 이용자 만족도 설문 (구글폼) | 1만 원 상당 | https://forms.gle/ZUA4nJT8RPz4Vvo28
 - [x] 12/16 | 부산광역시청소년활동진흥센터 | 청소년활동 온라인 참여 이벤트 12월 (네이버폼) | 편의점 5천 원 20명 | https://form.naver.com/response/D1AUxGjLdeP
-- [ ] 12/16 | 행정안전부 | 모두의 광장 누리집 이용자 만족도 설문 (홈페이지) | 커피 쿠폰 | https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&miv_pageNo=1&qustnr_id=d75898a747b34e4c98b99e332c5bb337 → 간편인증 로그인 필요, 정답안 #피클-네이버폼 게시 (12/16)
+- [x] 12/16 | 행정안전부 | 모두의 광장 누리집 이용자 만족도 설문 (홈페이지) | 커피 쿠폰 | https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&miv_pageNo=1&qustnr_id=d75898a747b34e4c98b99e332c5bb337 → 12-07 기제출 확인 (12/16)
 - [x] 12/16 | 경기관광공사 | 주요관광지 방문객 실태조사 통계 이용자 만족도 설문 (웹사이트) | 기프티콘 | https://ggtourstat26.vercel.app/ → AI 감지·자동화 점수 문항으로 직접 제출, 정답안 #ai거부-직접제출 게시 (12/16)
 - [x] 12/16 | 과학기술정보통신부 | 2027 미래 준비 영상 댓글 (유튜브) | 네이버페이 5천 원 10명 | https://www.youtube.com/watch?v=M286v8SSWHw → @정유진-k6z 구독+댓글 완료 (12/16)
 - [x] 12/17 | JDC (제주국제자유도시개발센터) | 계정 팔로우, 게시물 좋아요, 영리더스포럼 퀴즈 정답 댓글 | 편의점 5천 원 10명 | https://www.instagram.com/p/DgY3Lfnvq_k/ → 완료 (12/11)
