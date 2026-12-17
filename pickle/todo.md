@@ -1395,7 +1395,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/18 | 산업통상부 무역위원회 | 홈페이지 만족도 설문 (웹사이트) | 모바일 상품권 1만 원 150명 | https://survey.panel.co.kr/156658
 - [ ] 12/18 | 부산광역시 | 시민공감 시정베스트 선정 설문 (채널 확인) | 커피 기프티콘 | 원문 주소 확인 필요
 - [x] 12/18 | 충청북도(충북인터넷방송) | 충북인터넷방송 만족도 설문 (충북 홈페이지) | 모바일상품권 1만 원 200명 | https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32&pageUnit=10&pageIndex=1&searchCnd=all&searchKrwd= → 완료 (12/17)
-- [ ] 12/18 | 서울특별시 | 2026 서울시 10대 뉴스 시민투표 (엠보팅) | 치킨 50명, 커피 300명 | https://mvoting.seoul.go.kr/99953
+- [x] 12/18 | 서울특별시 | 2026 서울시 10대 뉴스 시민투표 (엠보팅) | 치킨 50명, 커피 300명 | https://mvoting.seoul.go.kr/99953 (12/17 SMS 인증 완료, #2916)
 - [x] 12/18 | 충청북도 충북인터넷방송 | 만족도 설문 (기관 홈페이지) | 모바일 상품권 1만 원 200명 | https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32 → 완료 (12/17)
 - [x] 12/18 | 중소벤처기업진흥공단 | 새해 응원 댓글 (인스타) | 커피 10명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323190-6cbf289e) → 완료 (12/17 확인)
 - [x] 12/18 | 숭실사이버대학교 | 신설 학과 빈칸 정답 댓글 (인스타) | 아메리카노 30명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323187-84aebb05) → 완료 (12/17 확인)
@@ -1727,7 +1727,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/24 | 아스릭손 | 팔로우·좋아요, 완료 댓글 (인스타) | 젤 15명 | 원문 주소 확인 필요 (eventhouse 번호 322963-a0971767)
 - [ ] 12/24 | 부산광역시 | 부산시보 12월호 숨은그림 찾기 (네이버폼) | 문화상품권 1만 원 30명 | https://form.naver.com/response/KAE44iVO1pG → 네이버폼 폰 제출 대기 (#피클-네이버폼)
 - [x] 12/24 | 통영문화재단 | 통영한산대첩축제 개최시기 시민 여론조사 (구글폼) | 커피 30명 | https://docs.google.com/forms/d/e/1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw/viewform
-- [ ] 12/24 | 서울특별시 (서울데이터허브) | 서울데이터허브 이용 만족도 조사 (엠보팅, 기관 홈페이지, 18:00 마감) | 경품 추첨 (품목 미표기) | https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=99955 (12/29 서울데이터허브 공지로 발표)
+- [x] 12/24 | 서울특별시 (서울데이터허브) | 서울데이터허브 이용 만족도 조사 (엠보팅, 기관 홈페이지, 18:00 마감) | 경품 추첨 (품목 미표기) | https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=99955 (12/29 서울데이터허브 공지로 발표, 12/17 완료 #2917)
 - [x] 12/24 | 기획예산처 | 정책 MVP 국민 투표 (투표 페이지) | 2만 원 기프티콘 100명 | https://mpb.opentest.kr/ (eventhouse 번호 323250-9d17d567) → 완료 (12/17)
 - [ ] 12/24 | 수도권대기환경청 | 미세먼지 영상 퀴즈 (인스타) | 버거킹 와퍼 세트 | https://www.instagram.com/p/DgzhLXWRXA- (폼 확인) (eventhouse 번호 323145-a974db73)
 - [ ] 12/24 | 당진시 | SNS 팔로우, QR 만족도 조사 (인스타) | 투썸 케이크 5명·BBQ 10명·메가커피 35명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323139-28784054)
@@ -1744,7 +1744,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/25 | 국민연금공단 | 내 곁에 국민연금 하반기호 초성 퀴즈 (공단 웹진) | 커피 | https://www.npswebzine.kr/html/vol206/event-02.php
 - [x] 12/25 | Eco Quiz (주최 확인 필요) | Eco Quiz 11~12월 (MS 폼) | 경품 원문 확인 | https://forms.cloud.microsoft/r/3Q1LfX3b09 (폼 첫 화면에서 주최 기관 이름 먼저 확인)
 - [ ] 12/25 | 국민연금공단 | 내 곁에 국민연금 웹진 206호 OX 퀴즈 (웹진, 23:30 마감) 정답 ① O ② O ③ O | 편의점 15명 | https://www.npswebzine.kr/html/vol206/event-03.php
-- [ ] 12/25 | 서울특별시 (재난안전실) | 서울안전누리 사용자 만족도 조사 (엠보팅, 기관 홈페이지) | 커피쿠폰 추첨 | https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100262 (이름·연락처 입력, 동의 2개)
+- [x] 12/25 | 서울특별시 (재난안전실) | 서울안전누리 사용자 만족도 조사 (엠보팅, 기관 홈페이지) | 커피쿠폰 추첨 | https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100262 (이름·연락처 입력, 동의 2개, 12/17 완료 #2918)
 - [ ] 12/25 | SOOP | 스트리머 특별상 이름·이유 댓글 (인스타) | 투썸 케이크 30명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323253-0cd4bd25)
 - [ ] 12/25 | 대구는 맛있다TV | 채널 응원 댓글 (인스타) | 커피 20명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323217-783860f5)
 - [ ] 12/25 | 광명시 | 돔구장 유치 응원 댓글, 폼 (유튜브) | 치킨 20명, 아이스크림 100명 | 원문 주소 확인 필요 (주최 공식 유튜브) (eventhouse 번호 323163-21d2c1ab)
