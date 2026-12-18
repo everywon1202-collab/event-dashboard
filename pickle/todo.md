@@ -1421,7 +1421,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/18 | 그린매거진 | 제주 소 초성퀴즈 (채널 확인) | 보리쌀 5명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321635-8f928c2f&go=2 → 네이버폼 폰 제출 대기 · #피클-네이버폼 (피클 12/13)
 - [x] 12/18 | 국토교통과학기술진흥원 | 기관에 궁금한 점 질문 댓글 (채널 확인) | 맘스터치 싸이버거 세트 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322701-0e1258e5&go=2 → 인스타 완료 · 네이버폼(JQFu1rFZThF) 폰 제출 대기 · #피클-네이버폼 (12/13)
 - [x] 12/18 | 익산시의회 | 연말 응원 댓글 (채널 확인) | 배민 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322700-2a738144&go=2 → 인스타 완료 · 네이버폼(HTZG8Vz8Y0X) 폰 제출 대기 · #피클-네이버폼 (12/13)
-- [ ] 12/18 | aT 우리밀당지도 | 팔로우, 최애 국산밀 메뉴·가게 댓글 → 캡처 구글폼(프로필 링크) (인스타) | 네이버페이 5천 원 60명 | https://www.instagram.com/woorimil_map/ → 인스타 완료 · 네이버폼(K5JhfpLUngJ) 폰 제출 대기 · #피클-네이버폼 (12/13)
+- [x] 12/18 | aT 우리밀당지도 | 팔로우, 최애 국산밀 메뉴·가게 댓글 → 캡처 구글폼(프로필 링크) (인스타) | 네이버페이 5천 원 60명 | https://www.instagram.com/woorimil_map/ → 인스타 완료 · 네이버폼(K5JhfpLUngJ) 폰 제출 대기 · #피클-네이버폼 (12/13)
 - [x] 12/18 | 제주개발공사 | 웹진 삼다소담 이메일 구독 후 정보 폼 (웹사이트) | 네이버페이 최대 5만 원 13명 | https://webzine.jpdc.co.kr/html/vol73/sub04_01.php → 기참여 확인: 현황판 #1187 (12/13)
 - [x] 12/18 | 피닉스다트 | @phoenixdarts_kr 팔로우, SPY×FAMILY 초성 퀴즈 3개 정답 댓글 (인스타) | 온라인 카드 2장 20명 | 모음 사이트 확인: https://www.suto.co.kr/cpevent/676865
 - [x] 12/18 | 순수한집 | @sunsuhouse 팔로우·좋아요, 약과 함께 먹고 싶은 사람 댓글 (인스타) | 찹쌀약과 30개입 4명 | 모음 사이트 확인: https://www.suto.co.kr/cpevent/676848
@@ -1570,7 +1570,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [-] 12/20 | 한국장애인문화예술원 이음 | 이용자 설문 (채널 확인) | 투썸 아메리카노 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321647-cb6cd852&go=2 → 실패: AI 대리 답변 거부, #ai거부-직접제출 안내 (12/12)
 - [x] 12/20 | 대한민국 국가어항 | 인식도 설문 (채널 확인) | 커피 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321628-270b39fc&go=2 → 완료 (12/12)
 - [ ] 12/20 | 지방시대위원회 | 인스타 @balance.go.kr·유튜브 @Balanced.Development 팔로우 후 국민 의견 설문 | 최대 30만 원 등 20명 | https://forms.gle/y8seVd2prmHmaRTo9 · → 뮤즈 담당 (12/13)
-- [ ] 12/20 | 이어존 | @earzone_official 팔로우, 릴스 좋아요, "지원합니다" 댓글 (인스타) | 커피 쿠폰 5명 | 모음 사이트 확인: https://www.suto.co.kr/cpevent/676881
+- [x] 12/20 | 이어존 | @earzone_official 팔로우, 릴스 좋아요, "지원합니다" 댓글 (인스타) | 커피 쿠폰 5명 | 모음 사이트 확인: https://www.suto.co.kr/cpevent/676881
 - [x] 12/20 | 아웃백 스테이크하우스 | 미니 와인 보드 출시 댓글 (내 SNS 공유를 요구하면 실패) (인스타) | 아웃백 3만 원 3명 | 모음 사이트 확인: https://www.suto.co.kr/cpevent/676875 → 완료 (피클 12/13)
 - [x] 12/20 | 노브랜드 버거 | @nobrandburger.official 팔로우, 퀴즈 정답 알파벳 댓글·친구 태그 (인스타) | 맥앤치즈 세트 쿠폰 5명 | 모음 사이트 확인: https://www.suto.co.kr/cpevent/676868 → 완료 (피클 12/13)
 - [x] 12/20 | 더마비 | 공식 계정 팔로우·좋아요, 보습 제품과 이유 댓글 (인스타) | 보습 제품 8명 | 모음 사이트 확인: https://www.suto.co.kr/cpevent/676853
@@ -1663,7 +1663,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/20 | 유튜브 채널 (주최 확인 필요) | AI에게 고민 털어놓기 영상 댓글 (유튜브) | 메가리카노 | https://www.youtube.com/watch?v=fYyqSyEmOek (채널명 원문 확인 필요) → 완료 (12/17)
 - [x] 12/20 | 코스트코 할인정보(유튜브) | 구독자 이벤트 댓글 (유튜브) | 네이버페이 5천원 10명 | https://www.youtube.com/watch?v=elzm94MaVYA → 완료 (12/17)
 - [x] 12/20 | 고양문화재단 | 희망 공연·전시 기대평 댓글 (인스타) | 전시 티켓 | https://www.instagram.com/p/Dg69dRckcX1
-- [ ] 12/20 | 경기도 광주시 | 나에게 칭찬 댓글 (인스타) | 굽네 치킨 | https://www.instagram.com/p/Dg60U6zB3PO
+- [x] 12/20 | 경기도 광주시 | 나에게 칭찬 댓글 (인스타) | 굽네 치킨 | https://www.instagram.com/p/Dg60U6zB3PO
 - [x] 12/20 | 수원특례시(수원이) | 올해의 키워드 댓글 남기기 (인스타) | 투썸 3만원권 | https://www.instagram.com/p/DgHZl64j30o
 - [x] 12/20 | 한국서점연합회 | 서점ON 이용자 만족도 조사 (구글폼) | 다이소 5천 원 100명 | https://docs.google.com/forms/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/viewform → 완료 (12/17)
 - [x] 12/20 | 한국잡월드 | 누리집 이용 만족도 조사 (구글폼) | 올리브영 2만 원 30명 | https://forms.gle/MuyzeYMAJNfoFamU7
@@ -1727,12 +1727,10 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/21 | KT M모바일 | 팔로우 후 피드에 댓글 남기기 (인스타) | 네이버페이 | https://www.instagram.com/p/Dg6OSUrjTfc (신규 팔로워 대상, 조건 원문 확인)
 - [ ] 12/21 | 폰언니 | 릴스 안내대로 이벤트 참여하기 (인스타) | DJI Mic Mini 1명 | https://www.instagram.com/reel/DgfA5SuzA0i (참여 방법 원문 확인)
 - [x] 12/21 | 디지털중기예보 | 영상 보고 댓글 남기기 (유튜브) | 치킨 20명 | https://www.youtube.com/watch?v=ymEfWX1XITI (주최 채널명 원문 확인) → 완료 (12/17)
-- [ ] 12/21 | KBS N | 무엇이든 물어보살 시청 인증 (인스타) | 논알콜와인·뱅쇼 30명 | 원문 주소 확인 필요 (eventhouse 번호 323364-a91e4723)
 - [x] 12/21 | 대성쎌틱 | 보일러 무상보증 기간 퀴즈 (인스타) | 네이버페이 5천원 20명 | https://www.instagram.com/p/Dg6y2L2CbG_ → 완료 (12/18, 댓글)
 - [x] 12/21 | 국립해양생물자원관 | 영상 감상평 댓글 (유튜브) | 네이버페이 5천원 20명 | 원문 주소 확인 필요 (eventhouse 번호 323357-138ff1e9)
 - [x] 12/21 | 제주인놀다 | 연말 문화행사 댓글 (인스타) | 컴포즈 1만원 84명 | https://www.instagram.com/p/DhCw1I9E1wa → 완료 (12/18, 댓글)
 - [x] 12/21 | 건강보험심사평가원 | HIRA혁신 국민체감도 설문 (웹사이트) | 상품권 5천원 30명 | https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=7e902fcf3cba48658368c17455417990 → 완료 (12/16 기제출 #2852·#2853 확인, 12/18)
-- [ ] 12/21 | SBS Plus | 솔로라서2 본방송 인증 (인스타) | 아이폰18 프로·에센스 11명 | 원문 주소 확인 필요 (eventhouse 번호 323349-f81b0838)
 - [-] 12/22 | GS25 | 도시락 토핑 소문내기 (인스타) | GS25 5천 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322648-77e5614d&go=2 → 실패: 해당 게시물 12/14 마감 베리스윗 이벤트(별건) (12/11)
 - [x] 12/22 | 용인문화재단 | 문화사업 투표 (인스타) | 이디야 밀크티 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322646-854d39e0&go=2 → 완료 (12/11)
 - [-] 12/22 | 기후에너지환경부 | 영상 소감 댓글 (유튜브) | 배민 1만 원 50명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322611-5a5a1bc1&go=2 → 실패: 춤 영상 촬영 필수 (12/11)
@@ -1766,10 +1764,8 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/22 | 잡플러스TV | 스피드잡스 응원 댓글, 폼 (유튜브) | 배민 1만원 10명 | 원문 주소 확인 필요 (주최 공식 유튜브) (eventhouse 번호 323230-d6a89789)
 - [ ] 12/22 | 바이닉 | 친구 태그, 각인 문구 댓글 (인스타) | 샴푸 10명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323214-d06247eb)
 - [x] 12/22 | 광진구시설관리공단 | 인스타 팔로우·유튜브 구독 캡처 폼 (인스타) | 커피 140명 | https://www.youtube.com/channel/UCSklJcKSuWh8YntyBsdc1Bg (원문 주소 확인 필요 (인스타 게시물). link는 구독할 유튜브 채널) (eventhouse 번호 323169-18bc19ee)
-- [ ] 12/22 | 세종문화회관 | 세종시즌 공유하고 퀴즈 풀기 (인스타) | 올리브영 상품권 | https://www.instagram.com/p/Dg9eyXyRLLx (폼 확인) (eventhouse 번호 323146-b5f9c38c)
 - [ ] 12/22 | 한화자산운용 | ETF 퀴즈 정답 댓글·스토리 공유 (인스타) | AirPods 1명 등 121명 | 원문 주소 확인 필요 (주최 공식 인스타); 금융상품 가입 요구 시 제외 (eventhouse 번호 323126-d4466396)
-- [ ] 12/22 | 경기도시장상권진흥원 | SNS 만족도 설문 참여하기 (인스타) | 투썸 커피쿠폰 | https://www.instagram.com/p/Dg9ZVO9DxLo (설문 폼은 게시물에서 확인)
-- [ ] 12/22 | 화성시 청년정책협의체 | 팔로우 후 게시물 안내대로 참여 (인스타) | 도미노피자 | https://www.instagram.com/p/Dgytsu8NGKR (참여 방법 원문 확인)
+- [x] 12/22 | 경기도시장상권진흥원 | SNS 만족도 설문 참여하기 (인스타) | 투썸 커피쿠폰 | https://www.instagram.com/p/Dg9ZVO9DxLo (설문 폼은 게시물에서 확인)
 - [x] 12/22 | 한국도로공사 | 인스타 게시물 이벤트 참여 (인스타) | 음료+디저트 세트 50명 | https://www.instagram.com/p/DgfZ0H0pc4H (참여 방법 원문 확인 필요, 기존 12/21 도로공사 콘텐츠 댓글 건과 같은지 확인)
 - [x] 12/22 | 한국환경공단 | 음성 에코에코 스펀지 영상 빈칸 댓글 (유튜브) | 투썸 아메리카노 10명 | 원문 주소 확인 필요 (주최 공식 채널)
 - [x] 12/22 | 정보통신정책연구원 ITSTAT | 설문 12문항 (공공기관 홈페이지) | 커피 120명 | https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html
@@ -1839,7 +1835,6 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/24 | 한국산림복지진흥원 | 겨울숲에서 하고픈 일 댓글 (인스타) | 케이크 10명 | https://www.instagram.com/p/DgMiSDlH0o6
 - [x] 12/24 | 크리스마스의 기적 유튜브 | 영상 이벤트 참여 (유튜브) | 커피 5만원 1명, 케이크 5명, 치킨 10명 | https://www.youtube.com/watch?v=_P45t18GmUM (참여 방법 원문 확인 필요) → 유튜브 댓글 완료·네이버폼 폰 제출 대기 · #피클-네이버폼 (12/17, xhP5GwaE)
 - [ ] 12/24 | 한아세안센터 | 포럼 영상 감상 댓글 (인스타) | 투썸 커피+케이크 30명 | 원문 주소 확인 필요 (eventhouse 번호 323406-x)
-- [ ] 12/24 | 경기도여성가족재단 | 추천 영화 감상 인증 (인스타) | 기프티콘 5천원 150명 | 원문 주소 확인 필요 (eventhouse 번호 323394-e1712790)
 - [x] 12/25 | 올림픽공원스포츠센터 | 운동결산·다짐 댓글 (인스타) | 치킨 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322545-6fa3879d&go=2 → 완료 (12/11)
 - [x] 12/25 | 삼성금거래소 | 크리스마스 소원 댓글 (채널 확인) | 순금 골드바 5명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322087-4528cd6e&go=2 → 기참여 확인 (12/12)
 - [x] 12/25 | KTX매거진 | 독자 설문 (채널 확인) | 숙박권 2명 등 14명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321715-310a61f7&go=2 → 완료 (12/12)
@@ -1853,7 +1848,6 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/25 | SOOP | 스트리머 특별상 이름·이유 댓글 (인스타) | 투썸 케이크 30명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323253-0cd4bd25)
 - [x] 12/25 | 광명시 | 돔구장 유치 응원 댓글, 폼 (유튜브) | 치킨 20명, 아이스크림 100명 | 원문 주소 확인 필요 (주최 공식 유튜브) (eventhouse 번호 323163-21d2c1ab)
 - [x] 12/25 | 언론중재위원회 | 크리스마스 소원 댓글 (인스타) | 메가커피 핫초코 20명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323131-9d325f24)
-- [ ] 12/25 | 서천군 | 서천 청년정책 아이디어 댓글 (인스타) | 노트북 | https://www.instagram.com/p/Dgr8ab0sfLI (참여 방법 원문 확인 필요(공모전 형식인지 확인))
 - [x] 12/25 | 팝마트 | 인스타 게시물 한마디 댓글 (인스타) | 추첨 50명 | https://www.instagram.com/p/DgJf9-gD6u6 (경품 원문 확인 필요)
 - [x] 12/25 | 아현이네 | 인스타 게시물 이벤트 참여 (인스타) | 신세계 2만원, 쿠팡 1만원, 메가커피 등 | https://www.instagram.com/p/DggjkJiGrGh
 - [x] 12/25 | 동학농민혁명기념재단 | 퀴즈 3지선다 (공공기관 홈페이지) | 경품 | https://www.cdpr.go.kr/main/?menu=346&mode=write&no=23
@@ -1898,9 +1892,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 12/27 | 국립해양생물자원관 | 만족도 조사 설문 (인스타) | 파리바게뜨 5천원 50명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323178-220e4a5a)
 - [ ] 12/27 | 유디치과 | 유디강서치과 개원 몇 주년 맞히기 (인스타) | 치킨 | https://www.instagram.com/p/Dg6OXllE-LQ (eventhouse 번호 323132-087c3d11)
 - [ ] 12/27 | 한국바로알림서비스 | 팔로우·리포스트·구글폼 인증 (인스타) | 네이버페이 5천원 50명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323115-4ed08f69)
-- [ ] 12/27 | 한국수산자원공단 | SNS 콘텐츠 만족도 설문 (인스타) | 커피 쿠폰 30명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323114-363a359c)
-- [ ] 12/27 | 광주광역시의회 | 의회 새해소망 댓글 남기기 (인스타) | 파리바게뜨 상품권 | https://www.instagram.com/p/Dg_RBALBthv
-- [ ] 12/27 | 시립동대문청소년센터 | 인스타 게시물 이벤트 참여 (인스타) | 바라클라바·보조배터리·인형 등 추첨 | https://www.instagram.com/p/DgeYJfoh4f6 (참여 방법 원문 확인 필요)
+- [x] 12/27 | 한국수산자원공단 | SNS 콘텐츠 만족도 설문 (인스타) | 커피 쿠폰 30명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323114-363a359c)
 - [x] 12/27 | 세상의 필요에 답하는 사람들 유튜브 | 영상 보고 댓글 남기기 (유튜브) | 커피 10명, 치킨 10명 | https://www.youtube.com/watch?v=DYGghDyXUdA → 완료 (12/17)
 - [x] 12/27 | 새해 소망 쇼츠 유튜브 | 쇼츠 보고 새해 소망 댓글 (유튜브) | 편의점 1만원 기프티콘 100명 | https://www.youtube.com/watch?v=H4sdZ_Cd1U0 (참여 방법 원문 확인 필요)
 - [ ] 12/27 | 노드엑스(다유) | 인스타 팔로우 참여 (웹) | 신세계 5만원 3명·GS25 50명 | https://dayu.kr/events/insta-follow
@@ -1911,7 +1903,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/28 | 경상남도 | 12월 게시물에 친구 태그 (인스타) | 도미노 1명, 고구마라떼 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322596-a28d089a&go=2 → 완료 (12/11)
 - [x] 12/28 | 서울특별시교육청 | 서울교육ON 댓글 (인스타) | 카톡 선물하기 5천 원 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322319-67fab6c5&go=2 · 댓글 완료 · 네이버폼 폰 제출 대기 (https://naver.me/xM5fOOFG) (12/11) · → 수동 제출란 (12/12) → 기참여 확인 (12/12)
 - [-] 12/28 | 원주시 | 1인 가구 생활실태 설문 (채널 확인) | 기프티콘 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322305-5cf4801a&go=2 → 실패: 원주 1인 가구 대상, 팔로우만 완료 (12/12)
-- [ ] 12/28 | 서울시 자살예방센터 | 구독, 영상 시청, 구글폼 퀴즈 (인스타) | 다이소 5천 원 300명 | 원문 주소 확인 필요 (eventhouse 번호 323017-bccc5891)
+- [x] 12/28 | 서울시 자살예방센터 | 구독, 영상 시청, 구글폼 퀴즈 (인스타) | 다이소 5천 원 300명 | 원문 주소 확인 필요 (eventhouse 번호 323017-bccc5891)
 - [x] 12/28 | 소노아임레디 | SNS 팔로우, 멤버십 3개 댓글 (인스타) | 네이버페이 1만 원 20명 | 원문 주소 확인 필요 (eventhouse 번호 323008-8f1eb2b7)
 - [ ] 12/28 | 별바다부산 | 팔로우, 소원 댓글, 캡처 폼 (인스타) | 캘린더 굿즈 200명 | 원문 주소 확인 필요 (eventhouse 번호 323003-e1514858) → 인스타 완료, 폼/스토리 폰 확인 대기
 - [x] 12/28 | 국립호남권생물자원관 | SNS 이용 만족도 조사 (네이버폼) | 메가커피 50명 | https://form.naver.com/response/FfwrcEo28VW
@@ -1933,7 +1925,6 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/30 | 서울시의회 | 웹진 12월호 낱말 퀴즈 (웹사이트) | 투썸 디저트·아메리카노 10명 | https://webzine.smc.seoul.kr/2026/12/event.html → 기참여 확인: 사이트 이미 참여 안내 (12/13)
 - [x] 12/30 | 국가아동권리보장원 | 구독·시청, 응원 댓글 (유튜브) | 올리브영 1만 원 외 120명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322894-a3b8a656&go=2 → 완료 (피클 12/14)
 - [ ] 12/30 | 민주화운동기념관 | SNS 만족도 구글폼, 완료 댓글 (인스타) | 네이버페이 5천원 50명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323263-261065f5)
-- [ ] 12/30 | 마음성장 프로젝트 | 홈페이지 만족도 구글폼 (인스타) | 커피 90명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323179-68ca14f3)
 - [x] 12/30 | 정부24 | 정부24 불편사항·개선의견 제출 (블로그) | 네이버페이 1만원 400명 | 원문 주소 확인 필요 (주최 공식 블로그) (eventhouse 번호 323134-4c44f5d2)
 - [x] 12/30 | 유튜브 채널 | 유튜브 참여 (유튜브) | 스타벅스 10명 | https://www.youtube.com/watch?v=mUTWGK_atxY
 - [x] 12/30 | 수원시 | 새빛공원 페스티벌 의견 설문 (공공기관 홈페이지) | 커피 | https://suwon.go.kr:22834/mpropose/srvy/view.do?key=2305050012&srvySn=2611290001
@@ -2000,10 +1991,9 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/31 | 셀트리 | 빈칸 정답 댓글 (인스타) | 이온워터 1박스 26명 | https://www.instagram.com/celltree.official/p/Dbcmv15meen/
 - [x] 12/31 | 데이투 | 가고 싶은 여행지 댓글 (인스타) | 숙박 할인권 21명 | https://www.instagram.com/p/DgAPd68ydhS
 - [x] 12/31 | 경상북도청소년수련원 | K-푸드 등 영상 댓글 (유튜브) | 메가커피 아메리카노 총 200잔 | 원문 주소 확인 필요 (주최 공식 채널), 같은 채널 영상 4편(ev787·790·791·796)에서 진행
-- [ ] 12/31 | 강원특별자치도 | 치안정책 설문 (인스타) | 핸드드립 커피 세트 100명 외 | 원문 주소 확인 필요 (eventhouse 번호 323433-ccbe86d9)
 - [x] 12/31 | 공군사관학교 | 마하수리 사행시 (인스타) | 공군 다이어리 외 26명 | https://www.instagram.com/p/DhCA2TEn_0- → 완료 (12/18, 팔로우+4행시 댓글)
 - [ ] 12/31 | 한국철도공사 코레일 | 최고의 서비스 투표 (인스타) | 아메리카노 500명 | https://www.instagram.com/p/DhCQ5C1ihkN → 네이버폼(https://form.naver.com/response/1sMoU0ZbSt3) #피클-네이버폼 폰 제출 대기 (12/18)
-- [ ] 1/1 | 한국여성정책연구원 | 인스타 이벤트 참여 (인스타) | 문화상품권 30명 | https://www.instagram.com/p/DgghypmkpAh (참여 방법 원문 확인)
+- [x] 1/1 | 한국여성정책연구원 | 인스타 이벤트 참여 (인스타) | 문화상품권 30명 | https://www.instagram.com/p/DgghypmkpAh (참여 방법 원문 확인)
 - [ ] 1/1 | PAUCHON HOUSE x 세제몰 | 공동 무료 응모 이벤트 (인스타) | 세제·탈취제, 치킨·커피 쿠폰 등 꽝 없음 | https://www.instagram.com/p/Dgee-njCX27 (세제몰 게시물(Dgeeo8fkpEs, 줍줍 /e/17v92bdajji/)과 같은 공동 이벤트)
 - [x] 1/2 | 퍼플렛 | 인스타 게시물 이벤트 참여 (인스타) | 올리브영 3만원·1만원, 커피 쿠폰 | https://www.instagram.com/p/DggppRTH-YY
 - [x] 1/3 | 삼성물산 상사부문 | 취준생 응원 댓글 (인스타) | 교보문고 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322651-6cb9c1e3&go=2
@@ -2015,14 +2005,13 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 1/4 | 비짓부산 | 겨울명소 고르기 (채널 확인) | 온기 꾸러미 150명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321762-dc5f27dc&go=2 → 기참여 확인 (피클 12/13)
 - [ ] 1/4 | 우리금융다문화장학재단 | 응원 댓글, 팔로우 (인스타) | 스타벅스 100명 | 원문 주소 확인 필요 (eventhouse 번호 323027-757f1282)
 - [ ] 1/4 | 국립창원대학교 남해캠퍼스 | 인스타 참여·폼 (인스타) | GS25 상품권 | https://www.instagram.com/p/DgoYhPZEuNj
-- [ ] 1/5 | 부산관광공사 | 부산 온기 꾸러미 이벤트 참여 (인스타) | 부산 온기 꾸러미 150명 | https://www.instagram.com/p/DgfVKw5I062 (참여 방법 원문 확인 필요)
+- [x] 1/5 | 부산관광공사 | 부산 온기 꾸러미 이벤트 참여 (인스타) | 부산 온기 꾸러미 150명 | https://www.instagram.com/p/DgfVKw5I062 (참여 방법 원문 확인 필요)
 - [x] 1/6 | 슈마커 | 갖고 싶은 신발 댓글 (채널 확인) | 소원 신발 5명, 포인트 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321936-d0875c3d&go=2 · → 뮤즈 담당 (12/12) → 기참여 확인 (12/12)
 - [-] 1/7 | 유원대학교 | 입시 퀴즈 (채널 확인) | 아이패드·에어팟 등 23명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322150-b6c89251&go=2 → 실패: 배치 excluded · 참여방법에 '해당 게시물 리포스트'(공유) 필수 (12/12)
 - [ ] 1/8 | 한국건강증진개발원 | 금연 스타일 테스트 (인스타) | 스탠바이미 외 41명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322317-0263ae03&go=2 · → 뮤즈 담당 (12/12)
 - [x] 1/8 | 족발신선생 | 구독, 영상 댓글 (유튜브) | 2만 원 상품권 10명 | 원문 주소 확인 필요 (eventhouse 번호 323029-3b6833f3)
 - [x] 1/10 | 빨간펜 | 도서 검색 비밀암호 풀기 (웹사이트) | 투썸 홀케이크 | https://kyowonedu.com/KEP/EVT/2026/WINTERCODE.jsp (eventhouse 번호 323122-560bc652) → 완료 (12/17)
 - [ ] 1/14 | 중앙대학교의료원 | 인스타 팔로우 캡처·구글폼 제출 (인스타) | 다이슨 에어랩 1명 외 403명 | 원문 주소 확인 필요 (주최 공식 인스타) (eventhouse 번호 323035-6cc68664)
-- [ ] 01/14 | 구도일 에쓰오일 | AR 인증샷 (인스타) | 인형·담요·주유권 외 60명 | 원문 주소 확인 필요 (eventhouse 번호 323424-x)
 - [-] 1/30 | 인천광역시의회 | 추억 사진 응모와 의회 퀴즈 (웹사이트) | 소정의 상품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322510-043519b4&go=2 → 실패: 299 인천의회와 중복 (12/11)
 - [-] 1/31 | 경기도의회 | 소원나무 사진 공유 (인스타) | 스노우볼 500명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322634-ba7a56b9&go=2 → 제외 (피클 12/13)
 - [ ] 1/31 | 대한항공 | 필리핀 여행 취향 고르기 (웹사이트) | 대한항공 5만 원권 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322591-05fb7d98&go=2 · → 뮤즈 담당 (12/12)
