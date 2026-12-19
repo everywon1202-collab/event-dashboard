@@ -2031,7 +2031,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/31 | 경상북도청소년수련원 | K-푸드 등 영상 댓글 (유튜브) | 메가커피 아메리카노 총 200잔 | 원문 주소 확인 필요 (주최 공식 채널), 같은 채널 영상 4편(ev787·790·791·796)에서 진행
 - [x] 12/31 | 공군사관학교 | 마하수리 사행시 (인스타) | 공군 다이어리 외 26명 | https://www.instagram.com/p/DhCA2TEn_0- → 완료 (12/18, 팔로우+4행시 댓글)
 - [ ] 12/31 | 한국철도공사 코레일 | 최고의 서비스 투표 (인스타) | 아메리카노 500명 | https://www.instagram.com/p/DhCQ5C1ihkN → 네이버폼(https://form.naver.com/response/1sMoU0ZbSt3) #피클-네이버폼 폰 제출 대기 (12/18)
-- [ ] 12/31 | 국가유산청 | 2027 올해의 자연유산 선정 (국민생각함, 로그인 필요) | 모바일 상품권 1만원 30명 | https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000802
+- [x] 12/31 | 국가유산청 | 2027 올해의 자연유산 선정 (국민생각함, 로그인 필요) | 모바일 상품권 1만원 30명 | https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000802
 - [ ] 12/31 | 강원경찰청(강원특별자치도) | 강원지역 치안정책 설문 (인스타, 폼 확인) | 핸드드립 커피 | https://www.instagram.com/p/Dg_YMPWSVzG
 - [x] 12/31 | SK브로드밴드 B월드 | 새로워진 B월드 이벤트 응모 (홈페이지) | 경품 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry
 - [ ] 12/31 | 남현김치 | 김치 사연·응원글 댓글 (플랫폼 확인 필요) | 비건김치 30명 | 원문 주소 확인 필요 (eventhouse 번호 323449-97a0fa1a)
