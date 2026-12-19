@@ -1884,7 +1884,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/25 | 아현이네 | 인스타 게시물 이벤트 참여 (인스타) | 신세계 2만원, 쿠팡 1만원, 메가커피 등 | https://www.instagram.com/p/DggjkJiGrGh
 - [x] 12/25 | 동학농민혁명기념재단 | 퀴즈 3지선다 (공공기관 홈페이지) | 경품 | https://www.cdpr.go.kr/main/?menu=346&mode=write&no=23
 - [x] 12/25 | 스포츠토토 | 올해 콘텐츠 감상평 댓글 (유튜브 커뮤니티) | 배민 상품권 | https://www.youtube.com/post/UgkxxG1YDk8M1kF4dSe9S2SH-Yrbe_D6d7TV
-- [ ] 12/25 | 서울특별시 | 추천하고 싶은 서울 명소 고르기 (홈페이지) | 커피 | https://love.seoul.go.kr/event/evt26yearEnd.do
+- [x] 12/25 | 서울특별시 | 추천하고 싶은 서울 명소 고르기 (홈페이지) | 커피 | https://love.seoul.go.kr/event/evt26yearEnd.do
 - [ ] 12/25 | 한국산업은행 | 꾹꾹곰에게 소원 댓글 (인스타) | 투썸 케이크 | https://www.instagram.com/p/Dg6RP46tpVl
 - [x] 12/26 | 데일리홈케어 | 초성퀴즈 (채널 확인) | 백화점 상품권 5만 원 2명 등 17명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321880-b5ad09a2&go=2 · → 뮤즈 담당 (12/12) → 기참여 확인 (12/12)
 - [ ] 12/26 | 국립충남기상과학관 | 유튜브 구독 → 프로필 링크 네이버폼에 구독 인증 캡처·퀴즈 정답 제출 (유튜브) | 스타벅스 카페라떼 50명 | 모음 사이트 확인: https://www.suto.co.kr/cpevent/676880 · → 뮤즈 담당 (12/13)
