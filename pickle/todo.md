@@ -2064,6 +2064,5 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 2/9 | 유튜브 채널 | 유튜브 참여 (유튜브) | 배달가방 세트 | https://www.youtube.com/watch?v=esbeml-EcoA
 - [x] 2/26 | 국립생물자원관 | 생물지기 겨울호 퀴즈 (웹진 홈페이지) | 편의점 상품권 | https://biowebzine.com/webzine/vol18/
 - [x] 3/27 | 레디런 유튜브 채널 | 구독자 이벤트 영상 참여 (유튜브) | 발로란트 VP·BBQ·배민 2만원 중 택1 50명 | https://www.youtube.com/watch?v=siEwNI_qwts (같은 구독자 이벤트 영상 여러 개(줍줍 /e/1z4jdkdpoeg/, /e/2aogrbsaf/, /e/1o5u71yydy4/, /e/1872amqa335/), 참여 방법 원문 확인 필요)
-- [ ] 7/31 | 인천광역시 | 2045 인천도시기본계획 시민의견 설문 (시 홈페이지) | 기프티콘 5천원 | https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1298
 
 (목록 작성: 2026-12-11, 12/12 새 이벤트 추가, 12/14·12/15 새 이벤트 추가, 출처: Claude가 정리한 이벤트 목록 문서 두 개)
