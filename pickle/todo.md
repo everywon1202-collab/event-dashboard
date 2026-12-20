@@ -523,7 +523,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/20 | 서울상상나라 | 가족의 새해 소원 댓글 (인스타) | 영화 티켓·커피 | https://www.instagram.com/p/Dg7O4LKk7mH (eventhouse 번호 323078-0e3afeab) → 뮤즈 담당
 - 12/20 | 오이스터 | 크리스마스 소원 댓글 (인스타) | 아웃백 상품권 | https://www.instagram.com/p/Dg6_pq6m0qP (eventhouse 번호 323075-c02b4157) → 뮤즈 담당
 - 12/20 | 한국의료기기안전정보원 | SNS 설문 참여 (인스타) | 투썸 커피 | https://www.instagram.com/p/Dg7I_W2ACBI (폼 확인) (eventhouse 번호 323073-99a41df5) → 뮤즈 담당
-- 12/20 | 농림수산식품교육문화정보원 | EPIS LAB 만족도 설문 폼 (인스타) | 네이버페이 | https://www.instagram.com/p/Dg69oFRPXDU (eventhouse 번호 323039-742a2c64) → 뮤즈 담당
+- [x] 12/20 | 농림수산식품교육문화정보원 | EPIS LAB 만족도 설문 폼 (인스타) | 네이버페이 | https://www.instagram.com/p/Dg69oFRPXDU (eventhouse 번호 323039-742a2c64) → 피클 완료 12-20 (#3094, 뮤즈 제외)
 - 12/20 | 행정안전부 | 쉽게 배우는 사회연대경제 공익캠페인 (웹사이트) | 경품(품목 미기재) | https://campaign.daum-kg.net/2026sse/ (다음 캠페인 페이지) → 뮤즈 담당
 - 12/20 | 평택시 (평택보건소) | 2027 지역주민 건강요구도 조사 (구글폼) | 커피쿠폰 2천 원 100명 | https://docs.google.com/forms/d/1u1DMUGeT0IahIqojxt0N7Nxww7zmHhAjxa_I-yA5xv8/viewform → 뮤즈 담당
 - 12/20 | 인천 제물포구 | 제물포구 명소 두 곳 맞히기 (인스타) | 투썸 쿠폰 | https://www.instagram.com/p/Dg9ZvyDknj0 → 뮤즈 담당
@@ -1715,7 +1715,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/20 | 피크 페인트 | 성탄절 컬러 댓글 (인스타) | 투썸 2만원 20명 | 원문 주소 확인 필요 (eventhouse 번호 323330-d8af9a39)
 - [ ] 12/20 | 한국장애인고용공단 | 유튜브 구독 인증 (인스타) | 배스킨라빈스 | https://www.instagram.com/p/DhB9CNBSdAy · → 뮤즈 담당 (12/19)
 - [x] 12/20 | 서울특별시 | SEOUL AI 활용 우수 PPT 시민투표 (서울시 홈페이지) | 모바일 커피 | 원문 주소 확인 필요 (모아픽 ev1015)
-- [ ] 12/20 | 청년재단 | AI에게 고민 털어놓기 댓글 (SNS) | 메가커피 3명 | 원문 주소 확인 필요 (모아픽 ev1048)
+- [x] 12/20 | 청년재단 | AI에게 고민 털어놓기 댓글 (SNS) | 메가커피 3명 | https://www.youtube.com/watch?v=fYyqSyEmOek → 기완료 12-17 (#2880)
 - [x] 12/21 | 한국도로공사 | 계정 팔로우, 2026년 가장 기억에 남는 콘텐츠 댓글 → 프로필 링크 구글폼으로 정보 제출 | 음료와 디저트 세트 50명 | https://www.instagram.com/p/DgcFzcBPCxu/ → 완료 (12/11)
 - [x] 12/21 | 더술닷컴 | 만족도 설문 (인스타) | 네이버페이 5천 원 120명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322677-48a9ecd9&go=2 → 완료 (12/12)
 - [x] 12/21 | 핫둘핫둘서울 | SNS 만족도 설문 (인스타) | 카페라떼 150명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322674-4dcafe06&go=2 → 완료: 팔로우 + 구글폼 만족도 설문 제출 (12/11)
@@ -1817,7 +1817,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/22 | CJ그룹 | 나만의 K-푸드 댓글 (유튜브) | 식사권·뚜레쥬르 9명 | 원문 주소 확인 필요 (eventhouse 번호 323367-600928f1)
 - [x] 12/22 | 미래에셋 스마트머니 | 이상적인 노후 댓글 (유튜브) | 버거킹 세트 80명 | 원문 주소 확인 필요 (eventhouse 번호 323365-a6679e8d)
 - [ ] 12/22 | 독립기념관 | 홈페이지 만족도 설문 (인스타) | 커피 기프티콘 300명 | 원문 주소 확인 필요 (eventhouse 번호 323325-a8cb4647) · → 뮤즈 담당 (12/19)
-- [ ] 12/22 | 한국원자력안전기술원 | KINS 미로 탈출 (블로그) | 커피 | https://blog.naver.com/kins20/224520524650
+- [x] 12/22 | 한국원자력안전기술원 | KINS 미로 탈출 (블로그) | 커피 | https://blog.naver.com/kins20/224520524650 → #피클-네이버폼 이관 (12-20, 정답 KINS)
 - [ ] 12/22 | 공기마트 | 크리스마스 퀴즈 (인스타, 폼 확인) | 커피 | https://www.instagram.com/p/DhCbLRyjzd9/ · → 뮤즈 담당 (12/19)
 - [ ] 12/22 | 한국공항보안 | 반입금지 물품 개수 퀴즈 댓글 (인스타) | BBQ 치킨 | https://www.instagram.com/p/DhEpappoduJ · → 뮤즈 담당 (12/19)
 - [-] 12/23 | 서울시50플러스재단 | 만족도 조사 (웹사이트) | 치킨 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322668-8d671955&go=2 → 실패: 회원 대상, 가입 필요 (12/12) · 피클 기록: 기참여 확인 (12/12)
@@ -2048,7 +2048,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [x] 12/31 | 국가유산청 | 2027 올해의 자연유산 선정 (국민생각함, 로그인 필요) | 모바일 상품권 1만원 30명 | https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000802
 - [ ] 12/31 | 강원경찰청(강원특별자치도) | 강원지역 치안정책 설문 (인스타, 폼 확인) | 핸드드립 커피 | https://www.instagram.com/p/Dg_YMPWSVzG · → 뮤즈 담당 (12/19)
 - [x] 12/31 | SK브로드밴드 B월드 | 새로워진 B월드 이벤트 응모 (홈페이지) | 경품 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry
-- [ ] 12/31 | 남현김치 | 김치 사연·응원글 댓글 (플랫폼 확인 필요) | 비건김치 30명 | 원문 주소 확인 필요 (eventhouse 번호 323449-97a0fa1a)
+- [x] 12/31 | 남현김치 | 김치 사연·응원글 댓글 (구글폼) | 비건김치 30명 | https://forms.gle/tb5UtAXMJyjYcr3B6 → #피클-네이버폼 이관 (12-20, 알림받기+구글폼 초안)
 - [ ] 12/31 | 국가철도공단 | 철길로 미래로 11+12월호 OX 퀴즈 (웹진) | 네이버페이 2만원 10명 | https://kr.enewsstory.com/131/sub3_7.html
 - [x] 1/1 | 한국여성정책연구원 | 인스타 이벤트 참여 (인스타) | 문화상품권 30명 | https://www.instagram.com/p/DgghypmkpAh (참여 방법 원문 확인)
 - [ ] 1/1 | PAUCHON HOUSE x 세제몰 | 공동 무료 응모 이벤트 (인스타) | 세제·탈취제, 치킨·커피 쿠폰 등 꽝 없음 | https://www.instagram.com/p/Dgee-njCX27 (세제몰 게시물(Dgeeo8fkpEs, 줍줍 /e/17v92bdajji/)과 같은 공동 이벤트) · → 뮤즈 담당 (12/19)
