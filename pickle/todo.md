@@ -158,7 +158,7 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 12/20 | 인천광역시의회 · 슬로건 퀴즈 | 팔로우·좋아요·정답 댓글 완료, 캡처 | 줄에 적힌 코드 F7FBTVFG
 - 12/28 | 서울특별시교육청 · 서울교육ON 댓글 | 댓글 완료, 캡처 | https://naver.me/xM5fOOFG
 
-## 뮤즈 담당 (1332건, 마감순)
+## 뮤즈 담당 (1786건, 마감순)
 
 뮤즈가 할 일이에요. 피클은 이 칸과, 아래 목록에서 줄 끝에 "→ 뮤즈 담당"이 붙은 줄은 하지 마세요.
 12/14 이후 마감이고 아직 아무도 손대지 않은 설문·조사·만족도·의견·투표 95건을 먼저 옮겼고, 12/12 밤에 피클에게 남은 일 중 129건을 마감순으로 한 줄씩 번갈아 더 옮겼어요 (Claude). 아래 할 일 목록의 원래 줄이 이미 [x]나 [-]로 바뀌어 있으면 건너뛰세요. 끝내면 줄 끝에 ` → 완료 (12/14)` 또는 ` → 실패: 이유 (12/14)`를 붙여 주세요.
@@ -184,6 +184,8 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 12/29 새 이벤트 67건을 마감순으로 더 넣었어요 (줄 끝 "→ 뮤즈 담당"). 네이버폼 11건(대구광역시 서구, 씨울프(시울프마린), 하남시의회, 한국핵융합에너지연구원, 한국콘텐츠진흥원, 대전광역시 중구, 군산시, 광명시 2건, 국립농업박물관, 강동경희대학교병원)부터 해 주세요. 오늘(12/29) 마감 11건이 있어요. 이미 넣은 이벤트와 같을 수 있는 15건에는 메모를 달았어요. 이미 했으면 건너뛰세요. 원문 주소가 없는 건은 주최 공식 계정·사이트에서 찾아 주세요 (Claude).
 12/30 새 이벤트 19건을 마감순으로 더 넣었어요 (줄 끝 "→ 뮤즈 담당"). 이미 넣은 이벤트와 겹치는 건은 뺐어요. 네이버폼 1건부터 해 주세요. 오늘(12/30) 마감 4건, 내일(12/31) 마감 4건이 있어요 (Claude).
 12/31 새 이벤트 94건을 마감순으로 더 넣었어요 (줄 끝 "→ 뮤즈 담당"). 이미 넣은 이벤트와 겹칠 수 있는 1건(한국도자재단)에는 "이미 했으면 건너뛰세요"를 붙였어요. 네이버폼 3건부터 해 주세요. 오늘(12/31) 마감 14건, 내일(1/1) 마감 3건이 있어요 (Claude).
+1/1 새 이벤트 242건을 마감순으로 더 넣었어요 (줄 끝 "→ 뮤즈 담당"). 이미 넣은 이벤트와 겹칠 수 있는 16건에는 "건너뛰세요" 메모를 붙였어요. 네이버폼 15건부터 해 주세요. 1/1 마감 14건은 이미 마감이 지났어요 (Claude).
+1/2 새 이벤트 212건을 마감순으로 더 넣었어요 (줄 끝 "→ 뮤즈 담당"). 이미 넣은 이벤트와 겹칠 수 있는 2건에는 "건너뛰세요" 메모를 붙였어요. 네이버폼 5건부터 해 주세요. 오늘(1/2) 마감 4건, 내일(1/3) 마감 16건이 있어요 (Claude).
 "피클이 지킬 것" 4~7번(공식 계정 확인, 결제·앱 설치·새 가입·금융상품 등은 멈춤, 1인 1회)은 뮤즈에게도 그대로예요.
 
 형식: `- 마감 | 주최 | 할 일 | 경품 | 링크`
@@ -1309,6 +1311,20 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/1 | 한국수자원공사 | 새해 소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324407) → 뮤즈 담당
 - 1/1 | 농림축산식품부 | 30만 구독 축하 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324379) → 뮤즈 담당
 - 1/1 | 강원랜드 마음채움센터 | 새해 건강 다짐 댓글 (블로그) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324284) → 뮤즈 담당
+- 1/1 | 천안흥타령관(천안박물관) | 캐릭터 이름 짓기 (네이버폼) | 경품 | https://form.naver.com/response/8CLfitHlb5c → 뮤즈 담당
+- 1/1 | 쉐이크쉑 | 크리스마스 친구 태그 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhWp68nvsft/ → 뮤즈 담당
+- 1/1 | 스파크플러스 | 마곡나루점 오픈 기대평 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhWfnyABT2I/ → 뮤즈 담당
+- 1/1 | 잭슨나인스호텔 | 커피 타임 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUO9f9S1sV/ → 뮤즈 담당
+- 1/1 | 오스틴리드 | 2027 버킷리스트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhSMLlqBhTi/ → 뮤즈 담당
+- 1/1 | 에이윤마켓 | 새해맞이 앵콜 선물 댓글 (인스타) | 경품 | https://www.instagram.com/p/DheHmHmTbJv/ → 뮤즈 담당
+- 1/1 | ihc._.ah | 치이카와 해피백 나눔 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhIOUsbRLVr/ → 뮤즈 담당
+- 1/1 | 담음 | 파티 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhXaD38mBld/ → 뮤즈 담당
+- 1/1 | 비그룸 | 반지 괄사 번호 댓글 (인스타) | 경품 | https://www.instagram.com/bgroom_official/p/DhZjawgnwTt/ → 뮤즈 담당
+- 1/1 | 규연 클라이머 | 올랑 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=8GPNuqlbhvU → 뮤즈 담당
+- 1/1 | sonbbuu | 팔로우 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/Dhap6dSB9QN/ → 뮤즈 담당
+- 1/1 | 메가스터디 | 엄소연쌤 수강평 댓글 Q&A (유튜브) | 경품 | https://www.youtube.com/watch?v=wqsc_4uFpW8 → 뮤즈 담당
+- 1/1 | 이수그룹 이수캐스트 | 12월 출석체크 댓글 (블로그) | 경품 | https://blog.naver.com/isugroup/224123342153 → 뮤즈 담당
+- 1/1 | 필립스 워터 | 눈물을 참았던 순간 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhFAAjQPT_E · 이미 했으면 건너뛰세요 → 뮤즈 담당
 - 1/2 | 피규어퀸즈 | 릴스 이벤트 참여 (인스타) | 치이카와 레진 피규어 1명 등 | https://www.instagram.com/reel/Dge2P1yhPGQ → 뮤즈 담당
 - 1/2 | 아카나코리아 | 게시물 리그램 (인스타) | 경품 | https://www.instagram.com/p/DhR5uKpE07l → 뮤즈 담당
 - 1/2 | 유튜브 채널 | 생수 갯수 맞추기 (유튜브) | 경품 | https://www.youtube.com/watch?v=Hf-1luUWYME → 뮤즈 담당
@@ -1316,6 +1332,20 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/2 | 노브랜드 | 바라는 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhfCV0dSHnb/ (eventhouse 번호 324252) → 뮤즈 담당
 - 1/2 | 경기도 광주시 | 웹드라마 감상평 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324411) → 뮤즈 담당
 - 1/2 | 크라운제과 | 올해 가장 달콤한 순간 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324320) → 뮤즈 담당
+- 1/2 | 화성시역사박물관 | 팔로워 4,400명 돌파 기념 (네이버폼) | 경품 | https://naver.me/GhwUB4i8 → 뮤즈 담당
+- 1/2 | 민심마켓·라움365 | 초성 퀴즈 (홈페이지) | 경품 | https://minsim.io/sponsored-quizzes/cmxpc1msb002w5q01p9pubed7 → 뮤즈 담당
+- 1/2 | 하이라이프PC | 구독자 이벤트 라이브 추첨 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=EUoowizgzm4 → 뮤즈 담당
+- 1/2 | 유튜브 채널 | 2026 찐막 선물 뿌리기 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Ye-lQo5o5Ss → 뮤즈 담당
+- 1/2 | 강남언니 | 어른여자 6화 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=qbJga6_Lvrc → 뮤즈 담당
+- 1/2 | 유튜브 채널 | AI 댓글 함정 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=nYDK1v-BojI → 뮤즈 담당
+- 1/2 | uni_verse1220 | 미피 마그넷 나눔 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhfRUgwBH6g → 뮤즈 담당
+- 1/2 | 내집설계실 | 온라인 주택 전시관 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=lCbAbS3YnF0 → 뮤즈 담당
+- 1/2 | 천팀장·앵글러진 | 컬리 스트레이트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=vjNysUNlXOI → 뮤즈 담당
+- 1/2 | 경기도 광주시 | 버거킹 와퍼 세트 감상평 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhjhfRHhUsU/ · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/2 | 평창관광문화재단 | 1만 팔로워 기념 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhPizJEkreX/ → 뮤즈 담당
+- 1/2 | AI 리버스 | 행운 리버또 11회차 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Hu-aQNwKL0U → 뮤즈 담당
+- 1/2 | HRO Games | 자각몽 용사 새해 댓글 추첨 (유튜브) | 경품 | https://www.youtube.com/watch?v=FubDDzdRgeE → 뮤즈 담당
+- 1/2 | 수스 다이어리 | 책 나눔 구독자 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=Ri0ZMWaDdRs → 뮤즈 담당
 - 1/3 | 라움클린 | 참여 댓글 (채널 확인) | 신세계 10만 원 2명 등 17명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321887-aea793dc&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 1/3 | 현대모비스 | 구독, 좋아요, 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323568-a442a053) → 뮤즈 담당
 - 1/3 | 이마트 | 지구력 응원댓글 (SNS) | 이마티콘 33명 | https://www.instagram.com/p/DhPCbsCB9PY (eventhouse 번호 323741-7b2a8e74) → 뮤즈 담당
@@ -1370,6 +1400,82 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/3 | 엔웰스 | 새해 소망 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324316) → 뮤즈 담당
 - 1/3 | 키디키디 | 베이비페어 알림 신청 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324303) → 뮤즈 담당
 - 1/3 | 테라로사 | 영상 스토리 공유 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324288) → 뮤즈 담당
+- 1/3 | 인천교통공사 | Highlights Report 의견 조사 (네이버폼) | 경품 | https://form.naver.com/response/3MpgPjaaFIb (eventhouse 번호 324516) → 뮤즈 담당
+- 1/3 | 센티언트 | 따뜻한 겨울나기 퀴즈 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSdaCAXyKA2BvMqnRSKlBx0b3Fo3qYx_1ETYE4bHqUPlf912Pg/viewform → 뮤즈 담당
+- 1/3 | 알라딘 | 김재철 신간 알림 (홈페이지) | 경품 | https://link.aladin.co.kr/events/wevent.aspx?EventId=319682 → 뮤즈 담당
+- 1/3 | 르쎄르(RSSR) | 오픈 기념 럭키드로우 15회차 (홈페이지) | 경품 | https://www.rssr.co.kr/event/lucky-draw → 뮤즈 담당
+- 1/3 | 민심마켓·무미 | 초성 퀴즈 (홈페이지) | 경품 | https://minsim.io/sponsored-quizzes/cmxpc5kgm002z4l01apvmfdkv → 뮤즈 담당
+- 1/3 | 할리스 | 달토끼 신메뉴 힌트 정답 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhhmW4lTmC3/ → 뮤즈 담당
+- 1/3 | 국립목포대학교 도서관 | 2026 한책 독서퀴즈 (홈페이지) | 경품 | https://ksurv.kr/aEM5PTg8Ng → 뮤즈 담당
+- 1/3 | 코코바로 | 코스트코 할인금액 퀴즈 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=qBXZDKTzDto → 뮤즈 담당
+- 1/3 | 라이카미 | 신간 증정 퀴즈 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=LPfxR5l86Oo → 뮤즈 담당
+- 1/3 | 호텔 더 보타닉 명동 | 팔로우 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhJ7GtACLT8 → 뮤즈 담당
+- 1/3 | 쌩판 연신내본점 | 새해 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhdmVLIvZGa → 뮤즈 담당
+- 1/3 | 한화 워터피아 | 2026 콘텐츠 어워즈 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhfL2gQoyGo/ → 뮤즈 담당
+- 1/3 | 울산광역시 중구 | 뛰먹 6화 감상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=x1MROzwEGWw (eventhouse 번호 324507) → 뮤즈 담당
+- 1/3 | 자담치킨 | 치중진담 EP.03 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=_v0MqQnPw18 → 뮤즈 담당
+- 1/3 | 사피엔스 스튜디오×풀무원 | 입문학 3화 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=dqjr-pUePEg → 뮤즈 담당
+- 1/3 | 롯데건설 | Deep Dive EP.3 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=69tf-CnZOys → 뮤즈 담당
+- 1/3 | 슈망 | 새해맞이 사다리 타기 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhkyZzjz1u/ → 뮤즈 담당
+- 1/3 | 비아신세계 | 리추얼 푸드 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkA0GBEnyk/ → 뮤즈 담당
+- 1/3 | GS포스트박스 | 꿈꾸던 어른 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhes4_jCTtJ/ → 뮤즈 담당
+- 1/3 | 일루마 | 일루맘 클럽 소문내기 (인스타) | 경품 | https://www.instagram.com/p/DhFjFlvk2f1/ → 뮤즈 담당
+- 1/3 | KB부동산 | 새해 행운 친구 맺기 (인스타) | 경품 | https://www.instagram.com/p/DhMM6ytI5r8/ → 뮤즈 담당
+- 1/3 | 근성캥거루 | 2027 도전 목표 응원 댓글 (유튜브) | 경품 | https://youtube.com/shorts/7_wqgAJ4tog → 뮤즈 담당
+- 1/3 | 츄츄 chuchu_2605 | 나눔 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhNl1tLsDwW → 뮤즈 담당
+- 1/3 | 예스24·박문각 | PSAT 기대평 (홈페이지) | 경품 | https://event.yes24.com/template?EventNo=279090 → 뮤즈 담당
+- 1/3 | 서울푸드 | 산타 방문 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhcfdx9Evdh/ → 뮤즈 담당
+- 1/3 | 수성미디어아트페스타 | 팔로우 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=uE2BBWzTw78 → 뮤즈 담당
+- 1/3 | 웅진식품 | 초록매실 덕후 정산서 댓글 (인스타) | 경품 | https://www.instagram.com/p/DheYSZuCRDv/ → 뮤즈 담당
+- 1/3 | 마리끄 | 새해맞이 구독자 잠옷 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=47Kzowa8G60 → 뮤즈 담당
+- 1/3 | 뉴로티엑스 | 윌슬립 무료 증정 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Cibl0j4Sc50 → 뮤즈 담당
+- 1/3 | 음향감독 이숲 | 연말 감사제 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=lbx7gNGrrCM → 뮤즈 담당
+- 1/3 | 삼립 피그인더가든 | 저당소스 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhkLFpFJ1pn/ → 뮤즈 담당
+- 1/3 | BMW | 2027 캘린더 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhfJ4Llx-4V/ → 뮤즈 담당
+- 1/3 | loveychu_motd | 뷰티 박스 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhVCppzySAJ → 뮤즈 담당
+- 1/3 | 통영올거제·메르시 | 굴껍데기 캔들 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhh3pnDhw21 → 뮤즈 담당
+- 1/3 | 하나카드 | 트래블로그 겨울 여행 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhRZOVPvPv-/ → 뮤즈 담당
+- 1/3 | in_kyungg | 2027 소망 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhkKk_KP8iy → 뮤즈 담당
+- 1/3 | tanicards | 치이카와 박스 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhaN-QdOdJO → 뮤즈 담당
+- 1/3 | 보우틱 | 신상 가방 이름 짓기 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhkA9bEo29 → 뮤즈 담당
+- 1/3 | 몽크슈 | 신제품 이름 맞히기 (인스타) | 경품 | https://www.instagram.com/p/DhkOgtYFgE8/ → 뮤즈 담당
+- 1/3 | 메가MGC커피 | 꿀홍삼 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhmiMG7Ogo4/ → 뮤즈 담당
+- 1/3 | 3iii | NEW YEAR GIVEAWAY (인스타) | 경품 | https://www.instagram.com/p/Dhkzf9LkvGo/ → 뮤즈 담당
+- 1/3 | 크린랩 | 새해맞이 팔로우 (인스타) | 경품 | https://www.instagram.com/p/DhkLEutpHMp/ → 뮤즈 담당
+- 1/3 | 서울광장 스케이트장 | 댓글 챌린지 (인스타) | 경품 | https://www.instagram.com/seoul_on_ice/p/DhccgdJAkNA/ → 뮤즈 담당
+- 1/3 | 아빠식당 | 2026년 한 줄 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhj6ApESbvT/ → 뮤즈 담당
+- 1/3 | 데브키 DevKey | 한성 키보드 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=MSuWpFiHglI → 뮤즈 담당
+- 1/3 | 커먼누보 | 2027년에 읽고 싶은 책 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhR06WijCKO/ → 뮤즈 담당
+- 1/3 | 메가MGC커피 | 아몬드크림 라떼 친구 태그 (인스타) | 경품 | https://www.instagram.com/p/Dhg9HZaRLiM/ → 뮤즈 담당
+- 1/3 | 루메아카이브 | 홀리데이 트리 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhT-k0-oUrh/ → 뮤즈 담당
+- 1/3 | 찰라 | 홀리데이 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhMUlieJWD-/ → 뮤즈 담당
+- 1/3 | 모나미 | 패브릭마카 주인 찾기 댓글 (인스타) | 경품 | https://www.instagram.com/p/DheDuMilBmz/ → 뮤즈 담당
+- 1/3 | 메이크래프트 | 붉은 양 숫자 맞히기 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324517) → 뮤즈 담당
+- 1/3 | 어메이징 오트 | 오트에 바라는 점 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324514) → 뮤즈 담당
+- 1/3 | 비아신세계 | 새해마다 먹는 음식 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324512) → 뮤즈 담당
+- 1/3 | 외교부 | 혁신 아이디어 제안 (인스타·폼) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324509) → 뮤즈 담당
+- 1/3 | 대학일자리플러스센터 | 취업정보 친구 태그 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324505) → 뮤즈 담당
+- 1/3 | 한국고용정보원 | 새해 소망 댓글·설문 (인스타·폼) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324503) → 뮤즈 담당
+- 1/3 | 서울장수 | 코드명 JANGSOO 이벤트 (네이버폼) | 경품 | https://form.naver.com/response/il90O9l9lL · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/3 | 재정경제부 | 이게모냥 정책 퀴즈 (블로그) | 경품 | https://blog.naver.com/mofe_korea/224533905929 · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/3 | 라움클린 | 신세계 상품권 댓글 (인스타) | 경품 | https://www.instagram.com/p/DgeHyp0SrPH · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/3 | 현대모비스 | 댓글 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=-t9PgX3XwEA · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/3 | 특가토이 | 팔로우 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DgezCqYE5X_/ → 뮤즈 담당
+- 1/3 | 행복황촌 마을호텔 | 숙박권 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/Dg_X-Lpx5IN/ → 뮤즈 담당
+- 1/3 | CU | 새해 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhoyV15vPmV/ → 뮤즈 담당
+- 1/3 | 쉘코퍼레이션 | 적립금 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/DhhpxIrBt2t/ → 뮤즈 담당
+- 1/3 | 울주군 | 간절곶 일출·새해 다짐 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=TPtTwC2wjWI → 뮤즈 담당
+- 1/3 | 써브웨이 | 새해 특별 배송 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhmbXW4E0SJ/ → 뮤즈 담당
+- 1/3 | 디클 | 새해 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhexqr_zVfk/ → 뮤즈 담당
+- 1/3 | 한국재료연구원 | 꿈의 신소재 투표·댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhoa-WPhgp_/ → 뮤즈 담당
+- 1/3 | GS더프레시 | 새해 첫 끼니 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmgRHFS7x8/ → 뮤즈 담당
+- 1/3 | 뷰티피플 | 후기·체험 이유 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUw0QgGUbI/ → 뮤즈 담당
+- 1/3 | 브리지테일 | 펫 바디워시 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhecHKPmBgp/ → 뮤즈 담당
+- 1/3 | 포인트앤 | 클렌징 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhCcEughEa3/ → 뮤즈 담당
+- 1/3 | 빌리프 | 연말 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhe4cqiOxbK/ → 뮤즈 담당
+- 1/3 | 홀라이프 | 인기즙 대결 댓글 (인스타) | 경품 | https://www.instagram.com/p/DgpCWAZMmUU/ → 뮤즈 담당
+- 1/3 | 씨스터앤 | 아이펜슬 컬러 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhoklixtY-V/ → 뮤즈 담당
+- 1/3 | SK(에이닷올) | 앱 출시 위클리 2주차 대화 미션 (홈페이지) | 경품 | https://all.adot.ai/web/relay/lounge/event/weekly → 뮤즈 담당
 - 1/4 | 필리핀관광부 | 여행 소원 댓글 (채널 확인) | 상품권·망고빙수 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322165-ee67cc64&go=2 → 완료 (12/12)
 - 1/4 | 부산관광공사 | 올 겨울 나에게 필요한 부산처방 (네이버폼) | 부산 온기 꾸러미 150명 | https://form.naver.com/response/1I1QjQVzdER
 - 1/4 | 서울특별시 | 모범납세자 만족도 설문조사 (설문) | 기프티콘 250명 | 원문 주소 확인 필요 (eventhouse 번호 323737-7cd354e8) → 뮤즈 담당
@@ -1395,6 +1501,54 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/4 | 청년다방 | 판매 1위 맞히기 퀴즈 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324322) → 뮤즈 담당
 - 1/4 | 겨레말큰사전 | 북콘서트 영상 소감 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324318) → 뮤즈 담당
 - 1/4 | 루비락 | 루비락 검색 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324291) → 뮤즈 담당
+- 1/4 | 한국수산자원공단 | 2027 수피 탁상달력 이벤트 (네이버폼) | 경품 | https://form.naver.com/response/DG1PKAtwvFu → 뮤즈 담당
+- 1/4 | 다나와·얼티메이크 | PCCOOLER 룰렛 (홈페이지) | 경품 | https://event.danawa.com/ultimakea_261229/ → 뮤즈 담당
+- 1/4 | 대구교육대학교 | 예비교원 핵심역량 전수조사 (홈페이지) | 경품 | https://dnue.ac.kr/kor/CMS/Board/Board.do?board_seq=19311&mCode=MN168&mgr_seq=1&mode=view → 뮤즈 담당
+- 1/4 | 민심마켓·오크토 | 양말 초성 퀴즈 (홈페이지) | 경품 | https://minsim.io/sponsored-quizzes/cmxpc8sa0004e5q01lch35hvl → 뮤즈 담당
+- 1/4 | 치킨마루 | 신메뉴 이름 맞히기 (인스타·폼) | 경품 | https://www.instagram.com/p/Dhg7QRSMr2V/ → 뮤즈 담당
+- 1/4 | LG전자 | LG gram Pro AI 2027 사전 퀴즈 (홈페이지) | 경품 | https://www.lge.co.kr/benefits/exhibitions/detail-PE01070001 → 뮤즈 담당
+- 1/4 | 피자스쿨 | 신메뉴 시식권 퀴즈 (인스타·폼) | 경품 | https://www.instagram.com/p/Dhg_OA9zykA/ → 뮤즈 담당
+- 1/4 | re_ole_ | 연말 팔로워 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhaCF0NRIB5/ → 뮤즈 담당
+- 1/4 | 열정국밥 | 배민 상품권 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DghPSu_B8mc → 뮤즈 담당
+- 1/4 | 히로 | 아메리카노 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhR_XJ4RLna → 뮤즈 담당
+- 1/4 | 이유시작 | 2027 첫 행운 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhl_2WjI3OD/ → 뮤즈 담당
+- 1/4 | 픽시오 | 크리스마스 위시템 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhT_qfVJKfT/ → 뮤즈 담당
+- 1/4 | 메가스터디 | 재도전 성공 다짐 댓글 (홈페이지) | 경품 | https://www.megastudy.co.kr/tpass/2026/1119_ns35387/main.asp → 뮤즈 담당
+- 1/4 | 고용노동부 | 기억에 남는 순간 댓글 (인스타) | 경품 | https://www.instagram.com/p/DheYgN9B1j4/ → 뮤즈 담당
+- 1/4 | 알라딘 | 모네 기획전 새해 도서 댓글 (홈페이지) | 경품 | https://link.aladin.co.kr/events/wevent.aspx?EventId=319571 → 뮤즈 담당
+- 1/4 | 오늘의집 | 비포애프터 EP.100 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=cVaxMAxwbO8 → 뮤즈 담당
+- 1/4 | 엘리트학생복 | 신학기 필수템 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkLHYGo5yc/ (eventhouse 번호 324524) → 뮤즈 담당
+- 1/4 | 캠코 | 2026 수상 축하 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkHnn9RqRz/ → 뮤즈 담당
+- 1/4 | 샤오미코리아 | 새해 인사 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkOA_3TqOs/ → 뮤즈 담당
+- 1/4 | MUMU STUDIO | 놀이매트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhdguNJkXpE → 뮤즈 담당
+- 1/4 | 닥터그루트 | 붉은 양의 해 새해 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhfBfJnESfV/ → 뮤즈 담당
+- 1/4 | 바디랩 | 두유 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dg7CeToyzWa → 뮤즈 담당
+- 1/4 | 비블랑 | 세제 세트 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhfeiTYKPaP → 뮤즈 담당
+- 1/4 | 우리밀 | 랑드샤 선물세트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhuU3wGP5A → 뮤즈 담당
+- 1/4 | 퍼리타운 | 동결건조 트릿 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhhrFb6JMqS → 뮤즈 담당
+- 1/4 | 하찬 | 짬짜면 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhkeB_xzRAy/ → 뮤즈 담당
+- 1/4 | 메타몽천재 | 팟캐스트 EP.01 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=rNNhq6ckpQ0 → 뮤즈 담당
+- 1/4 | 룻디 Luthy | 랜덤팩 구독자 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=QipjaJrq0Zw → 뮤즈 담당
+- 1/4 | 비상교육 맘앤톡 | 가족 성탄절 추억 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324532) → 뮤즈 담당
+- 1/4 | 요즘 그릭요거트 YOZM | 초성퀴즈 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324530) → 뮤즈 담당
+- 1/4 | 멕시카나 | 카운트다운 숫자 맞히기 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324527) → 뮤즈 담당
+- 1/4 | KBS N | 계약결혼 본방송 시청 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324525) → 뮤즈 담당
+- 1/4 | 굿나이트 | 새롭게 알게 된 정보 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324522) → 뮤즈 담당
+- 1/4 | 뚜레쥬르 | 올해 최애빵 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324520) → 뮤즈 담당
+- 1/4 | 우리금융다문화장학재단 | 재단 새 이름 축하 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dg7G9DWo57b · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/4 | 서울관광재단 | 새해 인사 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhj8wZrFk3g/ · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/4 | 닥터피엘 | 생일 운세 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhom9QYHwUy/ → 뮤즈 담당
+- 1/4 | 국립대구기상과학관 | 날씨로그인 OX 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhRUsdMEfqL/ → 뮤즈 담당
+- 1/4 | 구미강동병원 | A등급 기념 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhMKuKpsIiJ/ → 뮤즈 담당
+- 1/4 | 더호텔속초 | 팔로워 기념 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhPprV1I6kt/ → 뮤즈 담당
+- 1/4 | 개발자K | 전하지 못한 진심 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUuXVKHlal/?img_index=1 → 뮤즈 담당
+- 1/4 | kyaosii | 뷰티 선물 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/DhUlXTXPeBo/ → 뮤즈 담당
+- 1/4 | 백년농가 | 기대평 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhPmr6NC9RI/ → 뮤즈 담당
+- 1/4 | 햇빛나윤 | 팔로워 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhnS2F8B3S8/ → 뮤즈 담당
+- 1/4 | 서삼독 | 도서 증정 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUstOaoIoh/ → 뮤즈 담당
+- 1/4 | 핫이슈 | 붉은 양의 해 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DheyvaWGJo_/ → 뮤즈 담당
+- 1/4 | 다프넬리아 | 뷰티 위시리스트 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhk7JVOD5Ue/ → 뮤즈 담당
+- 1/4 | 이로아 | 새해 건강 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhk7JsJIeCe/ → 뮤즈 담당
 - 1/5 | 한국전기연구원 | 2027 새해 소원 댓글 후 응모 (네이버폼) | 교촌치킨·컴포즈 아메리카노 35명 | https://form.naver.com/response/HBWqKYycLCy (eventhouse 번호 323037-ed8bbc86) → 뮤즈 담당
 - 1/5 | 광주인재평생교육진흥원 | 웹진 만족도 설문 (설문) | 배민 상품권 220명 | https://www.instagram.com/p/DhPZRmDRkLx (eventhouse 번호 323774-dba7419d) → 뮤즈 담당
 - 1/5 | 한국철도공사 코레일 | 관광열차 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323895) → 뮤즈 담당
@@ -1416,6 +1570,53 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/5 | 동원몰 | 플라스틱 절감 퀴즈 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324325) → 뮤즈 담당
 - 1/5 | 롯데웰푸드 | 먹고 싶은 메뉴 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324317) → 뮤즈 담당
 - 1/5 | 오꾸닭 | 치킨약속 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324309) → 뮤즈 담당
+- 1/5 | 한국교육방송공사 | 해통소통 탐험대 시즌2 8회 퀴즈 (네이버폼) | 경품 | https://form.naver.com/response/9hv63BvZMmx → 뮤즈 담당
+- 1/5 | 다나와·브라보텍 | JONSBO TH-360 매일 퀴즈 (홈페이지) | 경품 | https://event.danawa.com/bravotec4_261230/ → 뮤즈 담당
+- 1/5 | 다나와·이엠텍 | PALIT RTX 5070 Ti 룰렛 (홈페이지) | 경품 | https://event.danawa.com/emteka_261230/ → 뮤즈 담당
+- 1/5 | 다나와·알파스캔 | AOC 27B36XE 룰렛 (홈페이지) | 경품 | https://event.danawa.com/alphascana_261230/ → 뮤즈 담당
+- 1/5 | momq.co.kr | 큐몽이 FM 12월 5주차 (홈페이지) | 경품 | https://www.momq.co.kr/community/board/150/9126262 → 뮤즈 담당
+- 1/5 | 한게임 | 삥아리 랩 가사 맞히기 (유튜브) | 경품 | https://www.youtube.com/watch?v=TOO_1jguefE → 뮤즈 담당
+- 1/5 | 피무스쿨·민 에듀랩 | 작은 나눔 선착순 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=6cToTMcwTrw → 뮤즈 담당
+- 1/5 | 계룡건설 엘리프 | 사계절 감성 플리 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=biYYCNYR4qM → 뮤즈 담당
+- 1/5 | oran.geyam | 새해맞이 케이크 교환권 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhk0mDGTCT4/ → 뮤즈 담당
+- 1/5 | 파스쿠찌 | 딸기 신메뉴 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhjh7AHDzMt/ → 뮤즈 담당
+- 1/5 | CJ | 연말 파티 잼컨 공유 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhkJ0xGP465/ → 뮤즈 담당
+- 1/5 | 뚜레쥬르 | 밀크 웨이브 친구 태그 (인스타) | 경품 | https://www.instagram.com/p/Dhl_zX6jxU4/ → 뮤즈 담당
+- 1/5 | 춘리마라탕 | 가장 많이 먹은 메뉴 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhjaPgspAtW/ → 뮤즈 담당
+- 1/5 | 교촌치킨 | 공식 게시물 소원 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=pf2PjPFaWDg → 뮤즈 담당
+- 1/5 | 하츠 | 하츠헌터즈 EP.5 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=nF9FqozpHOk (eventhouse 번호 324548) → 뮤즈 담당
+- 1/5 | 더벤티 | 상품권 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhjh4GOBluu/ → 뮤즈 담당
+- 1/5 | 신한은행 | 1인 가구 생활비 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkLFQQi_rR/ (eventhouse 번호 324534) → 뮤즈 담당
+- 1/5 | 교육부·한국장학재단 | 오늘은 직업계GO 시청 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=we1fyC1v5Jg → 뮤즈 담당
+- 1/5 | 아이리스코리아 | 녹차 2행시 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhGSbHvt42/ → 뮤즈 담당
+- 1/5 | 이지티비 | 체리쉬가구 기부 구독자 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=ct5WUXGoqhI → 뮤즈 담당
+- 1/5 | 그린 한젬마 | 붉은 양 그림 덕담 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=_JsjkR6AjS8 → 뮤즈 담당
+- 1/5 | 닥터하우쉬카 | 로즈 데이 크림 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhhe5pwAQJy → 뮤즈 담당
+- 1/5 | 유기농마루 | 손글씨 이야기 응원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmYRS-JL6c/ → 뮤즈 담당
+- 1/5 | 도트빵 | 스팀키 구독자 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=8aAxz-saCdU → 뮤즈 담당
+- 1/5 | 블링수 뷰티 | 연말 구독자 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=tIO-8hxTn0w → 뮤즈 담당
+- 1/5 | 케어놀로지 | 씨피 페룰릭 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkQw1pH1Ij/ → 뮤즈 담당
+- 1/5 | MKTV 김미경TV | 혈당 루틴 도서 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=eYo4V-2v9Kw → 뮤즈 담당
+- 1/5 | 카사베르디 | 젤리스틱 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhPRdmOP_I4/ → 뮤즈 담당
+- 1/5 | 더벤티 | 새해 소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324551) → 뮤즈 담당
+- 1/5 | NH농협상호금융 | 연말정산 꿀팁 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324549) → 뮤즈 담당
+- 1/5 | EBS 교양 | 해통소통 탐험대 퀴즈 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324546) · 같은 목록의 한국교육방송공사 해통소통 탐험대 시즌2 8회 퀴즈(네이버폼)와 같을 수 있어요, 그걸 했으면 건너뛰세요 → 뮤즈 담당
+- 1/5 | 리뉴 | 눈 관리 새해 다짐 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324543) → 뮤즈 담당
+- 1/5 | 북빅딜 | 영상 공유 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324541) → 뮤즈 담당
+- 1/5 | 모닝글로리 | 새해 원하는 제품 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324537) → 뮤즈 담당
+- 1/5 | hy 야쿠르트 | 설 선물 친구 태그 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324535) → 뮤즈 담당
+- 1/5 | 롯데웰푸드 | 의성마늘햄 메뉴 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhYoQII8RC/ · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/5 | 롯데웰푸드 아카이빙 | 새해소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324544) · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/5 | 대구광역시 군위군 | 2027 새해 소원 이벤트 (네이버폼) | 경품 | https://form.naver.com/response/CMywxJHGrJp · 뮤즈가 1/2 08:15에 캡처를 올린 건이에요, 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/5 | 아일라 여의 | 새해 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/Dhm7pgOD52W/ → 뮤즈 담당
+- 1/5 | 특가토이 | 보드게임 선물 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhQAn3uk1FS/ → 뮤즈 담당
+- 1/5 | 저장성문화관광청 한국사무소 | 항저우 여행 코스 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhPXSBzoGQp/ → 뮤즈 담당
+- 1/5 | 한통도시락 | 새해 응원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhWqJipAL1/ → 뮤즈 담당
+- 1/5 | 경주시 | 경주 여행할 친구 태그 (인스타) | 경품 | https://www.instagram.com/p/DhpLAaeBIDB/ → 뮤즈 담당
+- 1/5 | 깨비오뎅이 | 2,000 팔로워 기념 새해 편지 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhlwoESj1zt/ → 뮤즈 담당
+- 1/5 | 르보에 LEBOE | 팔로우 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhNRHvnTnKg/ → 뮤즈 담당
+- 1/5 | 소닉 더 헤지혹 | 소닉 레이싱 크로스월드 홀리데이 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhEvPkFowbt/ → 뮤즈 담당
+- 1/5 | 롯데면세점 | 케이크 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/Dhg9KW8H6LO/ → 뮤즈 담당
 - 1/6 | 슈마커 | 갖고 싶은 신발 댓글 (채널 확인) | 소원 신발 5명, 포인트 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321936-d0875c3d&go=2 → 피클이 이미 처리함: 기참여 확인 (12/12) — 건너뛰기
 - 1/6 | 유튜브 채널 | 크리스마스 특선 몰아보기 댓글 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=2HshhKl12gI → 뮤즈 담당
 - 1/6 | 대한상공회의소 소플 | AI음식 사진 의견 (웹사이트) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323873) → 뮤즈 담당
@@ -1434,6 +1635,61 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/6 | 브리타 | 가장 큰 매력 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324421) → 뮤즈 담당
 - 1/6 | 파인뷰 | AI 블랙박스 검색 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324372) → 뮤즈 담당
 - 1/6 | 시흥시의회 | 새해 행운 타로 뽑기 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324307) → 뮤즈 담당
+- 1/6 | 서울 중구청 | 2026년 중구 홈페이지 만족도 설문조사 (네이버폼) | 경품 | https://form.naver.com/response/FIwQ758h4Yt → 뮤즈 담당
+- 1/6 | 몽벨쉘터 | 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmpGPnBqR-/ → 뮤즈 담당
+- 1/6 | 혜연 Hyeyeon | 연말결산 구독자 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=3nr0IFXwFQ → 뮤즈 담당
+- 1/6 | 민영활어공장 | 2027 신년계획 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkMiDNGcjy/ → 뮤즈 담당
+- 1/6 | park_nohae | 겨울 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhj28fGTCZf/ → 뮤즈 담당
+- 1/6 | 올리브영 | 1월 미리보기 이모지 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhm2u7Bklbg/ → 뮤즈 담당
+- 1/6 | 다나와·씨게이트 | Seagate Expansion 댓글 (홈페이지) | 경품 | https://event.danawa.com/seagate1_261231/ → 뮤즈 담당
+- 1/6 | 한국농수산식품유통공사 | 2026년 내가 이룬 것 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhmiLZANInv/ → 뮤즈 담당
+- 1/6 | 신한카드 | 가방 속 필수템 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhl4_W1nILa/ → 뮤즈 담당
+- 1/6 | 모닝글로리 | 상상 속 문구 원픽 댓글 (인스타) | 경품 | https://www.instagram.com/p/DheVp8QmS31/ → 뮤즈 담당
+- 1/6 | 고용노동부 | 고드래곤 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmX85bJQF-/ (eventhouse 번호 324573) → 뮤즈 담당
+- 1/6 | hy 한국야쿠르트 | hy에게 하고 싶은 말 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhmGoCcPlPD/ → 뮤즈 담당
+- 1/6 | 하나금융그룹 | 2026 HANA MOMENTS 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhm6QZevJzE/ → 뮤즈 담당
+- 1/6 | 라라코스트 | 최애 신메뉴 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhPltt4Ba-G/ → 뮤즈 담당
+- 1/6 | 한국산업은행 | 로봇 핵심부품 퀴즈 (유튜브) | 경품 | https://www.youtube.com/watch?v=0PmJbFHsrpo (eventhouse 번호 324495) → 뮤즈 담당
+- 1/6 | 롯데면세점 | 설 선물 수요 조사 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhjh6WdzfZp/ → 뮤즈 담당
+- 1/6 | 머드Lee 이형택TV | 던롭 라켓 모델명 맞히기 (유튜브) | 경품 | https://www.youtube.com/watch?v=DAkRON4mO8k → 뮤즈 담당
+- 1/6 | 노브랜드 버거 | 신규 오픈 매장 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkY1MMo1Wc/ → 뮤즈 담당
+- 1/6 | 더랩바이블랑두 | 히알루론산 키트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhnhhkSx2p1/ → 뮤즈 담당
+- 1/6 | 바이퀸 | 델리오 토마토주스 초성 퀴즈 (인스타·폼) | 경품 | https://www.instagram.com/p/DhSPHdtuAR0 → 뮤즈 담당
+- 1/6 | 오들이 | 크림 나눔 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhiHZA1hsZ5 → 뮤즈 담당
+- 1/6 | BAIR | 구강세정기 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhfTcGjBZE6 → 뮤즈 담당
+- 1/6 | 샤로로앙 | 새해맞이 팔로우 (인스타) | 경품 | https://www.instagram.com/p/DhkHtleJGJ7/ → 뮤즈 담당
+- 1/6 | 네이쳐러브메레 | 새해 소원 선물보따리 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmIC3PKuLS/ (eventhouse 번호 324557) → 뮤즈 담당
+- 1/6 | N의 망상 | EP3 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=3cfDasylBRg → 뮤즈 담당
+- 1/6 | 배스킨라빈스 | 1월 이달의 맛 친구 태그 (인스타) | 경품 | https://www.instagram.com/p/DhmbQ80hWhG/ → 뮤즈 담당
+- 1/6 | 젤리블리 | 2026년 최고의 순간 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhme4WguvTo/ → 뮤즈 담당
+- 1/6 | 크리넥스 | 인생 화장지 취향 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhmjbthy-5s/ → 뮤즈 담당
+- 1/6 | 29CM | 댓글 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhfO7z1I9uD/ → 뮤즈 담당
+- 1/6 | 한국방송통신대학교 중앙도서관 | 북 큐레이션 만족도 조사 (홈페이지) | 경품 | https://cs.knou.ac.kr/bbs/knou/51/823885/artclView.do → 뮤즈 담당
+- 1/6 | 다나와·잘만테크 | MegaMax II 700W 룰렛 (홈페이지) | 경품 | https://event.danawa.com/zalmanb_261231/ → 뮤즈 담당
+- 1/6 | 다나와·피씨디렉트 | B850M GAMING X 룰렛 (홈페이지) | 경품 | https://event.danawa.com/pcdirecta_261231/ → 뮤즈 담당
+- 1/6 | 민심마켓·울티모 | 정답 맞히고 러닝양말 받기 (홈페이지) | 경품 | https://minsim.io/sponsored-quizzes/cmy6ulqcs000k4e01fsvi2rcp → 뮤즈 담당
+- 1/6 | 컴포즈커피 | 새해 메시지 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324577) → 뮤즈 담당
+- 1/6 | 한국해양과학기술원 | 해양과학 연구 응원 댓글 (인스타·폼) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324572) → 뮤즈 담당
+- 1/6 | 교보문고 | 교보문고 추억 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324568) → 뮤즈 담당
+- 1/6 | 아운티제니 | 새해 첫 음료 메뉴 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324566) → 뮤즈 담당
+- 1/6 | 바이오가 | 할인 종료일 맞히기 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324564) → 뮤즈 담당
+- 1/6 | 엑스온 | AI 사원 걱정거리 번호 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324562) → 뮤즈 담당
+- 1/6 | 매머드커피 | 올해 행복했던 순간 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324560) → 뮤즈 담당
+- 1/6 | 순수한집 | 새해 덕담 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324558) → 뮤즈 담당
+- 1/6 | 슈마커 | 위시 슈즈 이벤트 (홈페이지) | 경품 | https://www.shoemarker.co.kr/Event/WishShoe?EventIDX=4036 · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/6 | LS ELECTRIC | 매니저들 EP.02 댓글 (유튜브·폼) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324576) · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/6 | 실버크로스 | 쇼핑라이브 알림 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324574) · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/6 | CU | 트러플 과자 골라 댓글 달기 (인스타) | 경품 | https://www.instagram.com/p/Dhj4RHHhnsi/ → 뮤즈 담당
+- 1/6 | ETRI | 50주년 원장 인터뷰 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=cEoDJksSunI → 뮤즈 담당
+- 1/6 | 유노유나의 가족일기 | 구독자 300명 축하 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=pNGoO0TdXJc → 뮤즈 담당
+- 1/6 | 온뉴매거진 | 롬앤 베러댄컨투어 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmI9Q1nYyw/ → 뮤즈 담당
+- 1/6 | 홍예디자인 | 구독자 1만 명 조명 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=zNVYYmrnS6o → 뮤즈 담당
+- 1/6 | 쏘라이홀릭 | 하퍼스바자 쿠션 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=hbppvFj0gMs → 뮤즈 담당
+- 1/6 | 카카오 이모티콘 | 팔로우·크리스마스트리 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhFN_F-Tat_/ → 뮤즈 담당
+- 1/6 | 류혜영레몬과밀치회 | 뉴욕 빈티지 티셔츠 나눔 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=rs11wHXUe5o → 뮤즈 담당
+- 1/6 | 코코씸 COCOXIM | 공식 계정 오픈 기념 팔로우 (인스타) | 경품 | https://www.instagram.com/p/DhnHB0rSCCh/ → 뮤즈 담당
+- 1/6 | 한국산업기술진흥원 i-Tube | 홍보 콘텐츠 만족도 조사 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSdSkvKzwvrY3O0rTYwO4cr0GV595I_cgC6MEWEx0QG-C82gPg/viewform → 뮤즈 담당
+- 1/6 | 한국산업기술진흥원 아이튜브 | 만족도 조사 (블로그) | 경품 | https://blog.naver.com/kiatitube/224536617566 → 뮤즈 담당
 - 1/7 | 베르지아 | 새해 희망 여행지 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUjUEfkt9K (eventhouse 번호 323975) → 뮤즈 담당
 - 1/7 | 한국지질자원연구원 | 소식지 SNS 설문 (인스타) | 경품 | https://www.instagram.com/p/DhFXXUkB0pf (eventhouse 번호 323908) → 뮤즈 담당
 - 1/7 | 국토안전관리원 | 국정과제 이행 성과 체감도 조사 (설문) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324016) → 뮤즈 담당
@@ -1441,6 +1697,41 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/7 | 윈디걸 | 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUd4cBJVdf (eventhouse 번호 324043) → 뮤즈 담당
 - 1/7 | 오이타현 | 맞는 오이타 여행지 고르기 댓글 (블로그) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324447) → 뮤즈 담당
 - 1/7 | 르르르 | 감사한 친구 태그 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324330) → 뮤즈 담당
+- 1/7 | 국세청 | 부가세신고 안내문 투표 (구글폼) | 경품 | https://forms.gle/98E2K2BAMdnC5XZR7 (eventhouse 번호 324496) → 뮤즈 담당
+- 1/7 | seasia_trip | 해외여행 능력고사 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhhkhFnT2N → 뮤즈 담당
+- 1/7 | 슈퍼투데이 | 초성 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhlyHvjE3mE/ → 뮤즈 담당
+- 1/7 | 해태제과 | 최애 해태과자 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324595) → 뮤즈 담당
+- 1/7 | 화성시문화관광재단 | 쇼츠 새해소원 댓글 (유튜브·폼) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324593) → 뮤즈 담당
+- 1/7 | CU편의점 | 새해 도전하고 싶은 일 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324590) → 뮤즈 담당
+- 1/7 | 아크 레이더스 | 게임 새해 목표 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324588) → 뮤즈 담당
+- 1/7 | 우리금융그룹 | 새해 다짐 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324586) → 뮤즈 담당
+- 1/7 | SBS | 예능 사진 제목 짓기 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324584) → 뮤즈 담당
+- 1/7 | 셀렉스 | 새해 건강 목표와 제품 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324582) → 뮤즈 담당
+- 1/7 | 국립군산대학교 입학처 | 팔로우 스토리 공유 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324580) → 뮤즈 담당
+- 1/7 | 슛뚜 sueddu | 연말 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=AL3IuhsdI00 → 뮤즈 담당
+- 1/7 | 사이드노트 | 2027 New Year Event 참여 (인스타) | 경품 | https://www.instagram.com/p/DhknGxilkYZ/ → 뮤즈 담당
+- 1/7 | 이마트24 | 먹복 가득 올해의 첫 맛 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhokm96vtLv/ → 뮤즈 담당
+- 1/7 | 닥터아돌 | 새해 특가 퀴즈 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmWsIaE_X9/ → 뮤즈 담당
+- 1/7 | 잡학디깅 | 겨울 무기력함 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=1nL5LAa1j9k → 뮤즈 담당
+- 1/7 | 유튜브 채널 | 변호사 일상 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=HsGFJJ1Y2YU → 뮤즈 담당
+- 1/7 | 우령의 유디오 | 설리번 CU 모드 소감 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=NpqD-YRe_VE → 뮤즈 담당
+- 1/7 | 던킨 | BERRY CHEWY 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhokxSetoyn/ → 뮤즈 담당
+- 1/7 | 로도덴드론 셀인 | 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmH4StvK9x/ → 뮤즈 담당
+- 1/7 | 롯데월드 부산 | 2027년 첫 행운 소원 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhorejsCpyI/ → 뮤즈 담당
+- 1/7 | 스크라이크 | 올해의 운동 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhokmbPnSDb/ → 뮤즈 담당
+- 1/7 | 기타하나 | 헥스 앰프·기타 스탠드 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhU-xZhmGyr → 뮤즈 담당
+- 1/7 | 재이맘·Bair | 새해 다짐·기대감 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhe6wiTkj85 → 뮤즈 담당
+- 1/7 | 부산어묵 | 한입 해물경단 취향 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmHtPCFmss/ → 뮤즈 담당
+- 1/7 | 비타미 | 시티 크로스백 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=ObdmH0ZtEUU → 뮤즈 담당
+- 1/7 | GQ KOREA | DOOR TO CAMPUS EP.3 감상평 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=wGs5bgQZd8M → 뮤즈 담당
+- 1/7 | 멜로우 | FIRST GIVEAWAY 팔로우 이벤트 (인스타) | 경품 | https://www.instagram.com/p/Dhkm7znE8qv/ → 뮤즈 담당
+- 1/7 | 엠바스 | 2027년 소원 한 글자 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=_PIPL6RbPb0 → 뮤즈 담당
+- 1/7 | 폴앤조보떼 | 25주년 새해 결심 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhnf8CgwfYp/ → 뮤즈 담당
+- 1/7 | 폴스타 광주 | 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhl8JvhGCXB/ → 뮤즈 담당
+- 1/7 | 베베데코 | 연말결산 퀴즈 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhjd4ElklWD/ → 뮤즈 담당
+- 1/7 | 크림인디×라이프펫 | 프로바이오틱스 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=MaJftpGeWts → 뮤즈 담당
+- 1/7 | 젤리블리 | 2027년 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmfHUavBa6/ → 뮤즈 담당
+- 1/7 | 세븐일레븐 | 군고구마 할인 소식 친구 태그 (인스타) | 경품 | https://www.instagram.com/p/DhjiU6pNq_E/ → 뮤즈 담당
 - 1/8 | 한국건강증진개발원 | 금연 스타일 테스트 (인스타) | 스탠바이미 외 41명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322317-0263ae03&go=2 → 실패: 건강정보 입력 필요, 팔로우·좋아요 완료 (12/12)
 - 1/8 | 한국수목원정원관리원 | 한수정 사보 가을·겨울호 만족도 조사 (구글폼) | 투썸 아메리카노 20명 | https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform → 뮤즈 담당
 - 1/8 | 한국원자력협력재단 | 생성형 AI 축하이미지 만들기·밸런스게임 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323520-9c725c99) → 뮤즈 담당
@@ -1455,8 +1746,46 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/8 | 한국표준과학연구원 | 유튜브 영상 시청소감 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324470) → 뮤즈 담당
 - 1/8 | 이스타항공 | 기내식 메뉴 투표 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324451) → 뮤즈 담당
 - 1/8 | 컬쳐랜드 | 청춘돼지 영화 기대평 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324432) → 뮤즈 담당
+- 1/8 | 중소기업기술정보진흥원 | 알이득 EP04 모빌테크 퀴즈 (유튜브) | 경품 | https://www.youtube.com/watch?v=nnJWt-HbfXc → 뮤즈 담당
+- 1/8 | 기내식 레시피 공모전 | 온라인 투표 (구글폼) | 경품 | https://forms.gle/xHJpQq2sSFKkEDiz5 → 뮤즈 담당
+- 1/8 | CJ올리브네트웍스 맥소노미 | 맥스봉 새해 덕담 (MS 폼) | 경품 | https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xfVq7k9oOUWetmR5OvCAJ4TgmR4Tbg1IkriubUI5MFpUNUhSTkZWUVFTS0ZURlJLT1czNVJLTkk0Ty4u → 뮤즈 담당
+- 1/8 | 서민금융진흥원 | 서민금융상품 명칭 제안 (인스타·폼) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324600) → 뮤즈 담당
+- 1/8 | 우리금융그룹 | TV CF 새해편 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324598) → 뮤즈 담당
+- 1/8 | 수달코리아 | 신제품 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhU318znzP6/ · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/8 | 안초이·디아섹코리아 | 일러스트 액자 나눔 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhkWUEETCmB/ → 뮤즈 담당
+- 1/8 | 루마버텍스 | 새해 이벤트 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=qaRDt59ddq4 → 뮤즈 담당
+- 1/8 | SGS Korea | 겨울철 안전 점검 체크리스트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DgoOenliR3X/ → 뮤즈 담당
+- 1/8 | SH | 2027 새해맞이 SH 이벤트 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=EG_D2R7EVso → 뮤즈 담당
+- 1/8 | 문달월 | 초코우유 레시피 따라 하기 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=wSVlZZd6XWM → 뮤즈 담당
+- 1/8 | 뉴성민병원 | 커피쿠폰 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhMwT_hD466 → 뮤즈 담당
+- 1/8 | SK텔레콤(요즘 AI) | 쉽고 빠르게 증명서 뗄 때 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhkb0FMzlaO/ → 뮤즈 담당
+- 1/8 | 광동거북원 | 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhl4-pBIzbx/ → 뮤즈 담당
+- 1/8 | 고려사이버대학교 | 인공지능대학원 소개영상 시청 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhFBJq4AII4/ → 뮤즈 담당
+- 1/8 | 노브랜드 | 2027 행운 부적 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhoW7Rah8d5/ → 뮤즈 담당
+- 1/8 | 지리산 꿀가람 | 커피 쿠폰 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/Dhhq545H5xo → 뮤즈 담당
+- 1/8 | GS25 | 내 인생 밀크티 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkTEU_BXyz/ → 뮤즈 담당
+- 1/8 | CU | 1월 쓔퍼세일 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhoreWFPTz8/ → 뮤즈 담당
+- 1/8 | 거누파파네×트리피언 | 구독자 댓글 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=RilCxPjYnSg → 뮤즈 담당
+- 1/8 | 매일유업 | 2027 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhnf86jOQVy/ → 뮤즈 담당
+- 1/8 | melody._diary | 다꾸 선물 나눔 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhKljnYIsZT → 뮤즈 담당
+- 1/8 | tennis.yabyab | 아로마티카 헤어세럼 나눔 (인스타) | 경품 | https://www.instagram.com/reel/DhiTt3FhDdQ → 뮤즈 담당
+- 1/8 | 파르나스 호텔 제주 | 브랜드 필름 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhkPC5soyGc/ → 뮤즈 담당
+- 1/8 | 포토리와 쩡유의 캠핑타임 | 구독자 1000명 기념 매트리스 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=MRgKikF7Poc → 뮤즈 담당
+- 1/8 | 공략프스탐×한성컴퓨터 | 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=ve9tQp7vdXI → 뮤즈 담당
+- 1/8 | 지니뿡 JINIBBUNG | ATK 마우스 나눔 댓글 (유튜브) | 경품 | https://youtube.com/watch?v=u9NV87nXqIA → 뮤즈 담당
+- 1/8 | 쿠톤 | 2027 신년 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhnmVV6E1hi/ → 뮤즈 담당
+- 1/8 | 이즈랜드 | 새해 건강 목표 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhevMtChcmj/ → 뮤즈 담당
+- 1/8 | 네추럴라이즈 | 올해 수고한 눈에게 한마디 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhj_NTMhK8p/ → 뮤즈 담당
+- 1/8 | K-water 한국수자원공사 | 방울이 프렌즈 달력 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=CP-OJNR83dU → 뮤즈 담당
+- 1/8 | 더벤티 | 새해 한마디 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhordZUhcCe/ → 뮤즈 담당
+- 1/8 | 와키윌리 | LUCKY JUMP 새해 점프 인증 (인스타) | 경품 | https://www.instagram.com/p/DhodwXWIHp7/ → 뮤즈 담당
 - 1/9 | 포스코DX | 유튜브 퀴즈 (유튜브) | 경품 | https://www.youtube.com/watch?v=SoBjLPBMijw (eventhouse 번호 324186) → 뮤즈 담당
 - 1/9 | K-Billiards 디비전리그 | 새해 소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324459) → 뮤즈 담당
+- 1/9 | 코지미 | 나만의듀오 이불 건조대 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhNjaCKy9Qk/ → 뮤즈 담당
+- 1/9 | 오늘의순간 | 새해 팔로우·댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhofr_wSErG/ → 뮤즈 담당
+- 1/9 | 아리코베베 | 아이 맨투맨 원하는 색상 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhh69G4mGJJ/ → 뮤즈 담당
+- 1/9 | 분무페이지 | 1월 신상마켓 소문내기 (인스타) | 경품 | https://www.instagram.com/p/DhmygZZIw8E/ → 뮤즈 담당
+- 1/9 | 바알 | 로블록스 로벅스 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=eqFiPqaYd5Q → 뮤즈 담당
 - 1/10 | 국립현대미술관 | 전시 어워즈 설문 참여 (웹사이트) | 다이소 3천원 50명 | 원문 주소 확인 필요 (주최 공식 홈페이지) (eventhouse 번호 323291-00a81a0a) → 뮤즈 담당
 - 1/10 | 중고나라 | 문앞택배 빈칸 퀴즈 (퀴즈) | 네이버페이 54명 | 원문 주소 확인 필요 (eventhouse 번호 323722-a678c049) → 뮤즈 담당
 - 1/10 | 충주시 | 상품 실은 퍼즐퀴즈 2027년 1월호 (폼) | 경품 | https://form.naver.com/response/1TTeccTgivR (오늘의 줍줍판) → 뮤즈 담당
@@ -1475,21 +1804,96 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/10 | 홍루이젠 | 양반 콜라보 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324323) → 뮤즈 담당
 - 1/10 | 투어비스 | 여행 테마 투표 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324300) → 뮤즈 담당
 - 1/10 | 빨간펜 | 눈이 정답인 질문 만들기 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324368) → 뮤즈 담당
+- 1/10 | 성북구 성북소리 | 1월호 독자퀴즈 (네이버폼) | 경품 | https://form.naver.com/response/GH9ltBBWh5l → 뮤즈 담당
+- 1/10 | 성북구 성북소리 | 기억에 남는 표지 투표 (네이버폼) | 경품 | https://form.naver.com/response/DAhX93p4ohH → 뮤즈 담당
+- 1/10 | 기관 만족도 조사 | 1월 기관 만족도 조사 (구글폼) | 경품 | https://forms.gle/G9fYEqmTUW6Uc2sf8 → 뮤즈 담당
+- 1/10 | 경복대학교 | 새해 다짐 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324603) → 뮤즈 담당
+- 1/10 | 대구광역시 북구 | 행복나눔 1월호 부키의 돋보기 퀴즈 (네이버폼) | 경품 | https://form.naver.com/response/CGHggrazAZM → 뮤즈 담당
+- 1/10 | 디에디트 THE EDIT | HP 옴니북 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=fAdQ4GgZw44 → 뮤즈 담당
+- 1/10 | 필리핀항공 한국 | Tag & Go 항공권 댓글 (인스타) | 경품 | https://www.instagram.com/p/DghHqDNCHDk/ → 뮤즈 담당
+- 1/10 | 육수당 | 새해 복 고르기 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmBQa5iuR1/ → 뮤즈 담당
+- 1/10 | 삼성전자코리아 | 갤럭시 목표 사진 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhSTJPAqTzK/ → 뮤즈 담당
+- 1/10 | 경상남도교육청 | 경남교육 1월호 예고편 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=7X3IBkmu_Mg → 뮤즈 담당
+- 1/10 | 투어패스 | 카멜리아힐 동백축제 SNS 후기 (인스타) | 경품 | https://www.instagram.com/p/Dgtdl8YhIbx/ → 뮤즈 담당
+- 1/10 | 유튜브 채널 | 다음 메뉴 트렌드 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=0XHWyYoUuw0 → 뮤즈 담당
+- 1/10 | 대한상공회의소 서울기술교육센터 | AI시스템반도체 설계 3기 소문내기 (인스타) | 경품 | https://www.instagram.com/p/DhUxBBrGzxa/ → 뮤즈 담당
+- 1/10 | erezodo | 좋아하는 커피 메뉴 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dg8NGrQyjP5 → 뮤즈 담당
+- 1/10 | 현대자동차그룹 | 기프트카 PLAY ON 시즌2 영상 댓글 (유튜브) | 경품 | https://youtube.com/watch?v=EMAfgzvm8Yg → 뮤즈 담당
+- 1/10 | 골프존 | 크리스 더 매치 예고 기대평 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=UHlJy84-m9s → 뮤즈 담당
+- 1/10 | 대구 교동 | 2027 교동 버킷리스트 이벤트 (인스타) | 경품 | https://www.instagram.com/p/Dhh3b9KkjVM → 뮤즈 담당
+- 1/10 | GS25 | 2026 RECAP 올해의 최애 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhm9sTinxaZ/ → 뮤즈 담당
+- 1/10 | 땡기지 | 다음 역은 2027년입니다 퀴즈 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Rna8Jsv3tn8 → 뮤즈 담당
+- 1/10 | 자일렉 | 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhonmG4haDQ/ → 뮤즈 담당
+- 1/10 | 스타필드 | 빌리지 청주 방문 인증 (인스타) | 경품 | https://www.instagram.com/p/DhNAC8rz-x9/ → 뮤즈 담당
+- 1/10 | 유튜브 채널 | 2027 여행 트렌드 새해 댓글 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=oUKky2CF8sg → 뮤즈 담당
+- 1/10 | 광동제약 | 비타500 에너지 추천 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkR74HpstI/ → 뮤즈 담당
+- 1/10 | 꼬꼬마레이 | 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=jKuPE7DtU9M → 뮤즈 담당
+- 1/10 | 그린핀아 | 1월의 향 디퓨저 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhliRM3GaMk/ → 뮤즈 담당
+- 1/10 | 불스원몰 | 레인OK 코팅 워셔 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhhsaTzj3d5 → 뮤즈 담당
+- 1/10 | 엘지명가 | 2027 새해맞이 선물 증정 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhmW9M9tzb1/ → 뮤즈 담당
+- 1/10 | RT프라 스튜디오 | 2027 탁상달력 나눔 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=ik5uTb88PrM → 뮤즈 담당
+- 1/10 | 나도최강희 | 전주살이는 도서 증정 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=QGchhcx3v2Y → 뮤즈 담당
+- 1/10 | 리뷰닉 | 서앤오 AI 캡슐 구독자 이벤트 댓글 (유튜브) | 경품 | https://youtube.com/watch?v=gNbo4zbGcOE → 뮤즈 담당
+- 1/10 | 쌈박한농부 | 딸기 경품 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhkYSqQSiuf/ → 뮤즈 담당
+- 1/10 | 낙원악기상가 | 2026 연말결산 경품 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhCaajxk0J4/ → 뮤즈 담당
+- 1/10 | dan_afterwork | 가장 행복했던 순간 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhiK4Y9Su3c/ → 뮤즈 담당
+- 1/10 | 미국피칸협회 | 새해 목표 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhjQuxOIwkm/ → 뮤즈 담당
+- 1/10 | HRO Games | 자각몽 용사 광고 제거 댓글 추첨 (유튜브) | 경품 | https://www.youtube.com/watch?v=KrTIIBlV-wg → 뮤즈 담당
+- 1/10 | 한화솔루션 케미칼 부문 | 새해 소망 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=ZwiCU20TszA → 뮤즈 담당
+- 1/10 | hoopoe | 2026 BEST AWARDS 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkSA-uRwiK/ → 뮤즈 담당
+- 1/10 | 행정안전부·송파구청 | 지자체 혁신 우수사례 국민심사 (블로그) | 경품 | https://blog.naver.com/happysongpa/224536419857 → 뮤즈 담당
+- 1/10 | 지티에스앤 | 골프·파크골프 새해 다짐 댓글 (블로그) | 경품 | https://blog.naver.com/playgts/224537806955 → 뮤즈 담당
 - 1/11 | 해태제과 | 오예스 소원 사연 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhfDsaXGu73/ (eventhouse 번호 324257) → 뮤즈 담당
 - 1/11 | 김조한 유튜브 | 처음 듣는 이야긴데 EP8 댓글 (커피 30명) (유튜브) | 경품 | https://www.youtube.com/watch?v=Heq-AmNkOfo → 뮤즈 담당
 - 1/11 | 로보락 코리아 | 파티 청소 고충 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324362) → 뮤즈 담당
 - 1/11 | 아이비클럽 | 영화 볼 친구 태그 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324342) → 뮤즈 담당
 - 1/11 | 강원랜드 마음채움센터 | AI챗봇 이용 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324278) → 뮤즈 담당
+- 1/11 | 프랭클린 | 2026 고객 설문조사 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLScegCOjMhpqLVftTn_2V9rj8RYOK_Ap7xNGoVOf4NPw7DsuIg/viewform → 뮤즈 담당
+- 1/11 | 펀키스 | 타자왕 챌린지 (홈페이지) | 경품 | https://funkeys.co.kr/bbs/board.php?bo_table=notice&wr_id=2854 → 뮤즈 담당
+- 1/11 | 왓커피 | 2027 새해맞이 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhCrkxvMnaa/ → 뮤즈 담당
+- 1/11 | 코스맥스 | 1월 여행지 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhj7IqCGJJe/ → 뮤즈 담당
+- 1/11 | 아루히 | 2027 새해 화장품 선물 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=ZK6aRu-q5-I → 뮤즈 담당
+- 1/11 | 창비 | 깜냥 월드 오픈 기념 굿즈 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhM-8kFSSxt/ → 뮤즈 담당
+- 1/11 | 담아하다 | 가죽 매듭 키링 공유 (인스타) | 경품 | https://www.instagram.com/p/DhfQy5FjpbO → 뮤즈 담당
 - 1/12 | 신이소 코리아 | 제품 서비스 설문 (인스타) | 경품 | https://www.instagram.com/p/DhPScLrDywz (eventhouse 번호 323871) → 뮤즈 담당
 - 1/12 | 부산광역시 | 부산의 자랑 한 가지 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324483) → 뮤즈 담당
 - 1/12 | 더픽스매거진 | 뷰티 브랜드 추천 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324422) → 뮤즈 담당
+- 1/12 | 윌유 | 올해 마지막 질문 댓글 (인스타) | 경품 | https://www.instagram.com/p/DfQk1SXs0js/ → 뮤즈 담당
+- 1/12 | 계룡건설 해볼계룡 | 새해 첫 도미노 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=muKBO3EYSsw → 뮤즈 담당
+- 1/12 | 코스맥스 | 직원 찐템 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhnfsbpGYMM/ → 뮤즈 담당
+- 1/12 | 센트룸 | 유병재 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Z58dKi32Hrw → 뮤즈 담당
+- 1/12 | 런조아 | 새벽강변 국제마라톤 참가권 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhO4OJZkh8U/ → 뮤즈 담당
+- 1/12 | 오죤 | 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhhg5nRBGGQ → 뮤즈 담당
 - 1/13 | 장수돌침대 | 나에게 별점 리뷰 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUdAD1puBm (eventhouse 번호 324105) → 뮤즈 담당
 - 1/13 | 한솔 노피곰 | 1만 팔로워 축하 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324490) → 뮤즈 담당
+- 1/13 | 철길부산집 | 숨은 동물찾기 (인스타) | 경품 | https://www.instagram.com/p/DhSGHLyGqye/ → 뮤즈 담당
+- 1/13 | 인천광역시의회 | 45명 의원의 약속 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=L8p1AcM6wzg → 뮤즈 담당
+- 1/13 | 하이원리조트 | 겨울 필수 코스 PICK 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=I_wl4koaH8I → 뮤즈 담당
+- 1/13 | 로얄호텔서울 | 2027 ROYAL NEW YEAR 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkHu1FPuYO/ → 뮤즈 담당
+- 1/13 | ASC 한국사무소 | ASC 인증 수산물 증정 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhNMeogkoVS/ → 뮤즈 담당
 - 1/14 | 사랑의달팽이 | 영상 시청 댓글, 폼 제출 (유튜브) | 배스킨 싱글레귤러 10명 | 원문 주소 확인 필요 (주최 공식 유튜브) (eventhouse 번호 323297-cefc7280) → 뮤즈 담당
 - 1/14 | 서울과학기술대학교 | 교내 단어와 뜻 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323856) → 뮤즈 담당
 - 1/14 | 항공일자리센터 | 친환경 항공 SAF 퀴즈 (홈페이지) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324480) → 뮤즈 담당
+- 1/14 | 식탐스 | 신년 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=-xLtWhiNlgU → 뮤즈 담당
+- 1/14 | 아주대병원TV | 2027 새해 소원 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=4sxFEpkJYW0 → 뮤즈 담당
+- 1/14 | CU편의점택배 | 2027년 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhmpm0DSAqc/ → 뮤즈 담당
+- 1/14 | 크레아팜 | 새해 사과 덕담 이벤트 (인스타) | 경품 | https://www.instagram.com/p/Dhmt-cam6Zi/ → 뮤즈 담당
+- 1/14 | 바디랩 | 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhNLyqaSy1s → 뮤즈 담당
 - 1/15 | 시흥시 | 기본사회 설문조사 (폼) | 경품 | https://form.naver.com/response/8AvK2gRNnfR (오늘의 줍줍판) → 뮤즈 담당
 - 1/15 | 제로픽 | 새해 소망 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324461) → 뮤즈 담당
+- 1/15 | 대전광역시가족센터 | 다문화소식지 어울림 만족도 조사 (네이버폼) | 경품 | https://form.naver.com/response/LILts6UZ5hc → 뮤즈 담당
+- 1/15 | 알라딘 | 김지윤 박사 글로벌 리더 프로젝트 (홈페이지) | 경품 | https://www.aladin.co.kr/events/wevent.aspx?EventId=320221 → 뮤즈 담당
+- 1/15 | 인재육성아카데미 청년내일센터 | 청년구직활동 수요조사 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSdyFF_8IbJ0cLGpViV739g2vhMIrzWjbxm7jqzO-Hz7ugZA4g/viewform → 뮤즈 담당
+- 1/15 | 끌루이 | 새해 덕담 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324601) → 뮤즈 담당
+- 1/15 | 일곡동 골목형상점가 상인회 | 2027 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhoknCcCH9L/ → 뮤즈 담당
+- 1/15 | 깨알뉴스 | 인스타·스레드 연동 이벤트 2탄 (스레드) | 경품 | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN → 뮤즈 담당
+- 1/15 | 뿅글이 | 구독자 유튜브 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=KN_5veMZNzM → 뮤즈 담당
+- 1/15 | Mixtape | 디지털 테이프 무료 전송 이벤트 (인스타) | 경품 | https://www.instagram.com/p/Dg2u45-Bk6b/ → 뮤즈 담당
+- 1/15 | 교보문고 | 영감의 땔감 땔감룩 쇼츠 댓글 (유튜브) | 경품 | https://youtube.com/watch?v=WulK0q8mJUI → 뮤즈 담당
+- 1/15 | 올즈 | 2027 새해 목표 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhnf76MjpFk/ → 뮤즈 담당
+- 1/15 | 문구대장 | 말랑이 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhfysJghn6x → 뮤즈 담당
+- 1/15 | 엘리하이 키즈 | 컬러링 BOOK 작품 공유 (인스타) | 경품 | https://www.instagram.com/reel/Dg9JyLNM-c7/ → 뮤즈 담당
+- 1/16 | 인생미술관 | 김원효 편 영상시청 후기 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=AsT9ynBh6Ow → 뮤즈 담당
 - 1/17 | 대상 하이멘 | 구독, 기대감 댓글, 폼 제출 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323580-f43c99f8) → 뮤즈 담당
 - 1/17 | 휴롬 | 주스 테스트, 검색 결과 캡처, 폼 제출 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323533-08c7e128) → 뮤즈 담당
 - 1/17 | 휴롬 | 메가페스타 퀴즈 (퀴즈) | CU 3천원권 30명 | 원문 주소 확인 필요 (eventhouse 번호 323771-10baec01) → 뮤즈 담당
@@ -1497,16 +1901,47 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/17 | 퍼스트 크랙 개러지 | 커피 마실 사람 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324074) → 뮤즈 담당
 - 1/17 | 휴롬 | 장바구니 인증 (100만원 상당) (인스타) | 경품 | https://www.instagram.com/p/DhMj3TFEV3g → 뮤즈 담당
 - 1/17 | 엘르 | 별자리 새해 소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324424) → 뮤즈 담당
+- 1/17 | 서울시 기후환경본부 | 제로서울 팔로우 EVENT (네이버폼) | 경품 | https://form.naver.com/response/5N3JDAbvCYn → 뮤즈 담당
+- 1/17 | 서울그린트러스트 | 사회적 가치·콘텐츠 경험 설문 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSfEwWJ7sdDOHaD5fi_8__CYXDy7alPGHAg2QKI7mq7NkXShZw/viewform → 뮤즈 담당
+- 1/17 | 서울특별시 중구 | 명동 충무로프렌즈 인증샷 이벤트 (네이버폼) | 경품 | https://form.naver.com/response/9XdSYnJR7gw → 뮤즈 담당
+- 1/17 | 한국환경보전원 | 보전솔로 유튜브 구독 및 댓글 (네이버폼) | 경품 | https://form.naver.com/response/Itn4Qpn0QyL → 뮤즈 담당
+- 1/17 | 베베 포항베이비페어 | 소문내기 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhknJsYhl-J/ → 뮤즈 담당
+- 1/17 | 동행복권 | 미수령 당첨금 영상 소문내기 (인스타) | 경품 | https://www.instagram.com/p/Dhl47suDEtj/ → 뮤즈 담당
+- 1/17 | 신세계스퀘어 | 아이유표 레시피 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhkAIy2zkvH/ → 뮤즈 담당
+- 1/17 | 클리꾸 | FIRST GIFT 오픈 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhlLE4rpM6i/ → 뮤즈 담당
+- 1/17 | muse | 보부상백 선물 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhiPdrEo0T6 → 뮤즈 담당
+- 1/18 | 툴킹 | 충전 전지가위세트 추첨 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSceyc2ss8bTCJ8QaV2DtRabLOVqM3G_d3mjlv-ISIYCBLhLiA/viewform → 뮤즈 담당
+- 1/18 | 다방 | 내년 첫 월세 이벤트 쇼츠 댓글 (유튜브) | 경품 | https://www.youtube.com/shorts/7y8TDy1aD5s → 뮤즈 담당
+- 1/18 | 한솥 | 치솟는 물가 무너지는 지갑 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhorkeUBxpm/ → 뮤즈 담당
+- 1/18 | 공구투어 | 에코플로우 라이브 번호 추첨 나눔 (유튜브) | 경품 | https://www.youtube.com/watch?v=XWEHH3apNBk → 뮤즈 담당
+- 1/18 | 자일렉코리아(엘룬) | 에어링 와디즈 알림신청 (블로그) | 경품 | https://blog.naver.com/zaelec/224537688446 → 뮤즈 담당
 - 1/20 | 모두의 재정 | 영상퀴즈 (인스타, 폼) | 5천원 상당 | https://www.instagram.com/p/DhDTC1wTZM6 → 뮤즈 담당
 - 1/20 | iM캐피탈 | 겨울간식 MBTI 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324478) → 뮤즈 담당
 - 1/20 | 생활건강체육진흥회 | 체육활동 연말 설문 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324298) → 뮤즈 담당
+- 1/20 | 모두의 재정 | 나라살림 알려줘 (네이버폼) | 경품 | https://naver.me/51uVNl2w · 이미 했으면 건너뛰세요 → 뮤즈 담당
+- 1/20 | 유한킴벌리 크리넥스 | 설레는 순간에도 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmiOHpH5uz/ → 뮤즈 담당
+- 1/20 | 실레마을친구들 | 동백꽃 남주 이름짓기 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhgm2_vhsf6/ → 뮤즈 담당
+- 1/20 | 한국토익위원회(YBM) | 영어 커뮤니케이션 역량 설문 (구글폼) | 경품 | https://forms.gle/zmmpwePiV91vwBS26 → 뮤즈 담당
 - 1/21 | 바른척추연구소 | 응원 댓글 (네이버페이) (인스타) | 경품 | https://www.instagram.com/p/Dhg4clII_cg/ → 뮤즈 담당
 - 1/22 | 독립기념관 | 웹진 겨울호 독립 타임라인 맞히기, 정답: ②-③-① (네이버폼) | 경품 | https://form.naver.com/response/JF5JNqldAvq → 뮤즈 담당
 - 1/22 | 한국지질자원연구원 | 연구성과·새해 바람 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324457) → 뮤즈 담당
+- 1/22 | 고마웠어 2026 | 기대해 2027 이벤트 (네이버폼) | 경품 | https://naver.me/F8lEZCxL → 뮤즈 담당
+- 1/22 | 대한방사선사협회 | 웹진 408호 퀴즈 (홈페이지) | 경품 | https://webzine.krta.or.kr/event/quiz-event-408 → 뮤즈 담당
+- 1/22 | 대전광역시 중구청 | 2026 중구소식지 만족도 조사 (인스타) | 경품 | https://www.instagram.com/p/DheVN-llXOL/ → 뮤즈 담당
+- 1/22 | 그루머도만 사라티비 | 2027 신년 목표세우기 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Oj-ayZwUZNI → 뮤즈 담당
+- 1/22 | gray.palette_ | 팁토우 아이섀도우 팔레트 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhVCM4bubHw → 뮤즈 담당
 - 1/23 | 한국중소벤처기업유통원 | TOPS 프로그램 사전신청 알림 이벤트 (네이버폼) | 경품 | https://form.naver.com/response/GoBcBuQFtzc → 뮤즈 담당
 - 1/24 | 동궁찜닭 | 새해 초성퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhRbW9TBurZ (eventhouse 번호 323962) → 뮤즈 담당
 - 1/24 | 해남호텔 울돌소리 | 가고 싶은 해남 관광지 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324314) → 뮤즈 담당
+- 1/25 | 베네투스 | 1월 새해 목표 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhnf_MMmWao/ → 뮤즈 담당
+- 1/25 | 에임무비 | 공모전 홍보 기대평 (인스타) | 경품 | https://www.instagram.com/p/DhCvNiyk0vY → 뮤즈 담당
+- 1/28 | foodybuddy.official | 2027 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhokrdHH3yG/ → 뮤즈 담당
+- 1/28 | ROMO | 2027 새해 첫 선물 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhm9qWfqeSt/ · 피클 칸의 ROMO 새해 첫 선물 릴스 이벤트(1/28)와 같을 수 있어요, 그쪽에서 했으면 건너뛰세요 → 뮤즈 담당
 - 1/29 | 대덕구 | 평생학습관 강좌 수요조사 (네이버폼) | 모바일 기프티콘 100명 | https://form.naver.com/response/2WpiSan7Ndj → 뮤즈 담당
+- 1/29 | 화풀이방 | 접시 깨고 스벅 받자 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhkPO8AiQpR/ → 뮤즈 담당
+- 1/29 | 화풀이방 | 올해 가장 화났던 순간 댓글 (스레드) | 경품 | https://www.threads.com/@hwapuri.app/post/DhkOI-nCZMU → 뮤즈 담당
+- 1/30 | 스카이튜브 | 3초 퀴즈 정답 댓글 (유튜브) | 경품 | https://www.youtube.com/post/UgkxflPTXGXhQw4O-0RQ7raQfbDLAYn7OFuP → 뮤즈 담당
+- 1/30 | 헤닝가구 | 복 배달 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DheLhtOkya5/ → 뮤즈 담당
 - 1/31 | 대한항공 | 필리핀 여행 취향 고르기 (웹사이트) | 대한항공 5만 원권 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322591-05fb7d98&go=2 → 실패: 회원 로그인 필요, 피클에게 넘김 (12/12)
 - 1/31 | 강동경희대학교병원 | 웹진 겨울호 퀴즈 (웹사이트) | 커피 기프티콘 10명 | 원문 주소 확인 필요 (주최 공식 홈페이지) (eventhouse 번호 323137-e1784f74) → 뮤즈 담당
 - 1/31 | 홈런 | 홈런송 가사 퀴즈 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323776) → 뮤즈 담당
@@ -1514,14 +1949,35 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - 1/31 | 유틸픽 | 개선 의견 보내고 커피 받기 (자체폼) | 경품 | https://utilpick.com/events/idea → 뮤즈 담당
 - 1/31 | 강동경희대학교병원 | FOR YOU+ 겨울호 퀴즈, 정답: 심근경색·관상동맥우회술·부정맥 (네이버폼) | 경품 | https://form.naver.com/response/KhUm4JnbYck (기존 1/31 강동경희대학교병원 웹진 겨울호 퀴즈 줄과 같은 퀴즈일 수 있어요. 이미 했으면 건너뛰세요) → 뮤즈 담당
 - 1/31 | 미디어 이슈 & 트렌드 | 77호 퀴즈 (네이버폼) | 경품 | https://form.naver.com/response/6WbAiHeF2vl → 뮤즈 담당
+- 1/31 | 한국방송통신전파진흥원(KCA) | 미디어 이슈&트렌드 웹진 만족도 조사 (네이버폼) | 경품 | https://form.naver.com/response/4YFsW9kHEbL → 뮤즈 담당
+- 1/31 | 수원시립미술관 | SUMA Goods 설문 (네이버폼) | 경품 | https://form.naver.com/response/Dw8S4INZhKR → 뮤즈 담당
+- 1/31 | 한전KDN | 에너지 ICT 퀴즈 (유튜브) | 경품 | https://www.youtube.com/watch?v=XWLmyiwUXOQ → 뮤즈 담당
+- 1/31 | 한라대학교 도서관 | 한라 갓생 프로젝트 (홈페이지) | 경품 | https://lib.halla.ac.kr/Cheetah/Board/View?BOARDID=722&CATEGORYID=1&LOC=HIOT → 뮤즈 담당
+- 1/31 | 알라딘 | 자이스토리 신간 기대평 (홈페이지) | 경품 | https://www.aladin.co.kr/events/wevent.aspx?EventId=318662 → 뮤즈 담당
+- 1/31 | 주최 미확인 | FOR YOU+ 겨울호 퀴즈 (네이버폼) | 경품 | https://naver.me/59lHrlo4 → 뮤즈 담당
+- 1/31 | 어디서든 잘 지냄×더 감로 | 홍대점 오픈 기념 숙박권 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=jPjiFaUeZqg → 뮤즈 담당
+- 1/31 | 한우물정수기 | 2027년 1월 빈칸 퀴즈 (유튜브) | 경품 | https://www.youtube.com/watch?v=R3iz9yW1NiI → 뮤즈 담당
+- 1/31 | 인천광역치매센터 | 치매예방 GO!GO! 캠페인 겨울시즌 (인스타) | 경품 | https://www.instagram.com/p/DhjiSIQn0PA/ → 뮤즈 담당
+- 1/31 | 투어닷 | JourneyStory 작성 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhhtRTJRedC → 뮤즈 담당
+- 1/31 | 서울민 | 2026 목표 달성 구독자 정기 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=_KIc_x8zL0Y → 뮤즈 담당
+- 1/31 | 그린피스 서울사무소 | 지피지기 잡담클럽 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=7Lj-aD8FaoE → 뮤즈 담당
+- 1/31 | TS 멤버십 클럽 | 1월 마사지기 세트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=IGNY_Vw66zA → 뮤즈 담당
+- 1/31 | 키즈셀렉트샵 | 2027 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhjlyMNsWv9/ → 뮤즈 담당
+- 1/31 | 사랑의달팽이 | 새해 응원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhokmiWBZTb/ → 뮤즈 담당
+- 1/31 | 에스씨지랩(가스앱) | 마이데이터 오픈 알림 신청 (홈페이지) | 경품 | https://www.gasapp.co.kr/event/mydataOpenAlarm → 뮤즈 담당
+- 2/7 | MBC 복면가왕 | 황금마스크 테스트 결과 이벤트 (홈페이지) | 경품 | https://program.imbc.com/Info/GoldenMask?seq=2378 → 뮤즈 담당
 - 2/15 | 해태제과 | 버터링·사브레 사연공모 (네이버폼) | 경품 | https://form.naver.com/response/3ZsjIwArV5r → 뮤즈 담당
+- 2/15 | 삼성전자 | 2027 세일 페스타 해시태그 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=UWiuX6_WpWQ → 뮤즈 담당
 - 2/17 | 유튜브 채널(young2tv) | 뱀피르 다이아러시 영상 댓글 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=5aFtmRTgzKg → 뮤즈 담당
 - 2/17 | 유튜브 채널(레디런) | D-93 구독자 이벤트 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=GOpx0PuPvXk → 뮤즈 담당
 - 2/17 | 유튜브 채널 | 치킨 이벤트 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=K1JnRlQIiDo → 뮤즈 담당
 - 2/18 | 유튜브 채널 | 크리스마스 특별 이벤트 치킨 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Oyxbk3wt_Dc → 뮤즈 담당
+- 2/22 | 유튜브 채널 | 비트코인 청산 렐리 치킨 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=yPnR0brTYow → 뮤즈 담당
+- 2/26 | 마작일번가 | 콜라보 추가의상 공개 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=xHipS_tISN4 → 뮤즈 담당
 - 2/28 | 수원시미디어센터 | 이용 만족도 설문 (인스타) | 방향제 20명 | https://www.instagram.com/p/Dgtc3XOEgX_ (eventhouse 번호 322978-a5dc3cf6)
+- 3/31 | 수변최고돼지국밥 | 수변골수팬 왕위 대전 (홈페이지) | 경품 | https://subyeon.com/event/vip-gold-card → 뮤즈 담당
 
-## 할 일 (1789건, 마감순)
+## 할 일 (2249건, 마감순)
 
 - [x] 12/11 | 계양구청 (인천) | 설문 작성 → 계양구 공식 SNS 하나 팔로우 → 이벤트 게시물에 "참여 완료" 댓글과 좋아요 | 파리바게뜨 티라미수 케이크 30명 | 설문 https://naver.me/G3vO3eKP (확인 필요: 모음 사이트 댓글에서 나온 링크라 설문 첫 화면에 계양구청 이름이 있는지 먼저 보기. 인스타 게시물 링크 없음) → 완료: 기응모 확인 (12/11)
 - [-] 12/11 | 천안도시공사 | 계정 팔로우, 퀴즈 정답 댓글 → 팔로우·댓글 캡처를 프로필 링크 네이버폼으로 제출 | 모바일상품권 1만 원 20명 | https://www.instagram.com/p/Dgn_CO5kWRS/ · 네이버폼 폰 제출 대기 (12/11) · 인스타 참여 확인(팔로우·좋아요·댓글) / 네이버폼 폰 제출 대기 (12/11) → 실패: 게시물 기간 12/7~12/11 마감 지남 (12/11)
@@ -3031,10 +3487,32 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 1/1 | 올웨이즈샤브 | 신메뉴 초성 맞히기 퀴즈 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324384)
 - [ ] 1/1 | 망고LAB | 연말정산 경험 설문 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324294)
 - [ ] 1/1 | 강원랜드 마음채움센터 | 건강한 새해 다짐 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324283)
+- [ ] 1/1 | 강원랜드 KLACC | 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhfbY5k16N/
+- [ ] 1/1 | 나눔천사 유튜브 | 새해 나눔 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=eRBOeM-Ccys
+- [ ] 1/1 | 롯데월드타워 | 카운트다운 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhU0AoWAfUI/
+- [ ] 1/1 | 롯데 명동 롯데타운 | 장소 태그 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhU0lywAolF/
+- [ ] 1/1 | 나블리×닥터코치 | 연말 선물 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DheAThwxc4h/
+- [ ] 1/1 | 내레브 | 따뜻한 연말 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhaHZlhmAz2/
+- [ ] 1/1 | myfairy_gyeol | 콘양말 나눔 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhfkvBJD3_P/
+- [ ] 1/1 | 소품록 | 번호 맞히기 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhZKY6yCM7H/
+- [ ] 1/1 | 비그룸 | 여드름 자국 번호 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhXvErLn7tQ/
+- [ ] 1/1 | cholacle | 스토어 오픈 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhYWiYVJF05/
+- [ ] 1/1 | 뮤어 | 구독자 나눔 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=mSNYiOu21PI
+- [ ] 1/1 | 민심마켓·닥터오라클 | 비타민A 앰플 초성 퀴즈 (홈페이지) | 경품 | https://minsim.io/sponsored-quizzes/cmwpobvy7005b5u01ek6uq896
+- [ ] 1/1 | 망고LAB | 16차 설문조사 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSeXsEhK9kb2GiJhr65PjxB__vfRi0FT-qOLYJLonrJFhSAFqw/viewform · 이미 했으면 건너뛰세요
 - [x] 1/2 | 퍼플렛 | 인스타 게시물 이벤트 참여 (인스타) | 올리브영 3만원·1만원, 커피 쿠폰 | https://www.instagram.com/p/DggppRTH-YY
 - [ ] 1/2 | 유튜브 채널(레일플러스) | 채널 개설 10주년 영상 이벤트 (유튜브) | 신세계 10만원 외 7명 | https://www.youtube.com/watch?v=W6SwouaiJ5A
 - [ ] 1/2 | 어로스 | 선물 든 캐릭터 고르기 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhPJRm0AR2C (eventhouse 번호 324124)
 - [ ] 1/2 | 경기도 광주시 | 출산지원 영상 감상평 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324410)
+- [ ] 1/2 | 민심마켓·무아스 | 초성 퀴즈 (홈페이지) | 경품 | https://minsim.io/sponsored-quizzes/cmwu9aa4t00hq4e01dcboj7n8
+- [ ] 1/2 | 손에 잡히는 경제·브리즘 | 댓글 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=RFcOWiyDTIM
+- [ ] 1/2 | 정희 동명점 | 댓글 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhH_BzySSuz/
+- [ ] 1/2 | SK | AI 이후 우리는 EP.6 시청 댓글 (유튜브) | 경품 | https://www.youtube.com/post/Ugkx3_h0XVNmY8GqzQBHGisRY71_f4MolHh4
+- [ ] 1/2 | 유튜브 채널 | AI 댓글 추가 쿠폰 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=k_X74oA5tMM
+- [ ] 1/2 | 밀우 mealwoo | 크리스마스 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=lt-A6VM2K8k
+- [ ] 1/2 | 로랑 | 연말 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=pmJsVTjJRA4
+- [ ] 1/2 | HRO Games | 포션 킹 댓글 추첨 (유튜브) | 경품 | https://www.youtube.com/watch?v=8vRbfIchyzU
+- [ ] 1/2 | 야화당 | 새해 사주 결과 댓글 (스레드) | 경품 | https://www.threads.com/@yahwadang/post/Dhd2itNgE9G
 - [x] 1/3 | 삼성물산 상사부문 | 취준생 응원 댓글 (인스타) | 교보문고 1만 원 20명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322651-6cb9c1e3&go=2
 - [-] 1/3 | 하이픈 | 카톡 친구추가 인증 (인스타) | 파자마 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322324-a325faa2&go=2 → 실패: 카카오 채널 필수 (12/11)
 - [x] 1/3 | 라움클린 | 참여 댓글 (채널 확인) | 신세계 10만 원 2명 등 17명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321887-aea793dc&go=2 · → 뮤즈 담당 (12/12) → 기참여 확인 (12/12)
@@ -3085,6 +3563,84 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 1/3 | 충북보건과학대학교 | 대학에 바라는 새해 소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324310)
 - [ ] 1/3 | 유네스코 세계유산국제해석설명센터 | 세계유산 영상 감상 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324301)
 - [ ] 1/3 | 이마트 | 새해 운세 세 단어 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324492)
+- [ ] 1/3 | 대구광역시 | 금주의 퀴즈 제385회, 정답 신천 (공공기관 홈페이지) | 경품 | https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385
+- [ ] 1/3 | 빠띠 시민공론센터 | 대학생 시국선언 공론조사 (홈페이지) | 경품 | https://campaigns.do/surveys/626
+- [ ] 1/3 | 알라딘 | 슈라큘라 한줄평 (홈페이지) | 경품 | https://link.aladin.co.kr/events/wevent.aspx?EventId=319986
+- [ ] 1/3 | 알라딘 | 혼공쌤 초등 만화 영어회화 신간 알림 (홈페이지) | 경품 | https://link.aladin.co.kr/events/wevent.aspx?EventId=319589
+- [ ] 1/3 | 다정북스 | 하루 한 문제 선물 룰렛 (홈페이지) | 경품 | https://dajeongbooks.com/landing/daily-problem/2026-christmas
+- [ ] 1/3 | 민심마켓·사소 | 초성 퀴즈 (홈페이지) | 경품 | https://minsim.io/sponsored-quizzes/cmxpc7jmb00465q014wl60lly
+- [ ] 1/3 | 대원샵 | 정답 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhU1La0pqdm
+- [ ] 1/3 | 메이크래프트 | 행운의 붉은 양 찾기 (인스타) | 경품 | https://www.instagram.com/p/DhiWYYdki5M/
+- [ ] 1/3 | 한솔수북 | 선물 북토크 퀴즈 (블로그) | 경품 | https://blog.naver.com/hsoobook/224534209722
+- [ ] 1/3 | 쌩판 신촌직영점 | 새해 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhdmZ0lPNhz
+- [ ] 1/3 | 조말랭 | 말랭템 박스 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhdEKgGqz38
+- [ ] 1/3 | ENA | 소비결산 영수증 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhj76syhd1S/
+- [ ] 1/3 | 파나소닉코리아 | 뷰티 디바이스 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmamfvneMZ/
+- [ ] 1/3 | 올리브영 | 2027년 나의 운세 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhlyEVaEjbm/
+- [ ] 1/3 | 코스맥스 | 산타 긴급소집 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUkLmWuke_/
+- [ ] 1/3 | 타이어뱅크 | 겨울철 운전자편 댓글 (인스타) | 경품 | https://www.instagram.com/p/DheU2u9iLMA/
+- [ ] 1/3 | 펠리칸코리아 | 홀리데이 팔로우 (인스타) | 경품 | https://www.instagram.com/reel/DhRZa8jzZDy/
+- [ ] 1/3 | 스튜디오 몰링 | LG 광파오븐 의견 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=nYHdD1uU6tg
+- [ ] 1/3 | 유버스 | 올해 칭찬할 일 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhT48I7vF5S/
+- [ ] 1/3 | 국가교육위원회 | 학생·청소년 패널 소문내기 (인스타) | 경품 | https://www.instagram.com/p/DhMVmV9kuLp/
+- [ ] 1/3 | chichinkiki | 커피 쿠폰 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhffLsJPURG
+- [ ] 1/3 | 폴리영어 | CHRISTMAS 메시지 맞히기 (인스타) | 경품 | https://www.instagram.com/reel/DhO4xNdpjwz/
+- [ ] 1/3 | 유네스코 WHIPIC | We Pick-HIND 댓글 (유튜브) | 경품 | https://www.youtube.com/post/UgkxtMPJftcMDwAAoEINeb8o_Vv-MJkq3KCC
+- [ ] 1/3 | 알라딘 | 릴케 작품 추천 댓글 (홈페이지) | 경품 | https://www.aladin.co.kr/events/wevent.aspx?EventId=319859
+- [ ] 1/3 | 별세계 상점 | 오픈 기념 굿즈 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dgc-8wmowS-
+- [ ] 1/3 | 지피덤 | 2026 어워즈 최애템 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUow0DBWQS/
+- [ ] 1/3 | 아임지현 | 2026 연말 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=b-M2DPlUGRs
+- [ ] 1/3 | NRC TV | 우문연답 Ep.11 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=INJ0kdHEmYk
+- [ ] 1/3 | 프뢰벨 고양교육원 | 선생님 응원 메시지 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhg2WeRoPnM/
+- [ ] 1/3 | 아방 스튜디오 키즈 | 봄신상 오픈 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhiq9c5jzJM/
+- [ ] 1/3 | 인스타그램 계정 | 붉은 양의 해 최애 디저트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmNh8kkkV_/
+- [ ] 1/3 | 오토스테이 화성병점점 | 구독권 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhLBoihigI8
+- [ ] 1/3 | 카드멜로디 | 토호쿠 박스 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhNw5xOA4dH
+- [ ] 1/3 | 하이트진로음료 | 하루한곡 통곡물차 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhMX9hSEgL4
+- [ ] 1/3 | 시즌스토리 | 12월 마켓 소문내기 (인스타) | 경품 | https://www.instagram.com/p/Dhmov24Hc7e/
+- [ ] 1/3 | hello_repeat | 미니팝 컬러 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dheb54lk6LB
+- [ ] 1/3 | sils_handmade | 하트 쿠션 네임택 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhcgXrhC6fi
+- [ ] 1/3 | 롤별이네 | 뉴트리플랜 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhj2zD9zMgD
+- [ ] 1/3 | 에네스티 | FOLLOW EVENT (인스타) | 경품 | https://www.instagram.com/p/DhVeziWyDfU/
+- [ ] 1/3 | 아트박스 | 플레어 유 팬콘서트 댓글 (유튜브) | 경품 | https://youtube.com/watch?v=gF-Gr9QoI_c
+- [ ] 1/3 | 하이트진로음료 | 하이트제로 파티 메뉴 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhFcWTXSWAS/
+- [ ] 1/3 | 로마네 | 새해맞이 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhl_yoomFal/
+- [ ] 1/3 | 라이프라이프 | 겨울 삶의 질 상승템 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Q8bVKEZaPXQ
+- [ ] 1/3 | 요정재형·알디콤 | 연말 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=fmwQbNNeAxs
+- [ ] 1/3 | 오디아 AudiA | 크리스마스 구독자 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=jBbqevF_ax8
+- [ ] 1/3 | 히써니데이 | 연말 사인본 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=rQSDMZo9PKo
+- [ ] 1/3 | 비그룸 | 남자 선물 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhfMkbTn4kW/
+- [ ] 1/3 | 온살 | 크리스마스 앰플 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhT_DBcJeOX/
+- [ ] 1/3 | 매경출판 | ETF 인생투자 사인북 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUGXOgSbMc/
+- [ ] 1/3 | 백산수 | 너구링 신제품 댓글 (인스타) | 경품 | https://www.instagram.com/p/DheYS5qtbUE/
+- [ ] 1/3 | 캇예스 | 새해 소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324518)
+- [ ] 1/3 | 버블앤코 | 새해 소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324515)
+- [ ] 1/3 | 바다여행 | 어촌마을 새해소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324513)
+- [ ] 1/3 | 2027 충청 유니버시아드대회 | 홍보대사 인터뷰 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324511)
+- [ ] 1/3 | 올리브영 | 새해 소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324506)
+- [ ] 1/3 | 육식토끼 | 새해 다짐 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324504)
+- [ ] 1/3 | 셀리맥스 | 새해 숫자 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324502)
+- [ ] 1/3 | 삼성물산 상사부문 | 교보문고 상품권 댓글 (인스타) | 경품 | https://www.instagram.com/p/DgY5DVMkgY3 · 이미 했으면 건너뛰세요
+- [ ] 1/3 | GS25 | 12월 5주차 신상 앨범 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmBV5SH185/ · 이미 했으면 건너뛰세요
+- [ ] 1/3 | 맥심플랜트 | 돌담컵 감사 메시지 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhtMKEiNKz/ · 이미 했으면 건너뛰세요
+- [ ] 1/3 | 쁘띠엘린 | 브이텍 최애 장난감 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324508) · 이미 했으면 건너뛰세요
+- [ ] 1/3 | from.makeup | 말랭템 박스 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/DhEgs5PypX8/
+- [ ] 1/3 | 서울특별시 경제실 | 서코노미TV 구독 퀴즈 (유튜브) | 경품 | https://www.youtube.com/watch?v=vwAH7nMq1hE
+- [ ] 1/3 | SSG닷컴 | 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhoreBDH1yX/?img_index=1
+- [ ] 1/3 | 서울장수 월매막걸리 | 최애 막걸리 PICK 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhMXwkTEri1/
+- [ ] 1/3 | 별님 | 새해 선물 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhnhCBKDhTf/
+- [ ] 1/3 | 더 감로 | 팔로우 이벤트 (인스타) | 경품 | https://www.instagram.com/p/Dg9ZxzqNwX7/
+- [ ] 1/3 | 디클펫 | 반려동물 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhex6O9ofAB/
+- [ ] 1/3 | 한국수자원공사 | 마음속 나이 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhorf44IDnz/
+- [ ] 1/3 | 즐거운건강N | 복약 뽑기 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/DhofAFezkYO/
+- [ ] 1/3 | 한잔의브랜드(호커스포커스) | 구독자 경품 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=vlgFNBmWh-A
+- [ ] 1/3 | 호남대학교 | 학생들에게 물었다 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/DhfPRSZmeu6/
+- [ ] 1/3 | 런조아 | 마라톤 참가권 증정 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhEAmBan_zw/
+- [ ] 1/3 | 플리티카 | 롤린백 사용 전 후기 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUuyRFn6o9/
+- [ ] 1/3 | 닥터레버 | 새해 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhkAEYzNmzK/
+- [ ] 1/3 | 화랑품 | 립마스크 TOP3 기념 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhhnuzVJVsW/
+- [ ] 1/3 | 강원특별자치도교육청·강원경찰청 | 청소년 도박 예방 웹드라마 퀴즈 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform
+- [ ] 1/3 | 산림청 | 크리스마스 연말 계획 댓글 (블로그) | 경품 | https://blog.naver.com/forest_news/224529429328
 - [-] 1/4 | 스파오 | 세일명 댓글 (인스타) | 무스탕 3명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322592-78df5b90&go=2 → 실패: 356 스파오키즈와 중복 (12/11)
 - [x] 1/4 | 국립창원대 남해캠퍼스 | 대학협력 퀴즈 (인스타) | GS25 1만 원 10명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322331-b146d408&go=2
 - [ ] 1/4 | 필리핀관광부 | 여행 소원 댓글 (채널 확인) | 상품권·망고빙수 25명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322165-ee67cc64&go=2 · → 뮤즈 담당 (12/12)
@@ -3115,6 +3671,57 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 1/4 | 오리온 | 새해 소원 예감 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324319)
 - [ ] 1/4 | 쿠팡이츠 | 스테이크 초성퀴즈 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324311)
 - [ ] 1/4 | 세븐일레븐 | 딸기머랭롤 친구 태그 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324295)
+- [ ] 1/4 | 국립특수교육원 | 데이터 활용 시스템 명칭 공모 (공공기관 홈페이지) | 경품 | https://www.nise.go.kr/boardCnts/view.do?boardID=13&boardSeq=745459&lev=0&m=0301&opType=N&page=1&s=nise&searchType=null&statusYN=W
+- [ ] 1/4 | 다나와·디앤디컴 | GAINWARD RTX 5070 룰렛 (홈페이지) | 경품 | https://event.danawa.com/dndcoma_261229/
+- [ ] 1/4 | 알라딘 | 암 레슬러 김선정 신간 알림 (홈페이지) | 경품 | https://link.aladin.co.kr/events/wevent.aspx?EventId=320197
+- [ ] 1/4 | 더채움수학 | 소액 상품권 이벤트 (인스타·폼) | 경품 | https://www.instagram.com/p/DhOv3Cqn5Or
+- [ ] 1/4 | 보성군의회 | 홍보영상 시청 인증 (유튜브) | 경품 | https://www.youtube.com/watch?v=ZCLbxTTB3J0
+- [ ] 1/4 | 낚고 | 새해 구독자 낚싯대 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=ZLhj-0nW8DQ
+- [ ] 1/4 | 카모스중고차 | 연말 구독자 감사 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=genmuGmmb60
+- [ ] 1/4 | 자담치킨 | 2026 연말 시상식 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhFbcMgdeX/
+- [ ] 1/4 | sb.story_books | 상품권 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhS-bxkk47
+- [ ] 1/4 | 올리브영 | 1월 팝업 미리보기 이모지 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhm235ZEjjZ/
+- [ ] 1/4 | 뚜레쥬르 | 2027 뚜쥬 메이트 태그 (인스타) | 경품 | https://www.instagram.com/p/DhlyFAGj-L4/
+- [ ] 1/4 | 뚜레쥬르 | 2026 최애 메뉴 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhjbAk0GZrw/
+- [ ] 1/4 | 필립스워터 | 우리 집 정수기 고르기 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhP9pacEsYv/
+- [ ] 1/4 | GH 경기주택도시공사 | 겨울 이야기 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhg230UhzjB/
+- [ ] 1/4 | 하림퍼스트키친 | 2027 새해 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhem1RmTtf7/
+- [ ] 1/4 | 이눅 | 2027 새해 소원 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=abcI9aZ6FMQ
+- [ ] 1/4 | 하찮집 | 짬짜면 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=qcUH38aVD_Q
+- [ ] 1/4 | 쿠알로 | 연말 선물 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkJmXsAZRu/
+- [ ] 1/4 | 메르디 | 커스텀 네임택 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhh8HUFxqS6
+- [ ] 1/4 | 네일파츠대장 | 자석젤 파츠 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhVKMU_H_OQ
+- [ ] 1/4 | 모두가 | 무선 좌욕기 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhhxEAmPmEy
+- [ ] 1/4 | 버티탭 | 타워 멀티탭 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhWp6wIhjNF
+- [ ] 1/4 | 삐쭈 | 후기마켓 소문내기 (인스타) | 경품 | https://www.instagram.com/p/DhmZJ21oAN4/
+- [ ] 1/4 | 육조진탄 | 캠핑에디션 나눔 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhIVd6lJu41
+- [ ] 1/4 | 포랑이 | 굿즈 풀세트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhU2Lz8FDzf
+- [ ] 1/4 | 베리네이처 | 새해맞이 장바구니 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhjm-5qk-Kx/
+- [ ] 1/4 | 퓨팡이 | 조각케이크 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhfIW4iB50V/
+- [ ] 1/4 | 농심 | 볶음너구리 숨은 영웅 EP.3 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhjh4mACFmn/
+- [ ] 1/4 | 모윰 | 신제품 이모지 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324531)
+- [ ] 1/4 | 코오롱 | 육아 꿀팁 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324529)
+- [ ] 1/4 | 국립낙동강생물자원관 | SNS 만족도 조사 (인스타·폼) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324526)
+- [ ] 1/4 | 치킨플러스 | 새해 빼고 더할 일 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324523)
+- [ ] 1/4 | 읏맨 | 초치리 공격명 맞히기 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324521)
+- [ ] 1/4 | 한국수산자원공단 | 달력 받고 싶은 댓글 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324519)
+- [ ] 1/4 | 농림식품기술기획평가원 | 이.기.팔 영상 정답 찾기 (네이버폼) | 경품 | https://form.naver.com/response/1BRkyYBC6nU · 이미 했으면 건너뛰세요
+- [ ] 1/4 | CU | 포켓몬 핫초코 댓글 (인스타) | 경품 | https://www.instagram.com/p/DheYSimBSnn/ · 이미 했으면 건너뛰세요
+- [ ] 1/4 | 스파오 | 퍼배색 무스탕 댓글 (인스타) | 경품 | https://www.instagram.com/p/DgpN6RupIJS · 이미 했으면 건너뛰세요
+- [ ] 1/4 | 한국잡월드 | 미래직업관 MV 영상 댓글 (네이버폼) | 경품 | https://form.naver.com/response/7T2c2PxVMZO · 이미 했으면 건너뛰세요
+- [ ] 1/4 | 유튜브(쇼츠) | 공식 게시물 댓글+설문 (유튜브) | 경품 | https://www.youtube.com/watch?v=Zl-eZN6Sbwk
+- [ ] 1/4 | 앤루시 | 팔로우 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhFMEXThdUV/
+- [ ] 1/4 | 노엘리 | 겨울 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhYUgZTsXt2/
+- [ ] 1/4 | 클루온 | 연말 감사 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DggYbh8EzC_/
+- [ ] 1/4 | unakyung_ | 팔로워 식사 데이트 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/Dhki8bRNdJW
+- [ ] 1/4 | 에버미디어 코리아 | 연말 경품 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhPBYYfnaDZ/
+- [ ] 1/4 | 모노마트 | 단골집 응원 릴레이 (인스타) | 경품 | https://www.instagram.com/p/DhO7gyJHQrF/
+- [ ] 1/4 | 닭형 | 새해다짐 챌린지 (인스타) | 경품 | https://www.instagram.com/p/Dhm0CJpA-f7/
+- [ ] 1/4 | 에프터세븐 | 새해 소원 댓글 (스레드) | 경품 | https://www.threads.com/@after7_official/post/DhmEBI0AG2r
+- [ ] 1/4 | 제이웍스 | 2027 첫 곡 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhj2eRwHX7p/
+- [ ] 1/4 | 소품을 시연하다 | 랜덤 선물 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhiLm8OTfa0
+- [ ] 1/4 | 마고포레스트 | 새해 소망 댓글 (스레드) | 경품 | https://www.threads.com/@cafe_margauxforest/post/DhomuKsExHt
+- [ ] 1/4 | 안양시 | AI 시민비서 오픈기념 이벤트 (네이버폼) | 경품 | https://form.naver.com/response/EYy3WzFfLS4 · 이미 했으면 건너뛰세요
 - [x] 1/5 | 부산관광공사 | 부산 온기 꾸러미 이벤트 참여 (인스타) | 부산 온기 꾸러미 150명 | https://www.instagram.com/p/DgfVKw5I062 (참여 방법 원문 확인 필요)
 - [ ] 1/5 | 서울특별시 | 엠보팅 퀴즈 및 설문 (공공기관 홈페이지) | 커피 | https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100157
 - [ ] 1/5 | 기후변화 나우 | 오디오북 시 감상평 댓글 (인스타) | 네이버페이 | https://www.instagram.com/p/DhMTZ2-zsuB
@@ -3140,6 +3747,57 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 1/5 | 파파인스타 | 새해 첫 커피 함께할 사람 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324321)
 - [ ] 1/5 | 캘리포니아 유제품 협회 | 유튜브 구독 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324312)
 - [ ] 1/5 | 카야코리아 | 특가 링크 공유 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324292)
+- [ ] 1/5 | 생활건강체육진흥회 | 연말 설문조사 (아라폼) | 경품 | https://www.araform.kr/form/service/MQO4X3
+- [ ] 1/5 | 다나와·브라보텍 | DEEPCOOL LT360 매일 퀴즈 (홈페이지) | 경품 | https://event.danawa.com/bravotec3_261230/
+- [ ] 1/5 | 다나와·필립스 | 에브니아 모니터 룰렛 (홈페이지) | 경품 | https://event.danawa.com/philipsa_261230/
+- [ ] 1/5 | 다나와 | 다크플래쉬 상품의견 댓글 (홈페이지) | 경품 | https://event.danawa.com/darkflasha_261230/
+- [ ] 1/5 | 학산문화사 | 12월 학산만화 퀴즈쇼 (블로그) | 경품 | https://blog.naver.com/haksan_comic/224534390420
+- [ ] 1/5 | 우리동네 MG갤러리 | 케이크 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhRzQ7-hJYY/
+- [ ] 1/5 | 아웃슈가 | 필로우 스프레이 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=U6wSsDtE0nY
+- [ ] 1/5 | 무신사 스탠다드 | 2026 Wrapped 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkfOTJmK4s/
+- [ ] 1/5 | G마켓 | 월첫세일 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhnf8hTALy-/
+- [ ] 1/5 | 뚜레쥬르×상하목장 | 신제품 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhl_6UdE3cU/
+- [ ] 1/5 | 유튜브 채널 | 응원 댓글 스타벅스 100명 (유튜브) | 경품 | https://www.youtube.com/watch?v=E4PISP_m0oo
+- [ ] 1/5 | 현대글로비스 | 배민 상품권 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhO4tWyhr53/
+- [ ] 1/5 | 캠코프렌즈 | 안아주고 싶은 캐릭터 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmxdxSmUYZ/
+- [ ] 1/5 | 오프닝&엔딩 | 연말 구독 댓글 (유튜브) | 경품 | https://youtube.com/post/UgkxxS8UkL4-68HnLkVE2M8JmX99-nHnGwFr
+- [ ] 1/5 | 오브넬 | 올리브영 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhRWAd1jPDh/
+- [ ] 1/5 | NH농협상호금융 | 한입금융 EP.9 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=IFObtOeg2Yk
+- [ ] 1/5 | 워크하우스 | 구름계단 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhiNudBHf2m
+- [ ] 1/5 | 샘표 | 순작 분말차 오피스어택 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhht8UPNyZi/
+- [ ] 1/5 | 일팔케이 | 오늘 뭐함 EP.6 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=dS6Qif1VMqI
+- [ ] 1/5 | 맘스터치 | 통닭 이야기 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhRjg2eRrIE/
+- [ ] 1/5 | bakkoduck | 화장품 나눔 세트 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhiCoppt-Bc
+- [ ] 1/5 | 예티 | 베이비 가나디 나눔 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkpoaJsgHa/
+- [ ] 1/5 | POTAH | 네임 바구니 팔로우 (인스타) | 경품 | https://www.instagram.com/p/Dhjf_iLIWw7/
+- [ ] 1/5 | 윤혜진의 What see TV | 옷장 나눔 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=L-ZbcGESHwg
+- [ ] 1/5 | 아람농장 | 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhl_vntmFgD/ (eventhouse 번호 324540)
+- [ ] 1/5 | 휴온 | 기내용 안대 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhkiQ9pACfn/
+- [ ] 1/5 | 해태제과 | 와이샤오롱 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhPmVlzs0xx/
+- [ ] 1/5 | 두리 | 두리홈 시작 축하 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324552)
+- [ ] 1/5 | 삼성바이오로직스 | 최종화 기념 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324550)
+- [ ] 1/5 | 라이크그린 | 대담해 영상 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324547)
+- [ ] 1/5 | 맘스터치 | 옛날통닭 추억 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324545)
+- [ ] 1/5 | 신세계면세점 | 여행 가고 싶은 달 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324542)
+- [ ] 1/5 | 뚜레쥬르 | 맛보고 싶은 빵 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324539)
+- [ ] 1/5 | 그린컴퓨터아카데미 | 포춘쿠키 문구 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324536)
+- [ ] 1/5 | 하이포크 | 좋은 돼지고기 기준 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324533)
+- [ ] 1/5 | EBS 교양·서울특별시의회 | 찾아가는 서울시의회 퀴즈쇼 8회 (유튜브) | 경품 | https://www.youtube.com/watch?v=FN_EAc5f4EE · 이미 했으면 건너뛰세요
+- [ ] 1/5 | 부산공유대학 | 밸런스 게임 & 빈칸 퀴즈 (인스타·폼) | 경품 | https://www.instagram.com/p/Dhj2gV1GP-I/ · 이미 했으면 건너뛰세요
+- [ ] 1/5 | 부산광역시 | 우리 집 가전대상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=I1pV09j0btY · 이미 했으면 건너뛰세요
+- [ ] 1/5 | 노브랜드 | 2026 어워즈 댓글 투표 (유튜브) | 경품 | https://www.youtube.com/watch?v=6oWTzk6UuUA · 이미 했으면 건너뛰세요
+- [ ] 1/5 | 슬로우래빗 | 곤약면 제품 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkJNZsn1dt/ · 이미 했으면 건너뛰세요
+- [ ] 1/5 | 한국철도공사(코레일) | 타고 싶은 관광열차 댓글 (공공기관 홈페이지) | 경품 | https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=27753
+- [ ] 1/5 | 한국방송통신대학교 교육학과 | 카카오톡 광고 인증 이벤트 (공공기관 홈페이지) | 경품 | https://wulsan.knou.ac.kr/bbs/learn/2126/824712/artclView.do
+- [ ] 1/5 | 오늘도제주 | 새해 무료 숙박권 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/Dhoqm08If2Z/
+- [ ] 1/5 | 파리바게뜨 | 케꾸 챌린지 (인스타) | 경품 | https://www.instagram.com/p/DhPVeFGEr4i/
+- [ ] 1/5 | 신세계쇼핑 | 새해 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkLggUmEqN/
+- [ ] 1/5 | 브라보 마이 라이프 | 홈페이지 리뉴얼 기념 이벤트 (인스타) | 경품 | https://www.instagram.com/bravomylifemag/p/DhPCbsIl3C5/
+- [ ] 1/5 | 윤모마일_Yoonmomile | 새해 모토캠핑 영상 응원 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=BVYHb_XQPh4
+- [ ] 1/5 | 로이비 매트 | 2026년 마지막 선물 이벤트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmkEfhEsG9/
+- [ ] 1/5 | 으뜸맘 | 2027년 우리 아기에게 해주고 싶은 말 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhZ8398jOwM/
+- [ ] 1/5 | 한성컴퓨터 | TFG Magnetox 3 키보드 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhjedJxzxO8/
+- [ ] 1/5 | 레드피치스튜디오 | 추억의 회지 공모 (블로그) | 경품 | https://blog.naver.com/redpeachstudio/224531712801
 - [x] 1/6 | 슈마커 | 갖고 싶은 신발 댓글 (채널 확인) | 소원 신발 5명, 포인트 30명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=321936-d0875c3d&go=2 · → 뮤즈 담당 (12/12) → 기참여 확인 (12/12)
 - [ ] 1/6 | 삼천리 | 유튜브 댓글 작성 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324011)
 - [ ] 1/6 | 용인관광 | 열린관광 코스 투표(용인시 관광 홈페이지) (공공기관 홈페이지) | 경품 | https://itour.yongin.go.kr/community/4765
@@ -3152,12 +3810,105 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 1/6 | 켄트로얄 | 원하는 칫솔 캡처 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324414)
 - [ ] 1/6 | 존쿡 델리미트 | 올해 맛있었던 순간 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324345)
 - [ ] 1/6 | 식품의약품안전처 | 식중독 예방 영상 감상평 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324472)
+- [ ] 1/6 | 인천광역시교육청 | 나침반 12월호 OX 퀴즈 (공공기관 홈페이지) | 경품 | https://ice-care.co.kr/load.asp?subPage=510.View&searchValue=&searchType=&page=1&idx=44
+- [ ] 1/6 | 모던하우스 | 50만 팔로워 축하 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmwLLzIB3U/ (eventhouse 번호 324569)
+- [ ] 1/6 | 하나카드 | 가장 마음이 따뜻했던 순간 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhhVwb6vZQn/
+- [ ] 1/6 | 백일독서 | 정규 오픈 기념 구독 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=9F5065W7Ipg
+- [ ] 1/6 | by.pomu | 올리브영 상품권 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhSFAUTzHoT
+- [ ] 1/6 | 대한민국국회 | 송년음악회 기대평 댓글 (유튜브) | 경품 | https://youtube.com/shorts/04JJKrYIZZw
+- [ ] 1/6 | 신라면세점 | 눈 오는 여행 PLAY 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhmNoGjMc9B/
+- [ ] 1/6 | 지방공기업평가원 | Happy New Year 삼행시 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhjlRJYk4Li/
+- [ ] 1/6 | SK텔레콤 | 에이닷올 전화 부탁 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhkbNlzz_46/
+- [ ] 1/6 | 위닉스 | 겨울 난방 필수템 쇼츠 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=6dv8I8K5a4E
+- [ ] 1/6 | 연음기획 | 공연 기대평 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhZn2WUI-ev
+- [ ] 1/6 | 코웨이 | 전기레인지 고르는 법 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhj_sComAAl/
+- [ ] 1/6 | 숙취의정석 | 유튜브 구독 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=kqzNkToDQ1o
+- [ ] 1/6 | 알라딘 | 이토록 환한 생 신간 알림·기대평 (홈페이지) | 경품 | https://mall.aladin.co.kr/events/wevent.aspx?EventId=319128
+- [ ] 1/6 | 한국산업은행 | 해상풍력 영상 퀴즈 (유튜브) | 경품 | https://www.youtube.com/watch?v=KZqQRi8QkiE (eventhouse 번호 324494)
+- [ ] 1/6 | 불스원 | ROAD TO F1 댓글 퀴즈 (유튜브) | 경품 | https://www.youtube.com/watch?v=bSm67Wh28sU
+- [ ] 1/6 | 슈스스TV | 구독자 선물 쇼핑 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=LUiWd2JOV70
+- [ ] 1/6 | 삼립 | 새해 마음가짐 배경화면 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhmv3wIERaa/
+- [ ] 1/6 | 쿠키스 | 신년맞이 르뱅쿠키 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhms--Su2gm/
+- [ ] 1/6 | 성북동길 | 작은 가게 응원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmckVOBfow/
+- [ ] 1/6 | 다르다 스낵 | 신제품 팝콘 이름 퀴즈 (인스타·폼) | 경품 | https://www.instagram.com/p/DhkUMKmpcs3/
+- [ ] 1/6 | 힌스 | 베스트 시딩 키트 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhjwPJnE8MZ/
+- [ ] 1/6 | 고메스퀘어 | FOLLOW EVENT 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhnI5IhpH1h/
+- [ ] 1/6 | 리스컴 | 떡국 취향 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhmv3XITPo8/
+- [ ] 1/6 | 호두얌 | 연말 그래놀라 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhm21BeGCuC/
+- [ ] 1/6 | 한국자산관리공사 | 새도약기금 지원사업 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmUtPXGfAx/
+- [ ] 1/6 | 시디즈 | 2027 새해 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmbV7NjQ4d/ (eventhouse 번호 324555)
+- [ ] 1/6 | 피자스쿨 | 새해 소원 친구 태그 (인스타) | 경품 | https://www.instagram.com/p/Dhmg7T8zlQa/
+- [ ] 1/6 | 이스타항공 | 새해 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhmq3b0o-ok/ (eventhouse 번호 324570)
+- [ ] 1/6 | 헬씨디어 | 행복의 복주머니 찾기 (인스타) | 경품 | https://www.instagram.com/p/Dhl-iw8gB9B/ (eventhouse 번호 324556)
+- [ ] 1/6 | 다나와·잘만테크 | ALPHA3 SE A36 룰렛 (홈페이지) | 경품 | https://event.danawa.com/zalmanc_261231/
+- [ ] 1/6 | 다나와·잘만테크 | CHRONIX V3 룰렛 (홈페이지) | 경품 | https://event.danawa.com/zalmana_261231/
+- [ ] 1/6 | 다나와·제이씨현 | B850M AORUS 제품 찾기 (홈페이지) | 경품 | https://event.danawa.com/jch1_261231/
+- [ ] 1/6 | 농심 | 새해 소망 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324579)
+- [ ] 1/6 | 대성쎌틱 | 쇼핑라이브 알림 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324575)
+- [ ] 1/6 | 씨에스엠17 | 새해 목표 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324571)
+- [ ] 1/6 | 코빵 | 새해 다짐 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324567)
+- [ ] 1/6 | 몽디에스 | 새해 인사 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324565)
+- [ ] 1/6 | 맥심 커피믹스 | 따뜻한 추억 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324563)
+- [ ] 1/6 | 하나금융그룹 | 하나와 함께한 추억 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324561)
+- [ ] 1/6 | 네츄럴코어 | 반려동물과 새해 소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324559)
+- [ ] 1/6 | KT | 나에게 응원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324554)
+- [ ] 1/6 | 삼천리 | 삼천리 미식관 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=okwT4EE7uRE · 이미 했으면 건너뛰세요
+- [ ] 1/6 | 식품의약품안전처 | 웹드라마 오늘 하루만 응원 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=-XKcXtpF1cA · 이미 했으면 건너뛰세요
+- [ ] 1/6 | 삼천리 | 유튜브 댓글 (유튜브·폼) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324578) · 이미 했으면 건너뛰세요
+- [ ] 1/6 | 밴루엔 | HELLO, 2027! 댓글 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhSRkeLzQd6/
+- [ ] 1/6 | 농협양곡 | 2027년 새해 다짐 자랑 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkP1rOkvFF/
+- [ ] 1/6 | 삼성화재 블루팡스TV | 2026-2027시즌 응원가 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Gq_mxtvBNnI
+- [ ] 1/6 | MKTV 김미경TV | 닥터스 온열 복대 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=vHJ_oyIcoOA
+- [ ] 1/6 | gramwon_food | 새해 복 양껏 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhkD4F9mfB-/
+- [ ] 1/6 | 달콩스튜디오 | 오픈 기념 팔로우 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhjL-QFn71N/
+- [ ] 1/6 | COMOCOMO | 원하는 제품 스토리 공유 (인스타) | 경품 | https://www.instagram.com/p/Dhjk-cLk7-v/
+- [ ] 1/6 | 자연공유 | 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhm6VC8EwiZ/
+- [ ] 1/6 | 다크플래쉬 | 아쿠아글로우 360 구독·댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=c8ljUTN2mo0
+- [ ] 1/6 | 강남언니 | 자기주도노화 그림 그리기 (홈페이지) | 경품 | https://unni.app/2027campaign/
+- [ ] 1/6 | 서울특별시 중구청 | 홈페이지 만족도 설문조사 (블로그) | 경품 | https://blog.naver.com/junggu4u/224535376085
+- [ ] 1/6 | 식품의약품안전처 | 식중독 예방 영상 시청 이벤트 (네이버폼) | 경품 | https://form.naver.com/response/FfmJKBEGU8M · 이미 했으면 건너뛰세요
 - [-] 1/7 | 유원대학교 | 입시 퀴즈 (채널 확인) | 아이패드·에어팟 등 23명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322150-b6c89251&go=2 → 실패: 배치 excluded · 참여방법에 '해당 게시물 리포스트'(공유) 필수 (12/12)
 - [ ] 1/7 | 꽃샘식품 | 레시피 속 제품 맞히기 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhUE5xIBwKI
 - [ ] 1/7 | 두호코퍼레이션 | 콘텐츠 감상평 (인스타) | 경품 | https://www.instagram.com/p/DhNRWhzE5HU (eventhouse 번호 324133)
 - [ ] 1/7 | 웨이랜드 | 연말 댓글 (인스타) | 경품 | https://www.youtube.com/watch?v=4kbbHTZU1Jg (eventhouse 번호 324045)
 - [ ] 1/7 | 전남인재평생교육진흥원 | 젠틀뉴스 만족도 조사 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324377)
 - [ ] 1/7 | 핀다이렉트 | 새해 밸런스게임 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324297)
+- [ ] 1/7 | 한국한의학연구원 | 비전 홍보 영상 응원 댓글 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSfumWlMpf9phjAtlvfmLRSWkJxR1-P1aHpSe3w-i8yVSE7sig/viewform (eventhouse 번호 324596)
+- [ ] 1/7 | 백석대학교 | 졸업 축하 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/Dhe_jhFBM4_/
+- [ ] 1/7 | 진에어 | 홈쇼핑 서비스 명칭 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhminaDAAeG/ (eventhouse 번호 324591)
+- [ ] 1/7 | 남양투데이 | 성탄절 이모지 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324597)
+- [ ] 1/7 | 아이레놀 | 새해 첫곡과 희망제품 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324594)
+- [ ] 1/7 | 롯데웰푸드 | 먹고 싶은 치킨맛 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324592)
+- [ ] 1/7 | KT | 묻고 싶은 음식 레시피 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324589)
+- [ ] 1/7 | 동원몰 | 최애 상품 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324587)
+- [ ] 1/7 | 아모레퍼시픽재단 | 재단 프로그램 의견 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324585)
+- [ ] 1/7 | 건양대학교 | 일상에서 만난 27 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324583)
+- [ ] 1/7 | 현대농산 | 새해 소원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324581)
+- [ ] 1/7 | 유원대학교 | 정시모집 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DgoJbFmgd9G · 이미 했으면 건너뛰세요
+- [ ] 1/7 | 도시락통 | 2026년 마지막 여행지 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhB8q0ggVyB/
+- [ ] 1/7 | 래나 | LENA NEW YEAR GIVEAWAY 참여 (인스타) | 경품 | https://www.instagram.com/p/DhlDTOYoIVF/
+- [ ] 1/7 | 이마트24 | 새해 첫 끼부터 디저트까지 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhorsT6O4a-/
+- [ ] 1/7 | 유니클로 코리아 | HAPPY NEW YEAR FESTA 소식 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhoknWZIwKg/
+- [ ] 1/7 | 유튜브 채널 | 2027 외식업 트렌드 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=lJKNaPr_rvA
+- [ ] 1/7 | 신라아이파크면세점 | 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhoknmPQGzE/
+- [ ] 1/7 | 파리바게뜨 | 생크림 샤르르 친구 태그 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhl752WyFLN/
+- [ ] 1/7 | 원광대학교 중앙도서관 | 일월일책 독서 챌린지 참여 (인스타) | 경품 | https://www.instagram.com/p/DhPT2XnyAo7/
+- [ ] 1/7 | 파리바게뜨 | 2026 연말결산 최애 제품 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmyXunmLCL/
+- [ ] 1/7 | 질병관리청 아프지마TV | 화영이의 성장일기 OX 퀴즈 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Uo72zpqwnMk
+- [ ] 1/7 | 고소영 유튜브 | 달바 겔 마스크 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=ANX4RfMfV88
+- [ ] 1/7 | 목친상점 | 십이지신 만들기 키트 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhhVZzEslUX
+- [ ] 1/7 | 춤추는식탁 | 레드향·써니트 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/Dhda-PDBTkf
+- [ ] 1/7 | 크런틴 | 럭키 크런치 신제품 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/p/DhmHw8AC6b-/
+- [ ] 1/7 | 클라리멘토 | 1월 댓글 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=k7ub2akWWks
+- [ ] 1/7 | 덴마크 | 하이 요구르트 새해 인사 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhmpAuNEdQy/
+- [ ] 1/7 | 소방청 | 할리우드 생존 전문가 릴스 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/DhgohHvh3l6/
+- [ ] 1/7 | 힐리빌리 | 새해 쉐이크 시식권 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=HQh2csr4UwY
+- [ ] 1/7 | 스트라이크존 | 새해 목표 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmYXbKGLb1/
+- [ ] 1/7 | 샥즈 | 올해 운동 하이라이트 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhl_0zXASM9/
+- [ ] 1/7 | 리피 | 스킨케어 박스 구독자 나눔 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=D_ElpGvK-D0
+- [ ] 1/7 | 다르다 | 신제품 팝콘 초성 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/Dhm0GVdp_oq/
+- [ ] 1/7 | 상하목장 | 새해 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhngBZORK9C/
+- [ ] 1/7 | 행복얼라이언스 | 아이들에게 새해 인사 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUCeXntL34/
 - [ ] 1/8 | 한국건강증진개발원 | 금연 스타일 테스트 (인스타) | 스탠바이미 외 41명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322317-0263ae03&go=2 · → 뮤즈 담당 (12/12)
 - [x] 1/8 | 족발신선생 | 구독, 영상 댓글 (유튜브) | 2만 원 상품권 10명 | 원문 주소 확인 필요 (eventhouse 번호 323029-3b6833f3)
 - [ ] 1/8 | 라이프웨이브코리아 | 팔로우·좋아요, 나를 칭찬한 순간 댓글, 폼 제출 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323528-f98478e5)
@@ -3170,8 +3921,46 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 1/8 | 경제인문사회연구회 | 유튜브 영상 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324454)
 - [ ] 1/8 | 서원대학교 | 유튜브 구독 인증 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324440)
 - [ ] 1/8 | CTS인터내셔널 | 함께할 선교 사역과 이유 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324386)
+- [ ] 1/8 | 국립특수교육원 | 데이터 활용 시스템 이용자 만족도 (공공기관 홈페이지) | 경품 | https://nise.go.kr/sedata/sub03_02/posts/BPf876386c21644b749af20e304c47ee14
+- [ ] 1/8 | 가온티앤씨 | 커피 기프티콘 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhey6UrhCUZ
+- [ ] 1/8 | 민심마켓·누벨베베 | 고쟁이 바지 퀴즈 (홈페이지) | 경품 | https://minsim.io/sponsored-quizzes/cmy2dxs9k00af5w01yx8e5m9w
+- [ ] 1/8 | 동아대학교 | 동아-동서 글로컬 연합전공 만족도 조사 (홈페이지) | 경품 | https://donga.ac.kr/article/bbs-64/8584118
+- [ ] 1/8 | 전남대학교 여수캠퍼스 도서관 | 소원을 말해봐 책 선물 (홈페이지) | 경품 | https://sea.jnu.ac.kr/bbs/sea/291/1062909/artclView.do
+- [ ] 1/8 | 국가과학기술연구회 | 유튜브 시청 인증 댓글 (유튜브·폼) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324599)
+- [ ] 1/8 | 인제군 | 합강소식 인제네컷 사진 응모 (공공기관 홈페이지) | 경품 | https://m.inje.go.kr/egf/bp/board/meta/download?articleSeq=257114&metaDataID=FIELD_FILE_PDF
+- [ ] 1/8 | 비상교육 온리원 | 온리원 라이브 기대평 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhj0nhbh5KX/
+- [ ] 1/8 | 현대자동차 | The new SANTA FE 영상 댓글 (유튜브) | 경품 | https://youtube.com/watch?v=OgJyvuUT_HU
+- [ ] 1/8 | 현대자동차 | 더 뉴 싼타페 기대되는 점 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhEZIL1BbKP/
+- [ ] 1/8 | 유튜브 채널 | 고정비 점검 영상 투썸 커피 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=d72_3fHT7d4
+- [ ] 1/8 | 광동제약 | 08학번 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhngCsRDiKt/
+- [ ] 1/8 | SK텔레콤 | 에이닷 증명서 활용 순간 댓글 (인스타) | 경품 | https://www.instagram.com/reel/Dhkchhiz8s4/
+- [ ] 1/8 | SK텔레콤(요즘 AI) | 필요한 서류 바로 뗄 때 ep.01 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhkcNAszSp2/
+- [ ] 1/8 | 유튜브 채널 | 오토바이 배달 ep.55 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=gPAgjWB88Pk
+- [ ] 1/8 | 한푼줍줍 | 새해 첫 커피 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhiDla7q9_T/
+- [ ] 1/8 | 전주대학교 반려동식물학과 | 정시모집 응원 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhmCzccBQoW/
+- [ ] 1/8 | 스파크플러스 | OO점 맞히기 퀴즈 (인스타) | 경품 | https://www.instagram.com/reel/DhooCBAhMwc/
+- [ ] 1/8 | GS25 | 좋은 일만 가득할 거양 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhnf9LMqNME/
+- [ ] 1/8 | 요기요 | 신년 배달 메뉴 꿀조합 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhokp2CoK7T/
+- [ ] 1/8 | 빙그레 | New Year is Coming 행운 부적 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhhfdSDBm5X/
+- [ ] 1/8 | 울산갈매기 | 1만 팔로워 감사 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=nCi_0J-oHkk
+- [ ] 1/8 | 범출판 | 전자책·낙서 굿즈 세트 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhiWadqkmCd
+- [ ] 1/8 | gray.palette_ | 미니 인형 나눔 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhPhHfMukL4
+- [ ] 1/8 | 어서와 에스원 | 대체자 EP.06 감상평 댓글 (유튜브) | 경품 | https://www.youtube.com/post/UgkxbbZ9imykHJ3As-QfjCeTibeAuobEwF6Y
+- [ ] 1/8 | 주마토 | 연말연초 키보드 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=YQMSJRwMCOo
+- [ ] 1/8 | 태연한가족 | 구독자 2천명 감사 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=hF3F-rtpdds
+- [ ] 1/8 | 산타레시피×슬로우라운지 | 기프트 컬렉션 기대평 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhFIuS-kqm8/
+- [ ] 1/8 | 해태제과 | 잠꾸러기 산타를 깨우는 한마디 댓글 (인스타) | 경품 | https://www.instagram.com/p/DheVlH0k-se/
+- [ ] 1/8 | 사랑의달팽이 | 굿즈 캠페인 시즌2 퀴즈 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhEdrswE9wZ/
+- [ ] 1/8 | 영양사언니 | 레드진저 설날특집 런칭 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=qeVqMKcL0RI
+- [ ] 1/8 | 바알 | 찜질방 게임 아이디어 댓글 1차 (유튜브) | 경품 | https://www.youtube.com/watch?v=XV2jpglGSFk
+- [ ] 1/8 | 청미정 | 공식몰 새해맞이 회원특별가 퀴즈 (인스타) | 경품 | https://www.instagram.com/reel/Dhm8EDtT12r/
+- [ ] 1/8 | 온뉴매거진 | 센텔리안24 마데카 PDRN 크림 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhotwn5HS8f/
 - [ ] 1/9 | 김조한의 처음 듣는 이야기 | EP7 국립부산과학관 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=aUIsN4gKnh0
 - [ ] 1/9 | 부산영어방송 | BeFM 응원 퀴즈 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324234)
+- [ ] 1/9 | Agnie·김꾸이 | 레츠고 꾸이 릴스 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/Dhmm6sfiJyV/
+- [ ] 1/9 | 완쓰캠핑 | 2027 새해맞이 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Wq7hE2sLojU
+- [ ] 1/9 | 스타크루즈·드림크루즈 | 새해 첫 여행지 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dgy4y6aEhw2/
+- [ ] 1/9 | 정리본능 | 34평 홈투어 구독자 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=LNYcLpblqo4
 - [x] 1/10 | 빨간펜 | 도서 검색 비밀암호 풀기 (웹사이트) | 투썸 홀케이크 | https://kyowonedu.com/KEP/EVT/2026/WINTERCODE.jsp (eventhouse 번호 323122-560bc652) → 완료 (12/17)
 - [ ] 1/10 | 빙파니아 | 삼행시 댓글, 친구 태그 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323527-aed3e6e7)
 - [ ] 1/10 | 울릉군 | 울릉 윈터문화여행 공유 (공공기관 홈페이지) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323896)
@@ -3193,35 +3982,138 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 1/10 | 오프에고 | 모델 이름 맞히기 퀴즈 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324305)
 - [ ] 1/10 | 백미당 | 두유 아이스크림 친구 태그 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324296)
 - [ ] 1/10 | 한국벤처투자 | KVIC 만족도 조사 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSfSFEMSjEMBnuR_Hh13ei9LgDtAY_aKMQ7zGBBTf1_DmdwSpw/viewform
+- [ ] 1/10 | 대구광역시 동구 | 팔공메아리 1월호 독자 퀴즈, 정답 불로동 고분군 (공공기관 홈페이지) | 경품 | https://dong.daegu.kr/portal/quiz/quizView.do?mid=0201041000
+- [ ] 1/10 | 대구광역시 북구청 | 부키의 돋보기 퀴즈 (공공기관 홈페이지) | 경품 | http://www.mobilebukdaegu.kr/2027/1/page18/
+- [ ] 1/10 | 민심마켓·이웃사랑식탁 | 식탁김 정답 맞히기 (홈페이지) | 경품 | https://minsim.io/sponsored-quizzes/cmy6v0gks000z4d01v32pzcwh
+- [ ] 1/10 | 사이버한국외국어대학교 | 책 읽는 우리 12월 추천 도서 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSdRShuYeGVkUa1QWH2MRagG5c1s_YVa4fkQR7cx2YQeHakkhA/viewform
+- [ ] 1/10 | 뇌새김 | 새 모델 이름 맞히기 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324602)
+- [ ] 1/10 | 이삭토스트 | 전국 성실왕 챌린지 참여 (인스타) | 경품 | https://www.instagram.com/p/DhPxnlGGLVx/
+- [ ] 1/10 | LG유플러스(진짜하늬) | U+ 글로벌 멤버십 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=nR0fZmh12iM
+- [ ] 1/10 | 자이 매거진 | 자이 입주민 겨울 사진 인증 (인스타) | 경품 | https://www.instagram.com/reel/DhVBlniAngn/
+- [ ] 1/10 | 온누리시장 | 새해 구독 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=52zwKxZT0zM
+- [ ] 1/10 | 보타니컬테라피 | 인스타그램 오픈 기념 팔로우 (인스타) | 경품 | https://www.instagram.com/p/Dhj9WNQimMB/
+- [ ] 1/10 | 후라이드참잘하는집 | 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhmimJuR_g5/
+- [ ] 1/10 | 인천공항면세점 에어스타 | 새해 여행 메이트 취향 테스트 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhohtWby-C3/
+- [ ] 1/10 | 혜자스카우트×딴짓연구소 | 3채널 오픈 기념 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhcwkgjBNzc/
+- [ ] 1/10 | leobeulli3 | 스타벅스 쿠폰 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/DhdZqy5hEbf
+- [ ] 1/10 | 서아 | 스타벅스 아메리카노 이벤트 참여 (인스타) | 경품 | https://www.instagram.com/reel/DhiEGh6O1Jl
+- [ ] 1/10 | 견생냥품 광양창덕점 | 새해 기념 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhezP_nGAq2/
+- [ ] 1/10 | 삼성SDS | 새해 축하 정답 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhoofQxu6Rt/
+- [ ] 1/10 | 용산공원TV | 용플루언서 3편 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=wLlCn_BPYUI
+- [ ] 1/10 | 코코바로 | 코스트코 할인금액 퀴즈 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=T3YTJj-GL88
+- [ ] 1/10 | 벨레다 | 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhoklqcowgO/
+- [ ] 1/10 | 휴고스 | 새해 초성 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhMsnftkqyS
+- [ ] 1/10 | 양주시 | 별산 교외선 겨울 MT 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=cTpTENBabZY
+- [ ] 1/10 | 미미 | 2026 미미의 PICK TOP3 찾기 (인스타) | 경품 | https://www.instagram.com/p/Dhm9mNbBgsG/
+- [ ] 1/10 | 정관장 | 김!풍문으로 들었소 EP.6 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=MAIMgbyVikU
+- [ ] 1/10 | 퓨어피스 | 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhmbUHPMabM/
+- [ ] 1/10 | amyabby_official | AMY ABBY GRAND OPEN 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhkiED5TOh3/
+- [ ] 1/10 | 비주비노 | 역방침대 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhQfpTtxF3u
+- [ ] 1/10 | 은행나무 | 블라인드북 독서템 선물 꾸러미 (인스타) | 경품 | https://www.instagram.com/p/Dgt508tvoaK
+- [ ] 1/10 | 스튜디오 강인함·합격키트 | 합격키트 로켓 성장 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=GILE1zMMx7g
+- [ ] 1/10 | peachcoldfoam | 트레이더 조 에코백 나눔 댓글 (유튜브) | 경품 | https://youtube.com/watch?v=WTTB5RDZ5a0
+- [ ] 1/10 | 닥터효 | 신제품 출시 팔로우 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhkR879pck8/
+- [ ] 1/10 | 라이프라이프 | 2027 플래너 작성법 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=7qK-X3UmAgA
+- [ ] 1/10 | 보브(VOV) | 2027 ONE WORD 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhfIWYqpw9y/
+- [ ] 1/10 | 체리키보드 | 새해 첫 타이핑 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhjmFirPR2Z/
+- [ ] 1/10 | 강지은 | 아리에 블랙 원피스 출시 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=dsiKqSUQSDc
+- [ ] 1/10 | 뷰라TV | 2027 새해 덕담 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=5KUOKWjP7_I
+- [ ] 1/10 | 타임스퀘어 | 메종드프레즈 디저트 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhoq_Eno9UD/
+- [ ] 1/10 | 러퓸(LUVFUME) | THE GIFT HOTEL 성수 팝업 경품 (홈페이지) | 경품 | https://ecimg.cafe24img.com/pg2721b75143180072/luvfume/web/LUVFUME_GIFT_HOTEL_CAFE24_R2/preview-r2.html
+- [ ] 1/10 | 미식헌 | 3채널 오픈 기념 이벤트 (블로그) | 경품 | https://blog.naver.com/misiklog_ee/224533283810
 - [ ] 1/11 | 호주청정우 | 채고의 밥차 영상 감상평 (유튜브) | 경품 | https://www.youtube.com/watch?v=ajkRJ7WrZIo (eventhouse 번호 324211) (기존 12/27 호주청정우 밥차 영상 응원 댓글 줄과 같은 이벤트일 수 있어요. 이미 했으면 건너뛰세요)
 - [ ] 1/11 | 부산영어방송 | 시청자 퀴즈 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324356)
 - [ ] 1/11 | 강원랜드 마음채움센터 | AI챗봇 이용 인증 (블로그) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324279)
 - [ ] 1/11 | 해태제과 | 루돌프 행방 제보 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324450)
+- [ ] 1/11 | 리틀리스토리 | 초성 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhepHtovT6w/
+- [ ] 1/11 | 햄찌 | 2027 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhfgL36uwmj/
+- [ ] 1/11 | 노스페이스 코리아 | 서채현 선수 클라이밍 티셔츠 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Q08e2wtFw0M
+- [ ] 1/11 | 코롱 | EPOMAKER 키보드 댓글 (유튜브) | 경품 | https://youtube.com/watch?v=RMSbpSryz2U
+- [ ] 1/11 | 헤이데이 매거진 | 올겨울 추구미 밤비코어 댓글 (인스타) | 경품 | https://www.instagram.com/p/DgyooHwkqTb/
+- [ ] 1/11 | B.BLANC | 비블랑 모먼트 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhNTBzPgGwB
+- [ ] 1/11 | 크리에이터미디어콤플렉스(한국전파진흥협회) | 홈페이지 리뉴얼 오픈 이벤트 (블로그) | 경품 | https://blog.naver.com/mediacomplex/224525603176
 - [ ] 1/12 | 용산구 | 용산구소식 다른 그림 찾기 (홈페이지) | 경품 | https://www.yongsannews.com/vol603/sub16.html
 - [ ] 1/12 | 링카 | 차바다 삼행시 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324431)
 - [ ] 1/12 | 샹츠마라 | 고마운 사람 태그 감사 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324355)
+- [ ] 1/12 | 알바천국 | 천국의 시네마 이벤트 (홈페이지) | 경품 | https://event.alba.co.kr/event/725/
+- [ ] 1/12 | 인스타 계정 | 2027년 PLAN 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhkLGYDCVWa/
+- [ ] 1/12 | 백미당 | 베스트 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhjbA3BCeFl/
+- [ ] 1/12 | 하루틴 | 2027 새해 다짐 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmVfmtNTmZ/
+- [ ] 1/12 | 판교 두번째방앗간 | 새해 구독 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=COqlvEOdgR4
+- [ ] 1/12 | 로안슬립 | 새해 꿀잠 부적 사행시 (인스타) | 경품 | https://www.instagram.com/p/Dhodwcoky2z/
 - [ ] 1/13 | 차바이오건강 | 오늘 기분 세포로 표현 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhRaO4IllfW (eventhouse 번호 324139)
 - [ ] 1/13 | 아임비타 | 4050 여성 응원 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhe6yDBoG-7/ (eventhouse 번호 324259)
 - [ ] 1/13 | 고려사이버대학교 | 신입생 모집 소식 공유 (블로그) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324487)
+- [ ] 1/13 | 서산시 | 서산소식 1월호 다른그림 찾기 (공공기관 홈페이지) | 경품 | https://ebook.seosan.go.kr/ebook/ecatalog5.jsp?Dir=43&catimage=
+- [ ] 1/13 | 인벤 | 메이플 키우기 크리스마스 이벤트 (홈페이지) | 경품 | https://www.inven.co.kr/board/mapleidle/6554/856
+- [ ] 1/13 | 웅진씽크빅 | 웅진스마트올 캠페인 광고 인증 (인스타) | 경품 | https://www.instagram.com/reel/Dg9L-mapwsI/
+- [ ] 1/13 | 유니클로 | 12월 신상품 구독자 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=aV44eq4xZ1k
+- [ ] 1/13 | 한국자산관리공사 캠코TV | 출발선 위에 선 사람들 마라톤 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=IZ4mi3ECgNU
+- [ ] 1/13 | 한화 | 2026 함께해서 고마운 사람 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=hCp2-VzVAA4
+- [ ] 1/13 | 베티붑 | 2027 LUCKY EVENT (인스타) | 경품 | https://www.instagram.com/p/DhkZRmnk7Ge/
 - [ ] 1/14 | 중앙대학교의료원 | 인스타 팔로우 캡처·구글폼 제출 (인스타) | 다이슨 에어랩 1명 외 403명 | https://www.instagram.com/p/Dg6TGM4ymVI (주최 공식 인스타) (eventhouse 번호 323035-6cc68664) · → 뮤즈 담당 (12/19)
+- [ ] 1/14 | 아크로 ACRO | 프리스윔 출시 기념 이벤트 (인스타) | 경품 | https://www.instagram.com/p/Dg6_we5EiVZ/
+- [ ] 1/14 | 사법뉴스 월간 판 | 법관을 향한 여정 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=zrP-2WePIkw
+- [ ] 1/14 | S-OIL | 구도일 크리스마스 AR 인증 (인스타) | 경품 | https://www.instagram.com/p/Dg9A3AWD_6X/
+- [ ] 1/14 | wesoyu.official | 헌혈 스팟 소개 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhSPS3Ro9CE/
+- [ ] 1/14 | dalcomsg | 쥬얼스타 티니핑 머리핀 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhkvlkKSwaq
 - [ ] 1/15 | 백점클린 | 새해 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dg-c9nePMPW (eventhouse 번호 323631-3c37351a)
 - [ ] 1/15 | 메디잡 | 고객만족도 조사 (설문) | 네이버페이 | 원문 주소 확인 필요 (eventhouse 번호 323732-86041647)
 - [ ] 1/15 | 브라보 마이 라이프 | 요즘말 능력고사 1탄 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSdiSTxQnnhkIXU3uq_OpbLplxnTb5DFetv1thHoOKIOplbnXQ/viewform
 - [ ] 1/15 | 국방부 | 국군장병 응원 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324486)
+- [ ] 1/15 | 핫딜헌터 | 메가커피 아메리카노 추첨 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSeXPjeGd9gP2jLyxBvSjha2QM9dlT_Gld0Itbtt2bxVqZGlIQ/viewform
+- [ ] 1/15 | 동아대학교 교육혁신센터 | 미래형 대학생 핵심역량 진단 (홈페이지) | 경품 | https://music.donga.ac.kr/music/CMS/Board/Board.do?board_seq=8521809&mCode=MN045&mgr_seq=547&mode=view
+- [ ] 1/15 | 양천구 | 양.과.자 EP.2 스마트경로당 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=-OIscltDqr0
+- [ ] 1/15 | 4233 마음센터 | 연말 편지쓰기 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhPw3UGyn7Z/
+- [ ] 1/15 | 프리티 | 지하철 광고 QR 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhCl-aXGZbG
+- [ ] 1/15 | HD현대중공업 | 우표전시회·사진전 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Oa9M-hNRAjg
+- [ ] 1/15 | jejurentcar | 새해 기분 좋은 소식 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhodvyeHIGz/
+- [ ] 1/15 | 진안군 | 빠망 굿즈 원Pick 투표 (인스타) | 경품 | https://www.instagram.com/p/DhokGQ8H7uv/
+- [ ] 1/15 | 선매떡볶이 | 추억 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhMmhJzJdWE
+- [ ] 1/15 | (사)인재육성아카데미 | 취업지원 프로그램 설문조사 (구글폼) | 경품 | https://forms.gle/bqRxTontGPbbhCrP9
 - [ ] 1/17 | 한화 건설부문 | 한화포레나 순위 퀴즈 (퀴즈) | 커피머신 44명 | https://www.instagram.com/p/DhPJ_43oF2L (eventhouse 번호 323756-54c8c8dc)
 - [ ] 1/17 | 행정공제회 | 빈칸 퀴즈 (블로그) | 경품 | https://form.naver.com/response/JdlQjG2o2YQ (eventhouse 번호 324264)
 - [ ] 1/17 | 엑토 | 원하는 색상과 이유 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324441)
 - [ ] 1/17 | 책나무 | 전국 지점 수 맞히기 퀴즈 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324304)
+- [ ] 1/17 | WE호텔제주 | 2026 고객 만족도 설문 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSf7OqazIEAaMcdq3lmENJTaMrQzD5VXYFn9-ODLwU7ETO-mkQ/viewform
+- [ ] 1/17 | 알라딘 | 그래서 이런 OO이 생겼대요 신간 알림 (홈페이지) | 경품 | https://aladin.co.kr/events/wevent.aspx?EventId=320522
+- [ ] 1/17 | 서울특별시 제로서울 | 제로서울 팔로우 인증 (인스타) | 경품 | https://www.instagram.com/p/DhoQBi8HL4Y/
+- [ ] 1/17 | 부산 동구 | 168 더 데크 인증 (인스타) | 경품 | https://www.instagram.com/p/DhAH3rjjyM8/
+- [ ] 1/17 | 롯데웰푸드 | 악당 칸쵸를 찾아라 인증 (인스타) | 경품 | https://www.instagram.com/p/DfUBhKJAWQE/
+- [ ] 1/17 | 코르딕스 | 댓글 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhmmXM4zwOw/
+- [ ] 1/17 | 세이면 | 새해 소망 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhoreAXl-WH/
+- [ ] 1/17 | 상명대학교 교육혁신추진팀 | 캡스톤디자인 지원 개선 의견조사 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSeuwh5Po3ctqgJvrQJgK08M_FiTUg4pwbh7ZoGymVyi4PgFTA/viewform
+- [ ] 1/18 | 렌트리 | 로그인 후 응모권으로 응모 (인스타) | 경품 | https://www.instagram.com/p/DhO0vRKkm10
+- [ ] 1/18 | 한솥도시락 | 지갑구출 소문내기 (인스타) | 경품 | https://www.instagram.com/p/Dhoo5-pRfY7/
+- [ ] 1/18 | 시세이도 프로페셔널 | 헤어 소원 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhUZtDqEVUz
+- [ ] 1/19 | 서아네 | 드레보루조 레깅스 세트 나눔 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=ScBtMd2eQOc
 - [ ] 1/20 | 한국농촌경제연구원 농업관측센터 | 농업전망 사전등록 (공공기관 홈페이지) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 323794)
 - [ ] 1/20 | 한국창의재단 크레존 | 새 홈페이지 이용후기 (공공기관 홈페이지) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324162)
 - [ ] 1/20 | 창원대학교 | 새해 버킷리스트 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324435)
+- [ ] 1/20 | 알라딘 | 일론 머스크 한줄평 (홈페이지) | 경품 | https://www.aladin.co.kr/events/wevent.aspx?EventId=319960
+- [ ] 1/20 | 한국농촌경제연구원 | 농업전망 사전등록 (공공기관 홈페이지) | 경품 | https://aglook.kr/event/board/6
+- [ ] 1/20 | 먹스커버리 | 부자의 민낯 친필 사인본 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=pbA_lDt_6qs
+- [ ] 1/20 | 공간공예 | 실레마을친구들 캐릭터 자석 퀴즈 (인스타) | 경품 | https://www.instagram.com/reel/DhjA3VPP3Ws
 - [ ] 1/21 | GS25 | 올해 맛있었던 상품 댓글 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324155)
 - [ ] 1/21 | 롯데하이마트 | 유튜브 광고 감상평 댓글 (유튜브) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324458)
+- [ ] 1/22 | 부산대학교 에듀테크센터 | AI 코스웨어 설문 (홈페이지) | 경품 | https://www.pusan.ac.kr/kor/CMS/Board/Board.do?board_seq=1513014&mCode=MN095&mgr_seq=3&mode=view
+- [ ] 1/22 | 국립부경대학교 도서관 | 세계로 열람실 운영 의견 설문 (인스타) | 경품 | https://www.instagram.com/p/Dhmf_yThK5g/
+- [ ] 1/22 | 비트스푼 | 역사 콘텐츠 댓글 (인스타) | 경품 | https://www.instagram.com/reel/DhQRAcmzGA-
+- [ ] 1/22 | 소문떡 | 자사몰 오픈 기념 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhO7wqtkYwP/
+- [ ] 1/22 | 정식품(베지밀) | 1월 육아건강상담 댓글 (블로그) | 경품 | https://blog.naver.com/vegemilstory/224537768005
 - [ ] 1/24 | 멀츠 에스테틱스 | 벨로테로 검색 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324315)
 - [ ] 1/25 | 안산시중독관리통합지원센터 | 도박예방 댓글·영상퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhUfigMzkOu/ (eventhouse 번호 324188)
+- [ ] 1/25 | 동학농민혁명기념재단 | 소식지 1월 퀴즈 (유튜브) | 경품 | https://www.youtube.com/watch?v=HdlEWgHbm80
+- [ ] 1/28 | 유튜브 채널 | 비트코인 영상 치킨 이벤트 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Rk6yi9-6Fqw
+- [ ] 1/28 | ROMO | 2027 새해 첫 선물 릴스 이벤트 (인스타) | 경품 | https://www.instagram.com/reel/DhpUbkxIGw9/
 - [ ] 1/29 | 대신증권 | 새해 복 퀴즈 (홈페이지) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324190)
 - [ ] 1/29 | 상미당홀딩스 | 가로세로 낱말 퍼즐 12/30 회차 (홈페이지) | 경품 | https://www.smdnewsroom.co.kr/spc-event-2026-1230/
+- [ ] 1/29 | 디어데이클래스 | 1월 공연 주인공 정답 댓글 (인스타) | 경품 | https://www.instagram.com/p/DhmGrZiEyRm/
+- [ ] 1/29 | 노드엑스·다유 | 새해 인스타그램 팔로우 (인스타) | 경품 | https://www.instagram.com/p/Dhnf_XNilXD/
 - [-] 1/30 | 인천광역시의회 | 추억 사진 응모와 의회 퀴즈 (웹사이트) | 소정의 상품 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322510-043519b4&go=2 → 실패: 299 인천의회와 중복 (12/11)
+- [ ] 1/30 | 인천광역시의회 | 의회 속 숨은 공간 찾기, 정답 의회방송국·스튜디오 (공공기관 홈페이지) | 경품 | https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80 · 이미 했으면 건너뛰세요
+- [ ] 1/30 | 인천광역시의회 | 2026년 가장 기억에 남은 순간 (공공기관 홈페이지) | 경품 | https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=79 · 이미 했으면 건너뛰세요
+- [ ] 1/30 | 족발신선생 | 반차 브이로그 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=piho4aTAHSc
 - [-] 1/31 | 경기도의회 | 소원나무 사진 공유 (인스타) | 스노우볼 500명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322634-ba7a56b9&go=2 → 제외 (피클 12/13)
 - [ ] 1/31 | 대한항공 | 필리핀 여행 취향 고르기 (웹사이트) | 대한항공 5만 원권 100명 | 로그인 후 확인: https://www.eventhouse.kr/sites/fgo.php?fnum=322591-05fb7d98&go=2 · → 뮤즈 담당 (12/12)
 - [x] 1/31 | 인사혁신처 | 국민추천제 누리집 오류·불편 제보 (기관 홈페이지) | 커피 1만 원 10명 | https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/index.jsp?boardId=bbs_0000000000000020&cntId=1932&mode=view
@@ -3231,12 +4123,36 @@ Claude 메모 (12/12): 폼 문항은 못 읽었어요. 네이버폼(naver.me, fo
 - [ ] 1/31 | 유틸픽 | 오픈 기념 기프티콘 추첨 (구글폼) | 경품 | https://docs.google.com/forms/d/e/1FAIpQLSc2dyD9TGRw6r-q5XXY4wgVqrWFwDh3ayo19sPBkJL2U1yWpg/viewform
 - [ ] 1/31 | 교보문고 | 2027 새해 계획 남기기 (홈페이지) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324245)
 - [ ] 1/31 | 해태제과 | 고향만두 게임 1차 (홈페이지) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324164)
+- [ ] 1/31 | 한국방송통신전파진흥원(KCA) | 미디어 이슈&트렌드 77호 독자 퀴즈 (공공기관 홈페이지) | 경품 | https://www.kca.kr/Media_Issue_Trend/vol77/event.html
+- [ ] 1/31 | 한전KDN | 에너지 시범도시 퀴즈 (인스타) | 경품 | https://www.instagram.com/p/DhmnOplurhl/ (eventhouse 번호 324497)
+- [ ] 1/31 | 수학나무·MathTop | MathTop Lab 수학 탐험 (블로그) | 경품 | https://blog.naver.com/mathtree1031/224460679573
+- [ ] 1/31 | EVcheck 배터와이 | 1월 붉은 양 EVENT (스레드) | 경품 | https://www.threads.com/@betterwhy_official/post/DhmJdOvHpdB
+- [ ] 1/31 | EBSi | 2027년 열공 다짐 이벤트 (공공기관 홈페이지) | 경품 | https://www.ebsi.co.kr/ebs/pot/evt/newYear2027redSheepEvt.ebs
+- [ ] 1/31 | 렌탈페이 | 12월 월세지원 상생캠페인 (유튜브) | 경품 | https://www.youtube.com/watch?v=Wt6tjqtqHr4
+- [ ] 1/31 | 로얄크라켄즈FC | 올해의 골 투표·구독 이벤트 (유튜브) | 경품 | https://www.youtube.com/watch?v=3t4BBYUYDgs
+- [ ] 1/31 | 유리밤 | 유·리·밤 3행시 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=mgbXRBnLvrg
+- [ ] 1/31 | 리로스쿨 | 겨울방학 계획 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhnf7wCCZJB/
+- [ ] 1/31 | 유튜브 채널 | 서른까지 솔로면 결혼하자 쇼츠 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=5yfNARYYmqQ
+- [ ] 1/31 | 리로스쿨 | 새해 초성 퀴즈 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhnf91LM26F/
+- [ ] 1/31 | PHOENIXDARTS | QWER 콜라보 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhnJYaOgUYL/
+- [ ] 1/31 | 김해지혜의바다도서관 | 마음을 틔우는 독서 댓글 (인스타) | 경품 | https://www.instagram.com/p/Dhjevz2n-qg/
+- [ ] 1/31 | 라콩비에트 코리아 | 2027 새해 팔로우 (인스타) | 경품 | https://www.instagram.com/p/Dhm-7cktFpn/
+- [ ] 1/31 | 알바천국 | 첫 알바 응원금 퀴즈 (홈페이지) | 경품 | https://event.alba.co.kr/event/721
+- [ ] 1/31 | 파파존스 | 2027 TVC 비밀 재료 퀴즈 (블로그) | 경품 | https://blog.naver.com/papa_mania/224539497779
 - [ ] 2/6 | 모두의창업 | 본방 인증 (인스타) | 경품 | 원문 주소 확인 필요 (eventhouse 번호 324088)
 - [x] 2/9 | 비트코인 유튜브 채널 | 영상 이벤트 참여 (유튜브) | BBQ 황금올리브 치킨 | https://www.youtube.com/watch?v=Vn-mrFLpJDg (거래소 가입 등 조건 원문 확인 필요)
 - [x] 2/9 | 유튜브 채널 | 유튜브 참여 (유튜브) | 배달가방 세트 | https://www.youtube.com/watch?v=esbeml-EcoA
+- [ ] 2/15 | 삼성전자 | 삼세페 신혼 편 영상 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=8nGJIxdfwfs
+- [ ] 2/25 | 마작일번가 | 리코리스 리코일 콜라보 PV 댓글 (유튜브) | 경품 | https://www.youtube.com/watch?v=Ve3eFIW_Mps
 - [x] 2/26 | 국립생물자원관 | 생물지기 겨울호 퀴즈 (웹진 홈페이지) | 편의점 상품권 | https://biowebzine.com/webzine/vol18/
 - [ ] 2/26 | 광주환경공단 | 김장철 분리배출 퀴즈 (인스타, 폼) | 커피 | https://www.instagram.com/p/DhMKuxNyW2y
+- [ ] 2/26 | 경희의료원 | 웹진 프러포즈 겨울호 퀴즈, 정답 ② (홈페이지) | 경품 | https://ehistory.cafe24.com/wp/propose_vol460/
+- [ ] 2/28 | 행정안전부·지방정부 | 겨울철 재난안전 집중신고 (공공기관 홈페이지) | 경품 | https://www.nonsan.go.kr/kor/html/sub03/030101.html?mode=V&no=9601763ba173831ebf7a19c56d810204
+- [ ] 2/28 | 서울도서관 | 힙독 북파우치 경품 퀴즈 (공공기관 홈페이지) | 경품 | https://news.seoul.go.kr/culture/archives/535410
+- [ ] 2/28 | 서울특별시 용산구청 | 내 집·점포 앞 눈 치우기 인증샷 (블로그) | 경품 | https://blog.naver.com/ysnblog/224536737202
+- [ ] 3/15 | 서울특별시 관악구 | 제설참여 인증샷 2차 이벤트 (공공기관 홈페이지) | 경품 | https://www.gwanak.go.kr/site/enews/news/news_view.do?aid=12796&newsid=1647
 - [x] 3/27 | 레디런 유튜브 채널 | 구독자 이벤트 영상 참여 (유튜브) | 발로란트 VP·BBQ·배민 2만원 중 택1 50명 | https://www.youtube.com/watch?v=siEwNI_qwts (같은 구독자 이벤트 영상 여러 개(줍줍 /e/1z4jdkdpoeg/, /e/2aogrbsaf/, /e/1o5u71yydy4/, /e/1872amqa335/), 참여 방법 원문 확인 필요)
+- [ ] 3/31 | 차바이오 제대혈은행 아이코드 | 아기 탯줄 속 줄기세포 찾기 새해 퀴즈 (블로그) | 경품 | https://blog.naver.com/chacell111/224538119995
 - [ ] 7/31 | 인천광역시 | 2045 도시기본계획 시민의견 설문, 인천시민 대상 (공공기관 홈페이지) | 기프티콘 5천원 | https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1298
 - [ ] 12/25 | 국민연금공단 | 웹진 206호 독자 목소리 설문 (공공기관 홈페이지) | 경품 | https://www.npswebzine.kr/html/vol206/event-04.php
 - [ ] 12/25 | 거제시 | 2027 몽꾸 달력 그리기 이벤트 (인스타) | 경품 | https://www.instagram.com/p/DhFZ-pvJKog/
